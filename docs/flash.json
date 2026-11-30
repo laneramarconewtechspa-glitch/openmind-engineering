@@ -1,5 +1,95 @@
 [
   {
+    "title": "Eastern Green Links 3 and 4 Enter Planning",
+    "summary": "The Planning Inspectorate accepted applications for the National Grid's Eastern Green Link 3 and 4 projects.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/eastern-green-links-3-and-4-enter-planning-examination-30-11-2026/",
+    "published_at": "2026-11-30T13:49:53+00:00",
+    "fetched_at": "2026-11-30T14:47:18.926132+00:00"
+  },
+  {
+    "title": "Tiny Solar Houseboat Built by David Rule",
+    "summary": "A builder has created an 8-foot solar-assisted houseboat featuring electric propulsion and compact living space.",
+    "category": "Mechanical",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/marine/tinytanic-houseboat-david-rule/",
+    "published_at": "2026-11-30T13:44:24+00:00",
+    "fetched_at": "2026-11-30T14:47:18.926146+00:00"
+  },
+  {
+    "title": "Isar Aerospace Unveils Spectrum Super Heavy",
+    "summary": "Isar Aerospace revealed a 101-meter reusable launch vehicle designed to deliver 50 tons.",
+    "category": "Aerospace",
+    "source_name": "NASASpaceflight",
+    "source_url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
+    "published_at": "2026-11-30T13:04:28+00:00",
+    "fetched_at": "2026-11-30T14:47:18.926152+00:00"
+  },
+  {
+    "title": "LISA Space Observatory Could Reveal Exoplanets",
+    "summary": "The LISA space observatory may detect hidden planets orbiting dead stars using gravitational waves.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds",
+    "published_at": "2026-11-30T13:00:54+00:00",
+    "fetched_at": "2026-11-30T14:47:18.926157+00:00"
+  },
+  {
+    "title": "Research Challenges Hearing Theory",
+    "summary": "New research reveals low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear.",
+    "category": "Biomedical",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+    "published_at": "2026-11-30T12:34:53+00:00",
+    "fetched_at": "2026-11-30T14:47:18.926162+00:00"
+  },
+  {
+    "title": "Advantech Announces COM Express Module",
+    "summary": "Advantech will use Intel Atom P6900 processors in its upcoming SOM-5994 COM Express Basic Type 7 module.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/com-express-basic-type-7-module-runs-on-intel-atom-p6900-2026-11/",
+    "published_at": "2026-11-30T11:14:05+00:00",
+    "fetched_at": "2026-11-30T14:47:18.926168+00:00"
+  },
+  {
+    "title": "DRAM Procurement Momentum May Slow",
+    "summary": "TrendForce reports a slight slowdown in overall DRAM procurement momentum due to various concerns.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/dram-demand-weakening-2026-11/",
+    "published_at": "2026-11-30T06:10:24+00:00",
+    "fetched_at": "2026-11-30T14:47:21.886272+00:00"
+  },
+  {
+    "title": "Electronic Hair Dye Developed",
+    "summary": "Researchers have created an innovative electronic hair dye designed to help read brain activity.",
+    "category": "Biomedical",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/technology/e-hair-dye-read-brain-activity/",
+    "published_at": "2026-11-30T04:03:00+00:00",
+    "fetched_at": "2026-11-30T14:47:21.886282+00:00"
+  },
+  {
+    "title": "Microscopic Structure Found in Deep-Sea Creature",
+    "summary": "Scientists discovered a specialized cellular structure in a deep-sea creature that houses nutrient-producing bacteria.",
+    "category": "Biomedical",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+    "published_at": "2026-11-30T02:03:01+00:00",
+    "fetched_at": "2026-11-30T14:47:21.886288+00:00"
+  },
+  {
+    "title": "New Insulin-Free Pathway to Fight Diabetes",
+    "summary": "Scientists discovered a new pathway in skeletal muscle that regulates blood sugar without insulin.",
+    "category": "Biomedical",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/diabetes/muscles-diabetes-insulin-pathway/",
+    "published_at": "2026-11-30T00:03:00+00:00",
+    "fetched_at": "2026-11-30T14:47:21.886293+00:00"
+  },
+  {
     "title": "Review Examines Bamboo and Eggshell Composite for Prosthetics",
     "summary": "This review examines the potential of combining chopped bamboo fiber and eggshell powder in polypropylene for lower-limb prosthetic components.",
     "category": "Materials",
@@ -45,6 +135,15 @@
     "fetched_at": "2026-11-29T12:49:41.986681+00:00"
   },
   {
+    "title": "Liquid-Core Mosquito Net Developed",
+    "summary": "Scientists developed a new mosquito net technology featuring a liquid core that oozes insecticide to combat resistant pests.",
+    "category": "Materials",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/good-thinking/liquid-core-mosquito-net/",
+    "published_at": "2026-11-29T22:03:00+00:00",
+    "fetched_at": "2026-11-30T14:47:21.886297+00:00"
+  },
+  {
     "title": "Tiny Vineyard House Features Retractable Roof and Floor Furniture",
     "summary": "Architect Lautaro Esain has built a 33-square-meter dwelling featuring a roof that opens above the main room and furniture that folds into the floor.",
     "category": "Civil & Infrastructure",
@@ -61,50 +160,5 @@
     "source_url": "https://www.eetimes.com/penguin-revives-retired-ddr4-for-ai-servers/",
     "published_at": "2026-11-27T19:17:00+00:00",
     "fetched_at": "2026-11-27T20:32:22.317599+00:00"
-  },
-  {
-    "title": "A46 and A38 Road Projects Cancelled Due to Budget Cuts",
-    "summary": "The A46 Newark Bypass and A38 Derby Junctions projects have been cancelled to cut £428M from transport spending.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/a46-newark-bypass-and-a38-derby-junctions-cancelled-as-roads-budget-cut-by-428m-27-11-2026/",
-    "published_at": "2026-11-27T12:01:54+00:00",
-    "fetched_at": "2026-11-27T13:21:34.953726+00:00"
-  },
-  {
-    "title": "Huawei to Detail Custom HBM Design at ISSCC 2027",
-    "summary": "Huawei plans to share details about its custom high-bandwidth memory design at the upcoming ISSCC 2027 conference.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/huawei-next-big-ai-move-hbm-workaround/",
-    "published_at": "2026-11-27T08:56:46+00:00",
-    "fetched_at": "2026-11-27T13:21:34.953738+00:00"
-  },
-  {
-    "title": "UK Quantum Companies Raise $621M in Funding",
-    "summary": "UK quantum computing companies have raised $621 million so far this year, significantly surpassing previous funding levels.",
-    "category": "Computing",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/uk-quantum-conpanies-have-raised-621m-this-year-2026-11/",
-    "published_at": "2026-11-27T06:11:50+00:00",
-    "fetched_at": "2026-11-27T13:21:34.953743+00:00"
-  },
-  {
-    "title": "Smartphone Market Decline Forecasted Until 2030",
-    "summary": "Counterpoint Research forecasts smartphone shipments will decline in 2026 and 2027 due to rising component costs and device pricing.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/smart-phone-market-to-fall-14-this-year-6-next-year-2026-11/",
-    "published_at": "2026-11-27T06:10:58+00:00",
-    "fetched_at": "2026-11-27T13:21:34.953747+00:00"
-  },
-  {
-    "title": "Toyota Reveals BKE Concept Two-Wheeler",
-    "summary": "Automotive manufacturer Toyota has unexpectedly unveiled the new BKE Concept electric motorcycle.",
-    "category": "Mechanical",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/motorcycles/toyota-bke-concept/",
-    "published_at": "2026-11-26T22:00:00+00:00",
-    "fetched_at": "2026-11-27T13:21:34.953750+00:00"
   }
 ]
