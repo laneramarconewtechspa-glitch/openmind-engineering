@@ -1,5 +1,185 @@
 [
   {
+    "title": "Cells Use RNA Quality-Control in Low Oxygen",
+    "summary": "New research shows that cells call on an RNA quality-control system to cope with low levels of oxygen.",
+    "category": "Biomedical",
+    "source_name": "MIT News",
+    "source_url": "https://news.mit.edu/2026/unexpected-player-response-to-low-oxygen-1201",
+    "published_at": "2026-12-01T21:00:00+00:00",
+    "fetched_at": "2026-12-01T22:15:47.340278+00:00"
+  },
+  {
+    "title": "Titanium Morph Flashlight Packs Hidden Tools",
+    "summary": "The Morph titanium flashlight features built-in tools concealed within its handle design.",
+    "category": "Mechanical",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/knives-multitools/titanium-edc-flashlight-3peters-morph/",
+    "published_at": "2026-12-01T20:03:00+00:00",
+    "fetched_at": "2026-12-01T22:15:47.340291+00:00"
+  },
+  {
+    "title": "Isar Aerospace Announces Spectrum Super Heavy Rocket",
+    "summary": "Isar Aerospace is developing a partially reusable heavy-lift rocket called Spectrum Super Heavy, targeting flights within five years.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket",
+    "published_at": "2026-12-01T20:00:00+00:00",
+    "fetched_at": "2026-12-01T22:15:47.340296+00:00"
+  },
+  {
+    "title": "MetaSilicon Showcases Automotive CIS and AI Vision",
+    "summary": "MetaSilicon debuted at electronica 2026 to outline its roadmap for automotive CIS, edge-AI vision, and global-shutter technology.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/metasilicon-at-electronica-2026-cto-on-automotive-cis-ai-vision-global-shutter-roadmap/",
+    "published_at": "2026-12-01T18:56:13+00:00",
+    "fetched_at": "2026-12-01T22:15:47.340300+00:00"
+  },
+  {
+    "title": "BMW Motorrad Invests in Electric Dirt Bike Startup",
+    "summary": "BMW Motorrad is investing in Venna, a startup that builds high-performance, off-road electric motorcycles.",
+    "category": "Energy",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/motorcycles/bmw-venna-investment/",
+    "published_at": "2026-12-01T18:54:55+00:00",
+    "fetched_at": "2026-12-01T22:15:47.340304+00:00"
+  },
+  {
+    "title": "Walsall Council Plans £400M Highways Contract",
+    "summary": "Walsall Council is planning a highways infrastructure services contract valued at up to £400 million for local network maintenance.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/walsall-council-plans-400m-highways-infrastructure-contract-01-12-2026/",
+    "published_at": "2026-12-01T15:35:29+00:00",
+    "fetched_at": "2026-12-01T22:15:47.340311+00:00"
+  },
+  {
+    "title": "Direct 800V-to-6V Conversion for AI Infrastructure",
+    "summary": "A direct 800V to 6V conversion solution eliminates intermediate power stages to support growing AI data center demands.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/direct-800v-to-6v-conversion-for-ai-compute-infrastructure/",
+    "published_at": "2026-12-01T15:00:00+00:00",
+    "fetched_at": "2026-12-01T22:15:50.128837+00:00"
+  },
+  {
+    "title": "Accelerating LLM Inference with Speculative Decoding",
+    "summary": "SiMa.ai implemented speculative decoding to accelerate on-device LLM inference for Physical AI within tight power constraints.",
+    "category": "Computing",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/accelerating-llm-inference-for-physical-ai-with-speculative-decoding/",
+    "published_at": "2026-12-01T15:00:00+00:00",
+    "fetched_at": "2026-12-01T22:15:50.128846+00:00"
+  },
+  {
+    "title": "New Display Technology Combines Print and Digital Features",
+    "summary": "Scientists developed a new electronic display technology that digitally changes content without requiring constant electricity.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/electronics/rewritable-display-paper-electronics/",
+    "published_at": "2026-12-01T14:08:26+00:00",
+    "fetched_at": "2026-12-01T22:15:50.128850+00:00"
+  },
+  {
+    "title": "WWII-Inspired Super Ice Rivals Concrete Strength",
+    "summary": "Researchers combined plant-based crystals and a specialized protein to create reinforced ice that rivals concrete in compressive strength.",
+    "category": "Materials",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+    "published_at": "2026-12-01T12:42:15+00:00",
+    "fetched_at": "2026-12-01T22:15:50.128854+00:00"
+  },
+  {
+    "title": "Brain-Inspired Nanoscale Device Could Transform AI",
+    "summary": "Researchers developed brain-inspired electronic components using oxide materials to process information and store memories like neurons and synapses.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+    "published_at": "2026-12-01T12:25:47+00:00",
+    "fetched_at": "2026-12-01T22:15:50.128857+00:00"
+  },
+  {
+    "title": "Antenova Launches High-Efficiency Ceramic Loop Antenna",
+    "summary": "Antenova introduced the Garbei SRCI114 compact embedded ceramic loop antenna designed for IoT, smart devices, and LPWA bands.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/antenovas-garbei-srci114-is-high-efficiency-loop-antenna-2026-12/",
+    "published_at": "2026-12-01T10:47:55+00:00",
+    "fetched_at": "2026-12-01T22:15:50.128861+00:00"
+  },
+  {
+    "title": "Hydrogen Generator Trialled for Bridge Maintenance Project",
+    "summary": "A hydrogen-powered generator is being tested to determine if it can replace diesel for off-grid site power on a highway maintenance project.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/hydrogen-generator-trialled-for-national-highways-bridge-maintenance-project-01-12-2026/",
+    "published_at": "2026-12-01T10:33:27+00:00",
+    "fetched_at": "2026-12-01T22:15:50.128864+00:00"
+  },
+  {
+    "title": "Anthropic Publishes Cryptography Breakthrough for Quantum Security",
+    "summary": "Anthropic published new cryptography breakthroughs with potential implications for algorithms securing data against quantum computer attacks.",
+    "category": "Computing",
+    "source_name": "MIT Technology Review",
+    "source_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "published_at": "2026-12-01T10:25:16+00:00",
+    "fetched_at": "2026-12-01T22:15:53.177508+00:00"
+  },
+  {
+    "title": "London & Valley Water Submits £21.1B Thames Water Plan",
+    "summary": "London & Valley Water submitted an improved proposal to Ofwat for restructuring Thames Water with £3.5bn of new equity commitments.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/london-valley-water-submits-improved-21-1bn-thames-water-turnaround-plan-01-12-2026/",
+    "published_at": "2026-12-01T10:16:40+00:00",
+    "fetched_at": "2026-12-01T22:15:53.177520+00:00"
+  },
+  {
+    "title": "Companies Tackle Qubit Testing for Scaled Quantum Computers",
+    "summary": "QuantaMap and OrangeQS are tackling qubit performance measurement and physical defect detection to help scale quantum computers.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/",
+    "published_at": "2026-12-01T09:26:18+00:00",
+    "fetched_at": "2026-12-01T22:15:53.177524+00:00"
+  },
+  {
+    "title": "Mouser Signs Global Distribution Deal with Schaltbau",
+    "summary": "Mouser has signed a global distribution agreement to offer Schaltbau's DC contactors, connectors, and switches.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/mouser-signs-global-distribution-agreement-with-schaltbau/",
+    "published_at": "2026-12-01T08:11:00+00:00",
+    "fetched_at": "2026-12-01T22:15:53.177528+00:00"
+  },
+  {
+    "title": "Arm-Backed Nuvacore Raises $200M Series A",
+    "summary": "Nuvacore is finalizing a Series A round of over $200 million at a valuation of $2.2 billion to accelerate CPU technology development.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/arm-backed-nuvacore-raises-200m-at-2-2bn-valuation-2026-12/",
+    "published_at": "2026-12-01T06:15:53+00:00",
+    "fetched_at": "2026-12-01T22:15:53.177532+00:00"
+  },
+  {
+    "title": "Anglia Signs Pan-European Agreement with Zynalog",
+    "summary": "Anglia Components signed a pan-European franchise agreement with mixed-signal IC specialist Zynalog Semiconductor.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/anglia-signs-zynalog-semiconductor-2026-12/",
+    "published_at": "2026-12-01T06:11:39+00:00",
+    "fetched_at": "2026-12-01T22:15:53.177536+00:00"
+  },
+  {
+    "title": "Generative Bionics Builds Humanoid Robot in Six Months",
+    "summary": "Generative Bionics is developing humanoid robots that combine human biomechanics, physical AI, and industrial speed.",
+    "category": "Robotics",
+    "source_name": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
+    "published_at": "2026-12-01T05:34:29+00:00",
+    "fetched_at": "2026-12-01T22:15:53.177540+00:00"
+  },
+  {
     "title": "Canada Aims to Bridge Lab-to-Fab Semiconductor Skills Gap",
     "summary": "Canada is tackling its chip talent shortage through hands-on training, prototyping facilities, and expanded employer networks.",
     "category": "Electronics & Semiconductors",
@@ -9,228 +189,84 @@
     "fetched_at": "2026-12-01T00:45:50.764584+00:00"
   },
   {
-    "title": "Imec and SK Hynix Study Coarse-Grained 3D HBM-on-GPU Access",
-    "summary": "Researchers published a study analyzing dense fine-pitch TSV integration to address the memory bandwidth bottleneck in 3D-stacked systems.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
-    "published_at": "2026-11-30T21:57:15+00:00",
-    "fetched_at": "2026-12-01T00:45:50.764596+00:00"
-  },
-  {
-    "title": "Researchers Analyze Masks and Mirrors for Beyond-EUV Lithography",
-    "summary": "University of Hyogo researchers investigated nitride-based optics to improve performance and control kinetic roughness for beyond-EUV lithography.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography/",
-    "published_at": "2026-11-30T21:40:51+00:00",
-    "fetched_at": "2026-12-01T00:45:50.764601+00:00"
-  },
-  {
-    "title": "Eco Wave Power Explores Wave Energy Expansion in Africa",
-    "summary": "Eco Wave Power received a Letter of Intent from an African utility to explore up to 100 MW of wave energy capacity.",
+    "title": "Adaptive Phase Selection for Stator High-Impedance Grounding Faults",
+    "summary": "An adaptive phase selection method addresses winding parameter asymmetry and nonlinear potential distribution in pumped storage generator-motor stator grounding protection.",
     "category": "Energy",
-    "source_name": "Renewable Energy World",
-    "source_url": "https://www.renewableenergyworld.com/hydro-power/tidal-wave-energy/eco-wave-power-to-explore-potential-wave-energy-expansion-in-africa/",
-    "published_at": "2026-11-30T21:34:35+00:00",
-    "fetched_at": "2026-12-01T00:45:50.764606+00:00"
-  },
-  {
-    "title": "Reinforcement-Tuned Small Language Models Optimize Analog Circuits",
-    "summary": "Researchers from MIT, Analog Devices, and IBM published a study on using reinforcement-tuned small language models for multi-turn analog circuit optimization.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm/",
-    "published_at": "2026-11-30T17:48:31+00:00",
-    "fetched_at": "2026-12-01T00:45:53.751124+00:00"
-  },
-  {
-    "title": "Mott Neurons Integrated With Spintronic Memory for Spiking Neural Networks",
-    "summary": "Max Planck Institute researchers demonstrated a hybrid compute-and-store core that integrates Mott neurons and spintronic memories for event-driven spiking neural networks.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/",
-    "published_at": "2026-11-30T17:31:09+00:00",
-    "fetched_at": "2026-12-01T00:45:53.751134+00:00"
-  },
-  {
-    "title": "ChipArc Multi-Agent System Generates and Repairs RTL Code",
-    "summary": "Researchers at imec introduced ChipArc, a multi-agent framework designed for auditable RTL generation, repair, and optimization using verifier-gated memory.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/",
-    "published_at": "2026-11-30T17:15:07+00:00",
-    "fetched_at": "2026-12-01T00:45:53.751139+00:00"
-  },
-  {
-    "title": "ECClipse Bypasses On-Die ECC for DDR5 Rowhammer Characterization",
-    "summary": "Researchers from ETH Zurich and Google published a method to bypass on-die ECC in order to study Rowhammer susceptibility in DDR5 devices.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google/",
-    "published_at": "2026-11-30T17:06:39+00:00",
-    "fetched_at": "2026-12-01T00:45:53.751142+00:00"
-  },
-  {
-    "title": "Weebit Nano Launches Weebit Matrix IMC Research Programme",
-    "summary": "Weebit Nano launched its Weebit Matrix in-memory computing research programme, as discussed at Electronica.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/electronica/electronica-video-interview-weebit-nano-launches-weebit-matrix-imc-research-programme-2026-11/",
-    "published_at": "2026-11-30T16:34:55+00:00",
-    "fetched_at": "2026-12-01T00:45:53.751146+00:00"
-  },
-  {
-    "title": "Ati Robotics Uses Cloud Simulation to Validate Sherpa AMR",
-    "summary": "Ati Robotics implemented a cloud simulation platform to handle structural and mechanical checks for its Sherpa AMR across international teams.",
-    "category": "Robotics",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/ati-robotics-uses-cloud-simulation-to-validate-sherpa-amr/",
-    "published_at": "2026-11-30T15:33:26+00:00",
-    "fetched_at": "2026-12-01T00:45:53.751149+00:00"
-  },
-  {
-    "title": "Eastern Green Links 3 and 4 Enter Planning",
-    "summary": "The Planning Inspectorate accepted applications for the National Grid's Eastern Green Link 3 and 4 projects.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/eastern-green-links-3-and-4-enter-planning-examination-30-11-2026/",
-    "published_at": "2026-11-30T13:49:53+00:00",
-    "fetched_at": "2026-11-30T14:47:18.926132+00:00"
-  },
-  {
-    "title": "Tiny Solar Houseboat Built by David Rule",
-    "summary": "A builder has created an 8-foot solar-assisted houseboat featuring electric propulsion and compact living space.",
-    "category": "Mechanical",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/marine/tinytanic-houseboat-david-rule/",
-    "published_at": "2026-11-30T13:44:24+00:00",
-    "fetched_at": "2026-11-30T14:47:18.926146+00:00"
-  },
-  {
-    "title": "Isar Aerospace Unveils Spectrum Super Heavy",
-    "summary": "Isar Aerospace revealed a 101-meter reusable launch vehicle designed to deliver 50 tons.",
-    "category": "Aerospace",
-    "source_name": "NASASpaceflight",
-    "source_url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-    "published_at": "2026-11-30T13:04:28+00:00",
-    "fetched_at": "2026-11-30T14:47:18.926152+00:00"
-  },
-  {
-    "title": "LISA Space Observatory Could Reveal Exoplanets",
-    "summary": "The LISA space observatory may detect hidden planets orbiting dead stars using gravitational waves.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/astronomy/exoplanets/ripples-in-space-time-detected-by-nasa-spacecraft-could-reveal-alien-worlds",
-    "published_at": "2026-11-30T13:00:54+00:00",
-    "fetched_at": "2026-11-30T14:47:18.926157+00:00"
-  },
-  {
-    "title": "Research Challenges Hearing Theory",
-    "summary": "New research reveals low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear.",
-    "category": "Biomedical",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
-    "published_at": "2026-11-30T12:34:53+00:00",
-    "fetched_at": "2026-11-30T14:47:18.926162+00:00"
-  },
-  {
-    "title": "Advantech Announces COM Express Module",
-    "summary": "Advantech will use Intel Atom P6900 processors in its upcoming SOM-5994 COM Express Basic Type 7 module.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/products/bus-systems-sbcs/com-express-basic-type-7-module-runs-on-intel-atom-p6900-2026-11/",
-    "published_at": "2026-11-30T11:14:05+00:00",
-    "fetched_at": "2026-11-30T14:47:18.926168+00:00"
-  },
-  {
-    "title": "DRAM Procurement Momentum May Slow",
-    "summary": "TrendForce reports a slight slowdown in overall DRAM procurement momentum due to various concerns.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/dram-demand-weakening-2026-11/",
-    "published_at": "2026-11-30T06:10:24+00:00",
-    "fetched_at": "2026-11-30T14:47:21.886272+00:00"
-  },
-  {
-    "title": "Electronic Hair Dye Developed",
-    "summary": "Researchers have created an innovative electronic hair dye designed to help read brain activity.",
-    "category": "Biomedical",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/technology/e-hair-dye-read-brain-activity/",
-    "published_at": "2026-11-30T04:03:00+00:00",
-    "fetched_at": "2026-11-30T14:47:21.886282+00:00"
-  },
-  {
-    "title": "Microscopic Structure Found in Deep-Sea Creature",
-    "summary": "Scientists discovered a specialized cellular structure in a deep-sea creature that houses nutrient-producing bacteria.",
-    "category": "Biomedical",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-    "published_at": "2026-11-30T02:03:01+00:00",
-    "fetched_at": "2026-11-30T14:47:21.886288+00:00"
-  },
-  {
-    "title": "New Insulin-Free Pathway to Fight Diabetes",
-    "summary": "Scientists discovered a new pathway in skeletal muscle that regulates blood sugar without insulin.",
-    "category": "Biomedical",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/diabetes/muscles-diabetes-insulin-pathway/",
-    "published_at": "2026-11-30T00:03:00+00:00",
-    "fetched_at": "2026-11-30T14:47:21.886293+00:00"
-  },
-  {
-    "title": "Review Examines Bamboo and Eggshell Composite for Prosthetics",
-    "summary": "This review examines the potential of combining chopped bamboo fiber and eggshell powder in polypropylene for lower-limb prosthetic components.",
-    "category": "Materials",
     "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/ecc062a58ce336a361a29ad994736b63e1798b80",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "fetched_at": "2026-11-29T12:49:41.986655+00:00"
+    "source_url": "https://www.semanticscholar.org/paper/ffd2b7ec45767d3433701a87e07d66a68cc11675",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "fetched_at": "2026-12-01T22:16:01.328765+00:00"
   },
   {
-    "title": "Integrated Hillside Housing System Designed for Landslide Resilience",
-    "summary": "This paper presents an integrated housing system combining biopolymer soil treatment, bio-engineering, micropiles, and siphon drainage to prevent landslides.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/b4a046478fe897fda0ac5d82d0d0afb1f9d813fb",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "fetched_at": "2026-11-29T12:49:41.986670+00:00"
-  },
-  {
-    "title": "Workshop Explores Cognitively-Aware Human-AI Programming Tools",
-    "summary": "This workshop explores AI assistants that infer a developer's cognitive state from gaze, interaction, and sensors to adapt their behavior accordingly.",
+    "title": "Compressive Sensing Framework for Acoustic Indoor Localization",
+    "summary": "A proposed sparse reconstruction framework uses compressive sensing and dictionary learning to reduce fingerprint database maintenance overhead in acoustic indoor localization.",
     "category": "Computing",
     "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/a60c2b7aced0b18b738edb54bc2773ebd0d04a44",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "fetched_at": "2026-11-29T12:49:41.986674+00:00"
+    "source_url": "https://www.semanticscholar.org/paper/fd94521ab567fd5c660f4abe8c1d292f1b1c66a5",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "fetched_at": "2026-12-01T22:16:01.328775+00:00"
   },
   {
-    "title": "WMT 2026 Focuses on Computational Materials for Interaction",
-    "summary": "This workshop bridges disciplines to explore smart materials capable of sensing, local data processing, and real-time adaptation for ubiquitous systems.",
+    "title": "3D-Printed Alkali-Activated Mortar Using Industrial Solid Wastes",
+    "summary": "Researchers developed a sustainable 3D-printing mortar utilizing ground granulated blast-furnace slag, fly ash, and steel slag sand, achieving a compressive strength of 67.94 MPa.",
     "category": "Materials",
     "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/92c2a6adae9ef2e1ad427a8c64ccecf98df1ee99",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "fetched_at": "2026-11-29T12:49:41.986678+00:00"
+    "source_url": "https://www.semanticscholar.org/paper/f8b22431fac58702eb5557d2b3729fb19f21c315",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "fetched_at": "2026-12-01T22:16:01.328779+00:00"
   },
   {
-    "title": "Digital Transformation in Oil and Gas Inspection and Commissioning",
-    "summary": "This integrative review analyzes how digital quality records, connected instruments, and analytics can improve electrical and instrumentation commissioning in oil and gas projects.",
+    "title": "Shared Energy Storage Planning Using LLMs and Deep Reinforcement Learning",
+    "summary": "An integrated framework combines large language model multiagent systems with deep reinforcement learning to optimize shared energy storage planning in multimicrogrids.",
     "category": "Energy",
     "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/0cf5feca0c8151b227aa261e559c93e4cdc08947",
-    "published_at": "2026-11-30T00:00:00+00:00",
-    "fetched_at": "2026-11-29T12:49:41.986681+00:00"
+    "source_url": "https://www.semanticscholar.org/paper/f7666fe865a4dcb13cb75de5c13145afd1ad70fa",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "fetched_at": "2026-12-01T22:16:01.328783+00:00"
   },
   {
-    "title": "Liquid-Core Mosquito Net Developed",
-    "summary": "Scientists developed a new mosquito net technology featuring a liquid core that oozes insecticide to combat resistant pests.",
-    "category": "Materials",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/good-thinking/liquid-core-mosquito-net/",
-    "published_at": "2026-11-29T22:03:00+00:00",
-    "fetched_at": "2026-11-30T14:47:21.886297+00:00"
+    "title": "Physics-Guided Machine Learning for Frozen Soil Thermal Conductivity",
+    "summary": "A physics-guided machine learning framework improves the prediction of frozen soil thermal conductivity and enhances model robustness under data scarcity.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/f3d6a24b0d1c33ece80e3b99fa2ba177fb111c99",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "fetched_at": "2026-12-01T22:16:01.328787+00:00"
+  },
+  {
+    "title": "Aerodynamic Analysis of High-Speed Trains and Perforated Windbreaks",
+    "summary": "CFD simulations demonstrate that perforated windbreaks significantly improve the aerodynamic stability of the CR450 high-speed train under crosswind conditions.",
+    "category": "Aerospace",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/f32402e616fa36145a7dd3555f80938a735321d4",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "fetched_at": "2026-12-01T22:16:01.328790+00:00"
+  },
+  {
+    "title": "Rock Fragmentation Mechanisms Across Strain-Rate Regimes",
+    "summary": "This study reviews rock fracture mechanisms and behavior across different strain-rate regimes to improve mechanical excavation and blasting operations.",
+    "category": "Mechanical",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/ecb8317c79d7d513a08b411d2510f1785488feb5",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "fetched_at": "2026-12-01T22:16:01.328794+00:00"
+  },
+  {
+    "title": "Space-Air-Ground Integrated Networks for 6G V2X Connectivity",
+    "summary": "Researchers examine space-air-ground integrated networks combining satellites and high-altitude platforms with terrestrial infrastructure to enhance 6G vehicle-to-everything connectivity.",
+    "category": "Aerospace",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/eaeb586dcd3d62dd227d642608f033b3fd61cab9",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "fetched_at": "2026-12-01T22:16:04.792805+00:00"
+  },
+  {
+    "title": "Low-Cost Motorcycle Washing in Engineering Education",
+    "summary": "A study explores integrating a low-cost motorcycle washing business into entrepreneurial learning for motorcycle engineering students.",
+    "category": "Mechanical",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/e8b85c79a585153295888b1c52ad0937d84349c7",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "fetched_at": "2026-12-01T22:16:04.792814+00:00"
   }
 ]
