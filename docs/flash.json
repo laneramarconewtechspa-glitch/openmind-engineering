@@ -1,5 +1,95 @@
 [
   {
+    "title": "Canada Aims to Bridge Lab-to-Fab Semiconductor Skills Gap",
+    "summary": "Canada is tackling its chip talent shortage through hands-on training, prototyping facilities, and expanded employer networks.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/canada-tackles-lab-to-fab-skills-gap/",
+    "published_at": "2026-12-01T00:00:00+00:00",
+    "fetched_at": "2026-12-01T00:45:50.764584+00:00"
+  },
+  {
+    "title": "Imec and SK Hynix Study Coarse-Grained 3D HBM-on-GPU Access",
+    "summary": "Researchers published a study analyzing dense fine-pitch TSV integration to address the memory bandwidth bottleneck in 3D-stacked systems.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
+    "published_at": "2026-11-30T21:57:15+00:00",
+    "fetched_at": "2026-12-01T00:45:50.764596+00:00"
+  },
+  {
+    "title": "Researchers Analyze Masks and Mirrors for Beyond-EUV Lithography",
+    "summary": "University of Hyogo researchers investigated nitride-based optics to improve performance and control kinetic roughness for beyond-EUV lithography.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/optical-analysis-of-masks-and-mirrors-for-beyond-euv-lithography/",
+    "published_at": "2026-11-30T21:40:51+00:00",
+    "fetched_at": "2026-12-01T00:45:50.764601+00:00"
+  },
+  {
+    "title": "Eco Wave Power Explores Wave Energy Expansion in Africa",
+    "summary": "Eco Wave Power received a Letter of Intent from an African utility to explore up to 100 MW of wave energy capacity.",
+    "category": "Energy",
+    "source_name": "Renewable Energy World",
+    "source_url": "https://www.renewableenergyworld.com/hydro-power/tidal-wave-energy/eco-wave-power-to-explore-potential-wave-energy-expansion-in-africa/",
+    "published_at": "2026-11-30T21:34:35+00:00",
+    "fetched_at": "2026-12-01T00:45:50.764606+00:00"
+  },
+  {
+    "title": "Reinforcement-Tuned Small Language Models Optimize Analog Circuits",
+    "summary": "Researchers from MIT, Analog Devices, and IBM published a study on using reinforcement-tuned small language models for multi-turn analog circuit optimization.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/optimizing-analog-circuits-with-reinforcement-tuned-small-language-models-mit-adi-ibm/",
+    "published_at": "2026-11-30T17:48:31+00:00",
+    "fetched_at": "2026-12-01T00:45:53.751124+00:00"
+  },
+  {
+    "title": "Mott Neurons Integrated With Spintronic Memory for Spiking Neural Networks",
+    "summary": "Max Planck Institute researchers demonstrated a hybrid compute-and-store core that integrates Mott neurons and spintronic memories for event-driven spiking neural networks.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/direct-integration-of-mott-neurons-and-spintronic-memory-for-spiking-neural-networks-max-planck/",
+    "published_at": "2026-11-30T17:31:09+00:00",
+    "fetched_at": "2026-12-01T00:45:53.751134+00:00"
+  },
+  {
+    "title": "ChipArc Multi-Agent System Generates and Repairs RTL Code",
+    "summary": "Researchers at imec introduced ChipArc, a multi-agent framework designed for auditable RTL generation, repair, and optimization using verifier-gated memory.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/verifier-controlled-multi-agent-ai-for-rtl-generation-repair-and-optimization-imec/",
+    "published_at": "2026-11-30T17:15:07+00:00",
+    "fetched_at": "2026-12-01T00:45:53.751139+00:00"
+  },
+  {
+    "title": "ECClipse Bypasses On-Die ECC for DDR5 Rowhammer Characterization",
+    "summary": "Researchers from ETH Zurich and Google published a method to bypass on-die ECC in order to study Rowhammer susceptibility in DDR5 devices.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/bypassing-on-die-ecc-to-characterize-ddr5-rowhammer-eth-zurich-google/",
+    "published_at": "2026-11-30T17:06:39+00:00",
+    "fetched_at": "2026-12-01T00:45:53.751142+00:00"
+  },
+  {
+    "title": "Weebit Nano Launches Weebit Matrix IMC Research Programme",
+    "summary": "Weebit Nano launched its Weebit Matrix in-memory computing research programme, as discussed at Electronica.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/electronica/electronica-video-interview-weebit-nano-launches-weebit-matrix-imc-research-programme-2026-11/",
+    "published_at": "2026-11-30T16:34:55+00:00",
+    "fetched_at": "2026-12-01T00:45:53.751146+00:00"
+  },
+  {
+    "title": "Ati Robotics Uses Cloud Simulation to Validate Sherpa AMR",
+    "summary": "Ati Robotics implemented a cloud simulation platform to handle structural and mechanical checks for its Sherpa AMR across international teams.",
+    "category": "Robotics",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/ati-robotics-uses-cloud-simulation-to-validate-sherpa-amr/",
+    "published_at": "2026-11-30T15:33:26+00:00",
+    "fetched_at": "2026-12-01T00:45:53.751149+00:00"
+  },
+  {
     "title": "Eastern Green Links 3 and 4 Enter Planning",
     "summary": "The Planning Inspectorate accepted applications for the National Grid's Eastern Green Link 3 and 4 projects.",
     "category": "Civil & Infrastructure",
@@ -142,23 +232,5 @@
     "source_url": "https://newatlas.com/good-thinking/liquid-core-mosquito-net/",
     "published_at": "2026-11-29T22:03:00+00:00",
     "fetched_at": "2026-11-30T14:47:21.886297+00:00"
-  },
-  {
-    "title": "Tiny Vineyard House Features Retractable Roof and Floor Furniture",
-    "summary": "Architect Lautaro Esain has built a 33-square-meter dwelling featuring a roof that opens above the main room and furniture that folds into the floor.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/tiny-houses/tiny-vineyard-house-lautaro-esain/",
-    "published_at": "2026-11-27T20:12:54+00:00",
-    "fetched_at": "2026-11-27T20:32:22.317586+00:00"
-  },
-  {
-    "title": "Penguin Revives Retired DDR4 for AI Servers",
-    "summary": "Enterprises are being encouraged to reuse older DDR4 DRAM to meet memory expansion demands for AI servers.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/penguin-revives-retired-ddr4-for-ai-servers/",
-    "published_at": "2026-11-27T19:17:00+00:00",
-    "fetched_at": "2026-11-27T20:32:22.317599+00:00"
   }
 ]
