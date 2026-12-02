@@ -1,5 +1,59 @@
 [
   {
+    "title": "Smart Fabric Uses Mild Electric Shocks to Combat Chronic Pain",
+    "summary": "Researchers developed a new smart fabric that utilizes mild electric shocks to help patients suffering from chronic pain.",
+    "category": "Biomedical",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/chronic-pain/tens-fabric-relieves-pain/",
+    "published_at": "2026-12-02T08:59:58+00:00",
+    "fetched_at": "2026-12-02T09:52:34.576519+00:00"
+  },
+  {
+    "title": "HiPEAC 2027 Experiences Growth in Papers and Workshops",
+    "summary": "The HiPEAC conference reported increased corporate demand and a rise in research paper submissions for its upcoming event.",
+    "category": "Computing",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/hipeac-2027-sees-surge-in-research-papers-and-corporate-workshops/",
+    "published_at": "2026-12-02T08:45:00+00:00",
+    "fetched_at": "2026-12-02T09:52:34.576532+00:00"
+  },
+  {
+    "title": "Thales and Cisco Partner for European Orbital Datacenters",
+    "summary": "Thales Alenia Space and Cisco are collaborating to build Europe's first secure and energy-efficient space computing infrastructure.",
+    "category": "Aerospace",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/thales-and-cisco-to-build-european-orbital-datacentres-2026-12/",
+    "published_at": "2026-12-02T07:00:46+00:00",
+    "fetched_at": "2026-12-02T09:52:34.576536+00:00"
+  },
+  {
+    "title": "WSTS Forecasts Global Semiconductor Market to Reach $2.6 Trillion",
+    "summary": "Driven by AI demand, the global semiconductor market is projected to surge 44 percent in 2027 according to WSTS forecasts.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/semi-market-to-hit-2-6trn-in-2027-says-wsts-2026-12/",
+    "published_at": "2026-12-02T06:10:54+00:00",
+    "fetched_at": "2026-12-02T09:52:34.576540+00:00"
+  },
+  {
+    "title": "Furion Taran Electric Superbike Features 326 HP and AWD",
+    "summary": "French maker Furion revealed the Taran electric superbike featuring two-wheel drive, a counter-rotating front motor, and 326 horsepower.",
+    "category": "Mechanical",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/motorcycles/furion-taran/",
+    "published_at": "2026-12-02T06:07:37+00:00",
+    "fetched_at": "2026-12-02T09:52:36.877753+00:00"
+  },
+  {
+    "title": "Humanoid Robots Expand into Semiconductor Manufacturing",
+    "summary": "Humanoid robots are increasingly expanding into clean room operations and automation within semiconductor manufacturing facilities.",
+    "category": "Robotics",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/humanoid-robots-expand-in-semiconductor-manufacturing/",
+    "published_at": "2026-12-01T22:23:14+00:00",
+    "fetched_at": "2026-12-02T09:52:36.877762+00:00"
+  },
+  {
     "title": "Cells Use RNA Quality-Control in Low Oxygen",
     "summary": "New research shows that cells call on an RNA quality-control system to cope with low levels of oxygen.",
     "category": "Biomedical",
@@ -214,59 +268,5 @@
     "source_url": "https://www.semanticscholar.org/paper/f8b22431fac58702eb5557d2b3729fb19f21c315",
     "published_at": "2026-12-01T00:00:00+00:00",
     "fetched_at": "2026-12-01T22:16:01.328779+00:00"
-  },
-  {
-    "title": "Shared Energy Storage Planning Using LLMs and Deep Reinforcement Learning",
-    "summary": "An integrated framework combines large language model multiagent systems with deep reinforcement learning to optimize shared energy storage planning in multimicrogrids.",
-    "category": "Energy",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/f7666fe865a4dcb13cb75de5c13145afd1ad70fa",
-    "published_at": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-01T22:16:01.328783+00:00"
-  },
-  {
-    "title": "Physics-Guided Machine Learning for Frozen Soil Thermal Conductivity",
-    "summary": "A physics-guided machine learning framework improves the prediction of frozen soil thermal conductivity and enhances model robustness under data scarcity.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/f3d6a24b0d1c33ece80e3b99fa2ba177fb111c99",
-    "published_at": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-01T22:16:01.328787+00:00"
-  },
-  {
-    "title": "Aerodynamic Analysis of High-Speed Trains and Perforated Windbreaks",
-    "summary": "CFD simulations demonstrate that perforated windbreaks significantly improve the aerodynamic stability of the CR450 high-speed train under crosswind conditions.",
-    "category": "Aerospace",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/f32402e616fa36145a7dd3555f80938a735321d4",
-    "published_at": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-01T22:16:01.328790+00:00"
-  },
-  {
-    "title": "Rock Fragmentation Mechanisms Across Strain-Rate Regimes",
-    "summary": "This study reviews rock fracture mechanisms and behavior across different strain-rate regimes to improve mechanical excavation and blasting operations.",
-    "category": "Mechanical",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/ecb8317c79d7d513a08b411d2510f1785488feb5",
-    "published_at": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-01T22:16:01.328794+00:00"
-  },
-  {
-    "title": "Space-Air-Ground Integrated Networks for 6G V2X Connectivity",
-    "summary": "Researchers examine space-air-ground integrated networks combining satellites and high-altitude platforms with terrestrial infrastructure to enhance 6G vehicle-to-everything connectivity.",
-    "category": "Aerospace",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/eaeb586dcd3d62dd227d642608f033b3fd61cab9",
-    "published_at": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-01T22:16:04.792805+00:00"
-  },
-  {
-    "title": "Low-Cost Motorcycle Washing in Engineering Education",
-    "summary": "A study explores integrating a low-cost motorcycle washing business into entrepreneurial learning for motorcycle engineering students.",
-    "category": "Mechanical",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/e8b85c79a585153295888b1c52ad0937d84349c7",
-    "published_at": "2026-12-01T00:00:00+00:00",
-    "fetched_at": "2026-12-01T22:16:04.792814+00:00"
   }
 ]
