@@ -1,18 +1,11 @@
 {
-  "count": 7141,
+  "count": 7224,
   "funnel": {
-    "analyzed": 7028,
-    "relevant": 4722,
-    "substantive": 4401
+    "analyzed": 7111,
+    "relevant": 4795,
+    "substantive": 4472
   },
   "history": [
-    {
-      "d": "2026-10-04",
-      "total": 1395,
-      "analyzed": 17,
-      "relevant": 14,
-      "accepted": 13
-    },
     {
       "d": "2026-10-05",
       "total": 1429,
@@ -425,6 +418,13 @@
       "analyzed": 34,
       "relevant": 29,
       "accepted": 24
+    },
+    {
+      "d": "2026-12-03",
+      "total": 7224,
+      "analyzed": 83,
+      "relevant": 73,
+      "accepted": 71
     }
   ]
 }
