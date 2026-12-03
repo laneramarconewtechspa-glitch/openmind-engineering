@@ -1,5 +1,212 @@
 [
   {
+    "title": "New Book Introduces Generative AI for Civil Engineering",
+    "summary": "A new practitioner's guide explores how civil engineers can leverage artificial intelligence to enhance efficiency and decision-making.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/3d0a8e1f108268767cb0da37283cb2256c342fb8",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "fetched_at": "2026-12-03T14:23:28.868548+00:00"
+  },
+  {
+    "title": "Welsh Rail Testing Facility Suspended",
+    "summary": "The Welsh Government is suspending investment in a rail innovation and testing centre after failing to secure commercial backing.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/state-of-the-art-welsh-rail-testing-facility-suspended-as-energy-park-and-data-centre-being-explored-03-12-2026/",
+    "published_at": "2026-12-03T14:02:41+00:00",
+    "fetched_at": "2026-12-03T14:23:28.868563+00:00"
+  },
+  {
+    "title": "Alstom Wins £1.7bn Train Order for Southeastern",
+    "summary": "The UK Government has confirmed a £1.7bn order for 149 new trains from Alstom in the country's largest-ever mainline train purchase.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/uks-biggest-train-order-sees-alstom-win-1-7bn-contract-to-replace-southeasterns-ageing-fleet-03-12-2026/",
+    "published_at": "2026-12-03T13:53:19+00:00",
+    "fetched_at": "2026-12-03T14:23:28.868573+00:00"
+  },
+  {
+    "title": "Jingbei Tongyu Supply Chain Model for Electronics",
+    "summary": "Jingbei Tongyu's distribution and manufacturing model tackles electronics supply risks with stock, sourcing, and custom connectors.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/",
+    "published_at": "2026-12-03T13:51:37+00:00",
+    "fetched_at": "2026-12-03T14:23:28.868579+00:00"
+  },
+  {
+    "title": "Podcast Explores High-Power Laser Measurements",
+    "summary": "Thomas White discusses the NSF Diagnostics for Extreme Light collaboration and improving precision measurements at laser facilities.",
+    "category": "Other Engineering",
+    "source_name": "NSF",
+    "source_url": "https://www.nsf.gov/news/podcast-lasers-so-powerful-we-cant-measure-them",
+    "published_at": "2026-12-03T13:17:29+00:00",
+    "fetched_at": "2026-12-03T14:23:28.868585+00:00"
+  },
+  {
+    "title": "Chicago’s Metra Prepares for Battery-Powered Trains",
+    "summary": "Chicago commuter railroad Metra ordered eight battery-powered trains from Stadler to run on its South Side branch starting in 2028.",
+    "category": "Civil & Infrastructure",
+    "source_name": "IEEE Spectrum",
+    "source_url": "https://spectrum.ieee.org/chicago-metra-train-battery-electric",
+    "published_at": "2026-12-03T13:00:01+00:00",
+    "fetched_at": "2026-12-03T14:23:28.868592+00:00"
+  },
+  {
+    "title": "DLR Extension to Thamesmead Nears Planning Stage",
+    "summary": "The Docklands Light Railway extension to Beckton Riverside and Thamesmead is expected to seek planning approval in spring 2027.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/dlr-extension-to-thamesmead-moves-closer-to-planning-submission-03-12-2026/",
+    "published_at": "2026-12-03T12:51:07+00:00",
+    "fetched_at": "2026-12-03T14:23:28.868597+00:00"
+  },
+  {
+    "title": "Selkirk Tiny House Offers Single-Floor Living",
+    "summary": "The Selkirk tiny house provides a single-floor home with 512 square feet of space and room to sleep up to six people.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/tiny-houses/selkirk-mint/",
+    "published_at": "2026-12-03T12:03:00+00:00",
+    "fetched_at": "2026-12-03T14:23:28.868602+00:00"
+  },
+  {
+    "title": "Trimble Adds Beard Equipment to Technology Network",
+    "summary": "Florida-based dealer Beard Equipment will offer grade control, positioning systems, and correction services from Trimble.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/trimble-adds-beard-equipment-to-technology-outlet-network/",
+    "published_at": "2026-12-03T11:42:22+00:00",
+    "fetched_at": "2026-12-03T14:23:28.868607+00:00"
+  },
+  {
+    "title": "Samtec Launches Single-Row Tiger Eye Connectors",
+    "summary": "Samtec is releasing single-row, 2.00 mm pitch wire-to-board and board-to-board Tiger Eye interconnects designed for rugged environments.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/products/connectors/samtec-single-row-tiger-eye-connectors-rise-up-to-the-rugged-challenge-2026-12/",
+    "published_at": "2026-12-03T11:35:41+00:00",
+    "fetched_at": "2026-12-03T14:24:17.516123+00:00"
+  },
+  {
+    "title": "Accenture Launches Lakehouse Lab for Federal Agencies",
+    "summary": "The Databricks-powered capability helps federal agencies move beyond AI pilots to deploy secure, enterprise-scale intelligence.",
+    "category": "Computing",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/accenture-launches-lakehouse-lab-for-federal-agencies/",
+    "published_at": "2026-12-03T11:14:44+00:00",
+    "fetched_at": "2026-12-03T14:24:17.516133+00:00"
+  },
+  {
+    "title": "Göpel Electronic Extends Automotive Test with PCIe System",
+    "summary": "Göpel electronic is introducing a PCIe-based version of its 6242 Automotive Ethernet Platform to support demanding vehicle network testing.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/products/test-measurement-products/gopel-electronic-extends-automotive-test-with-pcie-based-system-2026-12/",
+    "published_at": "2026-12-03T10:46:58+00:00",
+    "fetched_at": "2026-12-03T14:24:17.516141+00:00"
+  },
+  {
+    "title": "UK Opens Advanced Nuclear Pipeline with Hartlepool Project",
+    "summary": "The UK government has added plans for 12 X-energy advanced reactors at Hartlepool to its new advanced nuclear project pipeline.",
+    "category": "Energy",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/uks-advanced-nuclear-pipeline-opens-with-x-energy-and-centricas-hartlepool-project-03-12-2026/",
+    "published_at": "2026-12-03T10:14:23+00:00",
+    "fetched_at": "2026-12-03T14:24:17.516145+00:00"
+  },
+  {
+    "title": "Metal-Fueled Jet Engine Concept Aims at Hypersonic Speeds",
+    "summary": "Researchers at Nanchang Hangkong University replaced kerosene with metal powder in a jet engine exhaust test to achieve higher energy density.",
+    "category": "Aerospace",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/aircraft/metal-powder-afterburner-turbojet-ground-test/",
+    "published_at": "2026-12-03T08:57:00+00:00",
+    "fetched_at": "2026-12-03T14:24:17.516150+00:00"
+  },
+  {
+    "title": "Lab-Grown Embryo Models Reveal Differences from Real Embryos",
+    "summary": "Researchers created a detailed molecular map of early human development revealing surprising differences between lab-grown and real human embryos.",
+    "category": "Biomedical",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
+    "published_at": "2026-12-03T08:18:01+00:00",
+    "fetched_at": "2026-12-03T14:24:17.516154+00:00"
+  },
+  {
+    "title": "Data Center Power Systems Face Growing Cybersecurity Threats",
+    "summary": "Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground/",
+    "published_at": "2026-12-03T08:02:58+00:00",
+    "fetched_at": "2026-12-03T14:24:17.516158+00:00"
+  },
+  {
+    "title": "Scalable Framework for Verifying UCIe.mem Chiplet Systems",
+    "summary": "A flexible verification framework has been introduced to accommodate different levels of UCIe.mem integration for chiplet-based compute and memory systems.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
+    "published_at": "2026-12-03T08:01:51+00:00",
+    "fetched_at": "2026-12-03T14:24:25.105981+00:00"
+  },
+  {
+    "title": "Automotive Autonomy Raises New Chip Design Challenges",
+    "summary": "While some automotive functions already qualify as physical AI, expanding autonomy introduces new challenges for chip design, verification, and functional safety.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/are-automobiles-physical-ai/",
+    "published_at": "2026-12-03T08:01:48+00:00",
+    "fetched_at": "2026-12-03T14:24:25.105990+00:00"
+  },
+  {
+    "title": "Design Aid Accelerates High-Reliability PoL Converters",
+    "summary": "A new design aid helps quickly evaluate rad-hard point-of-load converter designs and review their expected performance.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/accelerating-high-reliability-pol-converter-design/",
+    "published_at": "2026-12-03T08:01:32+00:00",
+    "fetched_at": "2026-12-03T14:24:25.105996+00:00"
+  },
+  {
+    "title": "Tesla Talks with Intel Following Terafab Lithography Hitch",
+    "summary": "A delay in installing an EUV lithography tool at a prototype production line has led Tesla to discuss contingency plans with Intel.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/terafab-hitch-sends-tesla-to-intel-for-foundry-talks-2026-12/",
+    "published_at": "2026-12-03T06:15:29+00:00",
+    "fetched_at": "2026-12-03T14:24:25.106000+00:00"
+  },
+  {
+    "title": "Cerebras and Nvidia Partner to Accelerate AI Agents",
+    "summary": "Cerebras and Nvidia announced a multi-year strategic collaboration combining accelerated computing and inference software with the Wafer Scale Engine.",
+    "category": "Computing",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/cerebras-and-nvidia-2026-12/",
+    "published_at": "2026-12-03T06:12:52+00:00",
+    "fetched_at": "2026-12-03T14:24:25.106005+00:00"
+  },
+  {
+    "title": "Q3 NAND Flash Shipments and Revenues Rise",
+    "summary": "Counterpoint Research reports that Q3 NAND bit shipments grew 14% year-over-year while revenues surged 400%.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/q3-nand-bits-up-14-yoy-while-revenue-up-400-2026-12/",
+    "published_at": "2026-12-03T06:11:54+00:00",
+    "fetched_at": "2026-12-03T14:24:25.106009+00:00"
+  },
+  {
+    "title": "Semiconductor Discovery Challenges Solar Energy Rule",
+    "summary": "Scientists discovered a semiconductor that strongly absorbs sunlight while cutting electrical charge loss by about 75% compared to conventional materials.",
+    "category": "Energy",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+    "published_at": "2026-12-03T03:23:42+00:00",
+    "fetched_at": "2026-12-03T14:24:25.106013+00:00"
+  },
+  {
     "title": "SafeWorld Partners With NVIDIA for Robotics Safety Testing",
     "summary": "SafeWorld is collaborating with NVIDIA to use its safety testing workflow and benchmarks to develop safety policies for agentic robots.",
     "category": "Robotics",
@@ -27,246 +234,39 @@
     "fetched_at": "2026-12-03T03:24:41.023894+00:00"
   },
   {
-    "title": "Wooden Satellite Experiment Arrives at ISS",
-    "summary": "The ArboSat experiment has arrived at the ISS to test if compressed wood can replace aluminum in satellites.",
-    "category": "Materials",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/satellites/could-satellites-be-made-of-wood-arbosat-experiment-arrives-at-iss-for-an-in-space-test",
-    "published_at": "2026-12-02T18:00:00+00:00",
-    "fetched_at": "2026-12-03T03:24:41.023899+00:00"
-  },
-  {
-    "title": "Enchanted Tools Enters Liquidation and Seeks Buyer",
-    "summary": "Enchanted Tools has entered liquidation and is seeking a buyer after failing to close a funding round.",
-    "category": "Robotics",
-    "source_name": "The Robot Report",
-    "source_url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
-    "published_at": "2026-12-02T17:34:07+00:00",
-    "fetched_at": "2026-12-03T03:24:41.023903+00:00"
-  },
-  {
-    "title": "Huawei Convicted of Trade Secret Theft and Fraud",
-    "summary": "A New York City jury convicted telecom giant Huawei on 10 counts of theft of trade secrets, fraud, and sanctions violations.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "IEEE Spectrum",
-    "source_url": "https://spectrum.ieee.org/huawei-trial-implications-for-6g",
-    "published_at": "2026-12-02T17:04:49+00:00",
-    "fetched_at": "2026-12-03T03:24:44.195014+00:00"
-  },
-  {
-    "title": "Eagle X Radio-Controlled Bird Flies by Flapping Wings",
-    "summary": "The Eagle X is a radio-controlled model that mimics a real bird by flying with flapping wings.",
-    "category": "Robotics",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/drones/eagle-x-flapping-wing-drone/",
-    "published_at": "2026-12-02T16:40:05+00:00",
-    "fetched_at": "2026-12-03T03:24:44.195023+00:00"
-  },
-  {
-    "title": "Gaia Spacecraft Releases Massive New Map of 2.8 Billion Stars",
-    "summary": "The retired Gaia spacecraft's latest data release maps billions of stars, thousands of exoplanets, and multiple black holes.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
-    "published_at": "2026-12-02T16:14:31+00:00",
-    "fetched_at": "2026-12-03T03:24:44.195027+00:00"
-  },
-  {
-    "title": "Chemists Discover Enzyme Preference for Molecular Loops",
-    "summary": "Chemists demonstrated for the first time that certain enzymes preferentially target bonds based on three-dimensional molecular connectivity.",
-    "category": "Biomedical",
-    "source_name": "MIT News",
-    "source_url": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
-    "published_at": "2026-12-02T16:00:00+00:00",
-    "fetched_at": "2026-12-03T03:24:44.195032+00:00"
-  },
-  {
-    "title": "Rapidtek Completes $9.1 Million Capital Increase",
-    "summary": "RF testing specialist Rapidtek completed a $9.1 million capital increase to expand overseas business and manufacturing capacity.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/finance/rapidtek-completes-9-1m-capital-increase-to-boost-rf-testing-development-2026-12/",
-    "published_at": "2026-12-02T15:21:10+00:00",
-    "fetched_at": "2026-12-03T03:24:44.195036+00:00"
-  },
-  {
-    "title": "Tree Felling Begins for Inverness Link Road Project",
-    "summary": "Tree felling and vegetation clearance for a road linking the A9 and A96 in Inverness is scheduled to begin later this month.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/tree-felling-work-to-begin-ahead-of-planned-inverness-link-road-construction-02-12-2026/",
-    "published_at": "2026-12-02T14:41:32+00:00",
-    "fetched_at": "2026-12-03T03:24:44.195040+00:00"
-  },
-  {
-    "title": "AI Accelerates Analog Circuit Design",
-    "summary": "Physics-aware AI models are being used to accelerate analog circuit design and automate simulation and verification.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/can-ai-master-the-art-of-analog-design/",
-    "published_at": "2026-12-02T14:00:00+00:00",
-    "fetched_at": "2026-12-03T03:24:47.052127+00:00"
-  },
-  {
-    "title": "ADI Technology Powers Humanoid Robot Hands",
-    "summary": "Analog Devices sensing, motor control, and edge intelligence enable humanoid robot hands to grasp objects with precision.",
-    "category": "Robotics",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/how-adi-technology-powers-dexterous-manipulation-in-humanoid-robots/",
-    "published_at": "2026-12-02T13:56:36+00:00",
-    "fetched_at": "2026-12-03T03:24:47.052136+00:00"
-  },
-  {
-    "title": "Nature-Based Solutions May Reduce Wildfire Vulnerability",
-    "summary": "A new national modeling study suggests nature-based solutions could cut England’s wildfire-vulnerable land by about 84 percent.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/nature-based-solutions-could-cut-englands-most-wildfire-vulnerable-land-by-84-study-suggests-02-12-2026/",
-    "published_at": "2026-12-02T13:01:59+00:00",
-    "fetched_at": "2026-12-03T03:24:47.052142+00:00"
-  },
-  {
-    "title": "Russia Targets 2028 for Luna-26 Moon Mission",
-    "summary": "Russia aims to return to the moon by the end of the decade using its Luna-26 lunar orbiter.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/astronomy/moon/can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-luna-26-moon-mission",
-    "published_at": "2026-12-02T13:00:00+00:00",
-    "fetched_at": "2026-12-03T03:24:47.052146+00:00"
-  },
-  {
-    "title": "Europe Studies Reusable Capsules as Orbital Weapons",
-    "summary": "ATMOS Space Cargo and MBDA Deutschland agreed to study combining orbital transport technology with military payloads.",
-    "category": "Aerospace",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/military/atmos-mbda-partner-orbital-deep-strike-weapons-concept/",
-    "published_at": "2026-12-02T12:48:45+00:00",
-    "fetched_at": "2026-12-03T03:24:47.052149+00:00"
-  },
-  {
-    "title": "AGI Unattainable Through Text-Only Training",
-    "summary": "Yann LeCun states that artificial intelligence cannot reach human-level intelligence through training on text alone.",
-    "category": "Computing",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/blogs/mannerisms/genius/agi-unattainable-by-training-ai-models-exclusively-on-text-el-2026-12/",
-    "published_at": "2026-12-02T12:30:06+00:00",
-    "fetched_at": "2026-12-03T03:24:47.052153+00:00"
-  },
-  {
-    "title": "Isar Aerospace Plans Spectrum Super Heavy Launcher",
-    "summary": "Isar Aerospace announced the development of the Spectrum Super Heavy launch vehicle featuring a reusable first stage.",
-    "category": "Aerospace",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/isar-aerospace-plans-reusable-spectrum-super-heavy-launcher-2026-12/",
-    "published_at": "2026-12-02T11:34:29+00:00",
-    "fetched_at": "2026-12-03T03:24:47.052157+00:00"
-  },
-  {
-    "title": "Kalman Policy Gradient Improves Natural Gradient Optimization",
-    "summary": "Researchers introduce Kalman Policy Gradient, a recursive state estimation algorithm that matches natural policy gradient convergence rates with high computational efficiency.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.03626v1",
-    "published_at": "2026-12-02T11:10:33+00:00",
-    "fetched_at": "2026-12-03T03:24:50.650720+00:00"
-  },
-  {
-    "title": "Pilot-Length Design for Quantization-Aware Channel Tracking in IoT",
-    "summary": "A complexity-constrained pilot-length design is investigated for quantization-aware channel tracking in high-rate IoT uplinks using distributed massive MIMO systems.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.03625v1",
-    "published_at": "2026-12-02T11:10:18+00:00",
-    "fetched_at": "2026-12-03T03:24:50.650730+00:00"
-  },
-  {
-    "title": "PRIMEX-Based Fusion for Multi-Target Tracking in UAV Networks",
-    "summary": "A PRIMEX-based labeled random finite set fusion approach is proposed for redundancy-aware multi-target tracking in communication-constrained UAV networks.",
-    "category": "Aerospace",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.03604v1",
-    "published_at": "2026-12-02T10:58:21+00:00",
-    "fetched_at": "2026-12-03T03:24:50.650734+00:00"
-  },
-  {
-    "title": "Integrated Sensing and Communication for Autonomous Vehicles",
-    "summary": "An end-to-end ISAC framework is presented to merge wireless communication and sensing functions for connected autonomous vehicles using a unified MIMO-OFDM structure.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.03602v1",
-    "published_at": "2026-12-02T10:58:04+00:00",
-    "fetched_at": "2026-12-03T03:24:50.650738+00:00"
-  },
-  {
-    "title": "Detectability Analysis Using Finite Memory Detectors",
-    "summary": "Researchers develop analytical tools using finite memory detectors to evaluate system anomaly detection effectiveness and reduce false alarm risks in industrial control applications.",
-    "category": "Mechanical",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.03600v1",
-    "published_at": "2026-12-02T10:55:14+00:00",
-    "fetched_at": "2026-12-03T03:24:50.650742+00:00"
-  },
-  {
-    "title": "Hardware-Aware Neural Architecture Search for IMC Accelerators",
-    "summary": "A comprehensive review examines hardware-aware neural architecture search techniques specifically tailored for in-memory computing deep learning accelerators.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.03598v1",
-    "published_at": "2026-12-02T10:53:26+00:00",
-    "fetched_at": "2026-12-03T03:24:50.650745+00:00"
-  },
-  {
-    "title": "Complete3D Framework for Unified 3D Scene Reconstruction",
-    "summary": "Complete3D is presented as a unified framework for 3D scene reconstruction and completion from partial captures to support robot simulation and embodied AI.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.03578v1",
-    "published_at": "2026-12-02T10:37:29+00:00",
-    "fetched_at": "2026-12-03T03:24:50.650749+00:00"
-  },
-  {
-    "title": "Galliford Try Appointed to Eastern Green Link 4 Project",
-    "summary": "National Grid has appointed Galliford Try to deliver nearly 100 million pounds of work alongside Siemens Energy and Prysmian.",
-    "category": "Energy",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/national-grid-appoints-galliford-try-to-eastern-green-link-4-02-12-2026/",
-    "published_at": "2026-12-02T10:36:09+00:00",
-    "fetched_at": "2026-12-03T03:24:50.650753+00:00"
-  },
-  {
-    "title": "Real-to-Sim-to-Real Targeted Domain Randomization for Apple Picking",
-    "summary": "A deformable apple-picking simulator utilizing system identification is developed to achieve zero-shot sim-to-real transfer and improved force-feedback policy learning.",
+    "title": "EmbodiVerse Benchmark for Open-World Physical AI",
+    "summary": "EmbodiVerse is a new large-scale benchmark evaluating general physical intelligence and adaptation across 1,000 tasks and 143 open-world embodiments.",
     "category": "Robotics",
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.03552v1",
-    "published_at": "2026-12-02T10:09:00+00:00",
-    "fetched_at": "2026-12-03T03:24:50.650757+00:00"
+    "source_url": "https://arxiv.org/abs/2612.04362v1",
+    "published_at": "2026-12-02T18:59:55+00:00",
+    "fetched_at": "2026-12-03T14:24:36.100865+00:00"
   },
   {
-    "title": "Next Phase of London's Blackfriars Bridge Restoration Underway",
-    "summary": "A 17.2 million pound restoration program begins its next phase focused on repairing and conserving the three uncovered spans of Blackfriars Bridge.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/next-phase-of-17-2m-restoration-underway-on-londons-blackfriars-bridge-02-12-2026/",
-    "published_at": "2026-12-02T10:04:04+00:00",
-    "fetched_at": "2026-12-03T03:24:50.650761+00:00"
-  },
-  {
-    "title": "SnapAct: Efficient Visual-Action Memory for VLA Models",
-    "summary": "Researchers propose SnapAct, an efficient vision-language-action memory framework using visual-action tokens to significantly reduce computation and storage overhead.",
-    "category": "Computing",
+    "title": "EgoCo Framework for Multi-Robot Object Carrying",
+    "summary": "EgoCo is a hierarchical framework using onboard sensors and inter-robot communication to enable humanoids to cooperatively carry long objects through unknown rooms.",
+    "category": "Robotics",
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.03522v1",
-    "published_at": "2026-12-02T09:50:04+00:00",
-    "fetched_at": "2026-12-03T03:24:59.203730+00:00"
+    "source_url": "https://arxiv.org/abs/2612.04361v1",
+    "published_at": "2026-12-02T18:59:55+00:00",
+    "fetched_at": "2026-12-03T14:24:36.100875+00:00"
   },
   {
-    "title": "Comparing Building Energy Modeling Approaches in Living Labs",
-    "summary": "A joint study compares various building energy modeling approaches using real-world measurements from three Living Lab Energy Campus buildings.",
-    "category": "Energy",
+    "title": "AnyH Horizon-Conditioned Robot Manipulation Policy",
+    "summary": "AnyH is a horizon-conditioned robot manipulation policy that turns the execution horizon into an explicit runtime command across arbitrary lengths.",
+    "category": "Robotics",
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.03510v1",
-    "published_at": "2026-12-02T09:47:14+00:00",
-    "fetched_at": "2026-12-03T03:24:59.203740+00:00"
+    "source_url": "https://arxiv.org/abs/2612.04360v1",
+    "published_at": "2026-12-02T18:59:51+00:00",
+    "fetched_at": "2026-12-03T14:24:36.100880+00:00"
+  },
+  {
+    "title": "StageCraft Framework for Robotic Scene Reconstruction",
+    "summary": "StageCraft is a training-free agentic framework that reconstructs 3D scenes and allows robots to rehearse and verify motions prior to physical execution.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.04330v1",
+    "published_at": "2026-12-02T18:52:12+00:00",
+    "fetched_at": "2026-12-03T14:24:36.100885+00:00"
   }
 ]
