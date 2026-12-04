@@ -1,5 +1,113 @@
 [
   {
+    "title": "SDF-Based Separation Constraints Improve Topology Optimization",
+    "summary": "Researchers propose a differentiable signed-distance separation energy to prevent primitive overlap in feature-mapping topology optimization.",
+    "category": "Mechanical",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/76f8fbb00d0f084d8a4b733427fc43dc61942d24",
+    "published_at": "2026-12-05T00:00:00+00:00",
+    "fetched_at": "2026-12-04T20:18:21.194640+00:00"
+  },
+  {
+    "title": "Breaking Stress Criterion Applied to Dam Engineering",
+    "summary": "Finite-element simulations demonstrate the Breaking Stress Criterion as a single-parameter failure prediction method for dam structures.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/03afd71387dd7f0a53806185813a299c74b5f107",
+    "published_at": "2026-12-05T00:00:00+00:00",
+    "fetched_at": "2026-12-04T20:18:21.194655+00:00"
+  },
+  {
+    "title": "Laser Drilling Technique Melts Solid Basalt for Geothermal Power",
+    "summary": "Startup Terrawave used a laser beam to melt through solid basalt, aiming to unlock deep geothermal energy anywhere.",
+    "category": "Energy",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/energy/terrawave-laser-drilling-geothermal-rock-quaise/",
+    "published_at": "2026-12-04T18:49:33+00:00",
+    "fetched_at": "2026-12-04T20:18:21.194661+00:00"
+  },
+  {
+    "title": "Duke Energy Indiana Seeks $431M Rate Hike for Coal Investments",
+    "summary": "Duke Energy Indiana plans to invest $730 million across three coal facilities amidst shifting regulations and rising gas plant costs.",
+    "category": "Energy",
+    "source_name": "Power Engineering",
+    "source_url": "https://www.power-eng.com/coal/duke-energy-indiana-coal-generation/",
+    "published_at": "2026-12-04T16:33:04+00:00",
+    "fetched_at": "2026-12-04T20:18:21.194666+00:00"
+  },
+  {
+    "title": "Astrobase Space Secures $75M Series A for Launch Capacity",
+    "summary": "Indian space startup Astrobase Space raised $75 million in a Series A round led by Peak XV Partners to develop its Everest engine.",
+    "category": "Aerospace",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
+    "published_at": "2026-12-04T15:48:45+00:00",
+    "fetched_at": "2026-12-04T20:18:21.194671+00:00"
+  },
+  {
+    "title": "Addressing Energy Infrastructure Challenges for Data Centers",
+    "summary": "Ameresco co-president Nicole Bulgarino discusses energy infrastructure challenges and speed-to-power timing for data centers amid growing demand.",
+    "category": "Energy",
+    "source_name": "Renewable Energy World",
+    "source_url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/how-are-data-center-developers-navigating-speed-to-power-timing-and-energy-infrastructure-logistics/",
+    "published_at": "2026-12-04T14:16:25+00:00",
+    "fetched_at": "2026-12-04T20:18:25.257885+00:00"
+  },
+  {
+    "title": "Cognex Completes RealSense Acquisition",
+    "summary": "Cognex has acquired RealSense, adding 3D perception technology, proprietary cameras, and a developer ecosystem to its robotics portfolio.",
+    "category": "Robotics",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/cognex-completes-acquisition-of-realsense/",
+    "published_at": "2026-12-04T11:33:49+00:00",
+    "fetched_at": "2026-12-04T20:18:25.257895+00:00"
+  },
+  {
+    "title": "Proteus Space Secures Investment for AI Spacecraft Engineering",
+    "summary": "Lockheed Martin Ventures is investing in Proteus Space to advance its AI-enabled system for rapid custom spacecraft engineering.",
+    "category": "Aerospace",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
+    "published_at": "2026-12-04T11:14:27+00:00",
+    "fetched_at": "2026-12-04T20:18:25.257901+00:00"
+  },
+  {
+    "title": "Murata and Accenture Partner to Advance Manufacturing AI",
+    "summary": "Murata and Accenture launched a three-year collaboration to improve production quality and scale AI adoption in manufacturing.",
+    "category": "Other Engineering",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/murata-and-accenture-partner-to-transform-manufacturing-with-ai/",
+    "published_at": "2026-12-04T11:06:37+00:00",
+    "fetched_at": "2026-12-04T20:18:25.257906+00:00"
+  },
+  {
+    "title": "Race for Very Low Earth Orbit Using Air-Breathing Engines",
+    "summary": "Teams are developing novel propulsion systems that scoop up Earth's atmosphere to help satellites remain in very low Earth orbits.",
+    "category": "Aerospace",
+    "source_name": "MIT Technology Review",
+    "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+    "published_at": "2026-12-04T10:00:00+00:00",
+    "fetched_at": "2026-12-04T20:18:25.257910+00:00"
+  },
+  {
+    "title": "Isar Aerospace Unveils Spectrum Super Heavy Rocket",
+    "summary": "German startup Isar Aerospace has announced plans to build the Spectrum Super Heavy, a partially reusable rocket designed to deliver 50 tonnes to orbit.",
+    "category": "Aerospace",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/space-systems/isar-spectrum-super-heavy-rocket/",
+    "published_at": "2026-12-04T08:03:00+00:00",
+    "fetched_at": "2026-12-04T20:18:25.257915+00:00"
+  },
+  {
+    "title": "China Proposes Humanoid Robot Regulations",
+    "summary": "China’s Information Ministry has proposed new regulations to govern ethical relationships between humans and humanoid robots.",
+    "category": "Robotics",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/china-proposes-regulation-between-humans-and-humanoid-robots-2026-12/",
+    "published_at": "2026-12-04T06:10:21+00:00",
+    "fetched_at": "2026-12-04T20:18:28.405993+00:00"
+  },
+  {
     "title": "Bentley 1929 Blower Returns as Electric City Car",
     "summary": "Bentley's 1929 Blower is being rebuilt as a smaller electric city car priced at $148,000.",
     "category": "Mechanical",
@@ -63,210 +171,102 @@
     "fetched_at": "2026-12-04T04:59:35.890467+00:00"
   },
   {
-    "title": "RoboMo Framework Unifies Humanoid Motion Generation",
-    "summary": "RoboMo uses conditional diffusion models and differentiable world models to generate physically feasible whole-body motions for humanoid robots from text or music.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06159v1",
-    "published_at": "2026-12-03T17:45:35+00:00",
-    "fetched_at": "2026-12-04T04:59:41.206022+00:00"
-  },
-  {
-    "title": "Self-Imagination Post-Training for World Action Models",
-    "summary": "Self-Imagination Post-Training aligns imagination to action in World Action Models by supervising the model with successful futures it imagined during rollouts.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06153v1",
-    "published_at": "2026-12-03T17:43:30+00:00",
-    "fetched_at": "2026-12-04T04:59:41.206032+00:00"
-  },
-  {
-    "title": "Fast GDOP-Aware GNSS/LEO Measurement Selection",
-    "summary": "A tetrahedral-volume formulation enables fast geometry-aware subset selection for redundant GNSS and LEO PNT positioning architectures.",
-    "category": "Aerospace",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06152v1",
-    "published_at": "2026-12-03T17:43:15+00:00",
-    "fetched_at": "2026-12-04T04:59:41.206035+00:00"
-  },
-  {
-    "title": "LoopEngine Enables Recursive Self-Improvement for Robots",
-    "summary": "LoopEngine is a recursive post-training framework that improves generalist robot policies using binary task results from both successful and failed deployment rollouts.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06147v1",
-    "published_at": "2026-12-03T17:41:07+00:00",
-    "fetched_at": "2026-12-04T04:59:41.206038+00:00"
-  },
-  {
-    "title": "AoI-Aware Joint Scheduling and Reconfiguration in PASS",
-    "summary": "Device scheduling and antenna repositioning are jointly optimized using a deep Q-network to minimize the age of information in pinching-antenna uplinks.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06136v1",
-    "published_at": "2026-12-03T17:38:13+00:00",
-    "fetched_at": "2026-12-04T04:59:41.206042+00:00"
-  },
-  {
-    "title": "Constant-Modulus Transmit Beamformer Design for Radar",
-    "summary": "A novel algorithm addresses constant-modulus transmit beamformer design for magnitude-only beampattern matching in phased-array radar and wireless systems.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06126v1",
-    "published_at": "2026-12-03T17:32:21+00:00",
-    "fetched_at": "2026-12-04T04:59:41.206045+00:00"
-  },
-  {
-    "title": "StyleWarp Provides Stylized Velocity Control for Robots",
-    "summary": "StyleWarp combines a phase-aligned gait model with reinforcement learning to achieve velocity-controllable locomotion across diverse robot morphologies.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06111v1",
-    "published_at": "2026-12-03T17:25:39+00:00",
-    "fetched_at": "2026-12-04T04:59:41.206048+00:00"
-  },
-  {
-    "title": "SageVLA-A2 Zero-Shot Embodied Foundation Model",
-    "summary": "SageVLA-A2 integrates unified autoregressive reasoning and continuous control to execute zero-shot manipulation tasks across multiple robot embodiments.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06090v1",
-    "published_at": "2026-12-03T17:15:28+00:00",
-    "fetched_at": "2026-12-04T04:59:41.206050+00:00"
-  },
-  {
-    "title": "RA-HMIL Framework for Lung Ultrasound Diagnosis",
-    "summary": "A reliability-aware hierarchical multiple instance learning framework combines ultrasound foundation models with spatiotemporal modeling for patient-level diagnosis.",
-    "category": "Biomedical",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06082v1",
-    "published_at": "2026-12-03T17:07:30+00:00",
-    "fetched_at": "2026-12-04T04:59:41.206053+00:00"
-  },
-  {
-    "title": "Efficient Autonomous Exploration Method for Quadrotors",
-    "summary": "A space division and frontier-based exploration method improves quadrotor exploration efficiency in complex environments by up to 15 percent.",
-    "category": "Aerospace",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06079v1",
-    "published_at": "2026-12-03T17:05:00+00:00",
-    "fetched_at": "2026-12-04T04:59:41.206056+00:00"
-  },
-  {
-    "title": "LEO-Assisted UAV-RIS Networks for Post-Disaster Communications",
-    "summary": "This paper investigates using LEO satellites and UAV-mounted reconfigurable intelligent surfaces to restore mid-band communication infrastructure after natural disasters.",
-    "category": "Aerospace",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06062v1",
-    "published_at": "2026-12-03T16:53:34+00:00",
-    "fetched_at": "2026-12-04T04:59:50.720963+00:00"
-  },
-  {
-    "title": "Hybrid Vision Framework for Autonomous Driving",
-    "summary": "A lightweight hybrid vision framework combining classical computer vision with a YOLOv8n module enables autonomous navigation on embedded robot hardware.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06035v1",
-    "published_at": "2026-12-03T16:40:26+00:00",
-    "fetched_at": "2026-12-04T04:59:50.720973+00:00"
-  },
-  {
-    "title": "Autonomous Archery Performed by Humanoid Robot",
-    "summary": "A humanoid robot successfully performed autonomous archery using real-time YOLOv9 vision, ROS1, and coordinated motion control.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06032v1",
-    "published_at": "2026-12-03T16:39:08+00:00",
-    "fetched_at": "2026-12-04T04:59:50.720978+00:00"
-  },
-  {
-    "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
-    "summary": "Next-WAM unifies task reasoning, visual prediction, and precise continuous action generation within a Mixture-of-Transformers architecture for robot manipulation.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.05971v1",
-    "published_at": "2026-12-03T15:56:28+00:00",
-    "fetched_at": "2026-12-04T04:59:50.720981+00:00"
-  },
-  {
-    "title": "Satellite Applications Catapult Targets BEECORE Robotics Test on ISS",
-    "summary": "The UK's Satellite Applications Catapult is organizing an ISS test to investigate whether an AI model can guide autonomous free-flying robotics.",
-    "category": "Aerospace",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/satellite-applications-catapult-targets-beecore-robotics-test-on-iss-2026-12/",
-    "published_at": "2026-12-03T15:44:07+00:00",
-    "fetched_at": "2026-12-04T04:59:50.720984+00:00"
-  },
-  {
-    "title": "Emerson Adds Agentic AI to AspenTech AVA",
-    "summary": "The update connects AVA to Aspen HYSYS and Aspen Unified PIMS for simulation and planning workflows.",
+    "title": "LoopDrive Architecture for Autonomous Driving",
+    "summary": "Researchers introduced LoopDrive, a compact end-to-end autonomous driving system using selectively looped Transformers to reduce model size and inference cost.",
     "category": "Computing",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/emerson-adds-agentic-ai-to-aspentech-ava/",
-    "published_at": "2026-12-03T15:08:27+00:00",
-    "fetched_at": "2026-12-04T04:59:53.459186+00:00"
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06316v1",
+    "published_at": "2026-12-03T18:59:47+00:00",
+    "fetched_at": "2026-12-04T20:18:28.406005+00:00"
   },
   {
-    "title": "Most Powerful Space Magnet Tests Radiation Shielding",
-    "summary": "Zenno Astronautics' superconducting Almighty Magnet launched to orbit to test radiation protection and attitude control for spacecraft.",
-    "category": "Aerospace",
-    "source_name": "IEEE Spectrum",
-    "source_url": "https://spectrum.ieee.org/zenno-astronautics-magnet-radiation-shielding",
-    "published_at": "2026-12-03T15:00:01+00:00",
-    "fetched_at": "2026-12-04T04:59:53.459195+00:00"
+    "title": "Predicting VLA Model Failures Using WAIT Features",
+    "summary": "A new method using hypothesis-driven introspective features predicts vision-language-action model failures earlier and more accurately.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06308v1",
+    "published_at": "2026-12-03T18:59:09+00:00",
+    "fetched_at": "2026-12-04T20:18:28.406011+00:00"
   },
   {
-    "title": "Toyota Reveals 2027 Mirai Hydrogen Fuel Cell Car",
-    "summary": "Toyota is keeping hydrogen-fuel-cell passenger cars alive with the introduction of the 2027 Mirai.",
-    "category": "Energy",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/automotive/2027-toyota-mirai-hydrogen-fuel-cell/",
-    "published_at": "2026-12-03T14:57:11+00:00",
-    "fetched_at": "2026-12-04T04:59:53.459199+00:00"
+    "title": "DexNDF for Dexterous Hand Manipulation",
+    "summary": "DexNDF introduces an object-aware geometric neural distance field to improve dexterous grasping and manipulation priors.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06306v1",
+    "published_at": "2026-12-03T18:59:04+00:00",
+    "fetched_at": "2026-12-04T20:18:28.406016+00:00"
   },
   {
-    "title": "Welsh Rail Testing Facility Suspended",
-    "summary": "The Welsh Government is suspending investment in a rail innovation and testing centre after failing to secure commercial backing.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/state-of-the-art-welsh-rail-testing-facility-suspended-as-energy-park-and-data-centre-being-explored-03-12-2026/",
-    "published_at": "2026-12-03T14:02:41+00:00",
-    "fetched_at": "2026-12-03T14:23:28.868563+00:00"
+    "title": "Tutorial on Building Agentic Policies for Robots",
+    "summary": "A new tutorial details how to pair off-the-shelf language or vision models with custom harnesses to build agentic robot policies.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06301v1",
+    "published_at": "2026-12-03T18:58:38+00:00",
+    "fetched_at": "2026-12-04T20:18:28.406020+00:00"
   },
   {
-    "title": "Alstom Wins £1.7bn Train Order for Southeastern",
-    "summary": "The UK Government has confirmed a £1.7bn order for 149 new trains from Alstom in the country's largest-ever mainline train purchase.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/uks-biggest-train-order-sees-alstom-win-1-7bn-contract-to-replace-southeasterns-ageing-fleet-03-12-2026/",
-    "published_at": "2026-12-03T13:53:19+00:00",
-    "fetched_at": "2026-12-03T14:23:28.868573+00:00"
+    "title": "RoboLINE for Interaction-Aware Navigation",
+    "summary": "RoboLINE is a new multimodal framework enabling humanoid robots to navigate dynamically while interacting with live speakers.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06297v1",
+    "published_at": "2026-12-03T18:57:03+00:00",
+    "fetched_at": "2026-12-04T20:18:28.406025+00:00"
   },
   {
-    "title": "Jingbei Tongyu Supply Chain Model for Electronics",
-    "summary": "Jingbei Tongyu's distribution and manufacturing model tackles electronics supply risks with stock, sourcing, and custom connectors.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/",
-    "published_at": "2026-12-03T13:51:37+00:00",
-    "fetched_at": "2026-12-03T14:23:28.868579+00:00"
+    "title": "Gait Synthesis for Soft Slender Robots",
+    "summary": "Researchers developed a planar Lagrange-Poincare-Cosserat formulation and optimization method for gait synthesis in tendon-driven soft robots.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06272v1",
+    "published_at": "2026-12-03T18:51:22+00:00",
+    "fetched_at": "2026-12-04T20:18:28.406029+00:00"
   },
   {
-    "title": "Podcast Explores High-Power Laser Measurements",
-    "summary": "Thomas White discusses the NSF Diagnostics for Extreme Light collaboration and improving precision measurements at laser facilities.",
-    "category": "Other Engineering",
-    "source_name": "NSF",
-    "source_url": "https://www.nsf.gov/news/podcast-lasers-so-powerful-we-cant-measure-them",
-    "published_at": "2026-12-03T13:17:29+00:00",
-    "fetched_at": "2026-12-03T14:23:28.868585+00:00"
+    "title": "Language to Co-Design Framework for Robots",
+    "summary": "Researchers introduced Language to Co-Design, a training-free framework that translates prompts and starting robots into optimized designs, controllers, and manufacturable parts.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06259v1",
+    "published_at": "2026-12-03T18:46:26+00:00",
+    "fetched_at": "2026-12-04T20:18:32.046908+00:00"
   },
   {
-    "title": "Chicago’s Metra Prepares for Battery-Powered Trains",
-    "summary": "Chicago commuter railroad Metra ordered eight battery-powered trains from Stadler to run on its South Side branch starting in 2028.",
-    "category": "Civil & Infrastructure",
-    "source_name": "IEEE Spectrum",
-    "source_url": "https://spectrum.ieee.org/chicago-metra-train-battery-electric",
-    "published_at": "2026-12-03T13:00:01+00:00",
-    "fetched_at": "2026-12-03T14:23:28.868592+00:00"
+    "title": "Cluster-Robust SLAM for Degenerate Scenes",
+    "summary": "CR-GS SLAM improves camera tracking in structureless scenes by using cluster-robust confidence estimators over image tiles to correct sensor information reliability.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06255v1",
+    "published_at": "2026-12-03T18:44:55+00:00",
+    "fetched_at": "2026-12-04T20:18:32.046919+00:00"
+  },
+  {
+    "title": "Agentic Data Curation for Robot Policies",
+    "summary": "Agentic Data Curation uses coding agents to iteratively fix simulation data flaws, significantly improving robot policy success rates and enabling zero-shot transfer.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06252v1",
+    "published_at": "2026-12-03T18:43:37+00:00",
+    "fetched_at": "2026-12-04T20:18:32.046925+00:00"
+  },
+  {
+    "title": "Training Control Barrier-Value Functions",
+    "summary": "A new method learns Control Barrier-Value Functions using reinforcement learning to provide safe, time-invariant control filters with recovery guarantees.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06244v1",
+    "published_at": "2026-12-03T18:40:01+00:00",
+    "fetched_at": "2026-12-04T20:18:32.046929+00:00"
+  },
+  {
+    "title": "Compensating for Time Delay in Teleoperation",
+    "summary": "Risk-Sensitive Theory of Mind extends to continuous spaces to compensate for uplink network delays in teleoperated robots according to operator risk preferences.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06236v1",
+    "published_at": "2026-12-03T18:36:20+00:00",
+    "fetched_at": "2026-12-04T20:18:32.046934+00:00"
   }
 ]
