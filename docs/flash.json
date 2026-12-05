@@ -18,6 +18,15 @@
     "fetched_at": "2026-12-04T20:18:21.194655+00:00"
   },
   {
+    "title": "Intel's Physical AI & Robotics Strategy",
+    "summary": "Nagesh Puppala, GM of Physical AI & Robotics at Intel Corporation, discusses strategy and execution on a recent podcast.",
+    "category": "Robotics",
+    "source_name": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+    "published_at": "2026-12-04T23:33:53+00:00",
+    "fetched_at": "2026-12-05T12:48:44.691751+00:00"
+  },
+  {
     "title": "Laser Drilling Technique Melts Solid Basalt for Geothermal Power",
     "summary": "Startup Terrawave used a laser beam to melt through solid basalt, aiming to unlock deep geothermal energy anywhere.",
     "category": "Energy",
@@ -259,14 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.06244v1",
     "published_at": "2026-12-03T18:40:01+00:00",
     "fetched_at": "2026-12-04T20:18:32.046929+00:00"
-  },
-  {
-    "title": "Compensating for Time Delay in Teleoperation",
-    "summary": "Risk-Sensitive Theory of Mind extends to continuous spaces to compensate for uplink network delays in teleoperated robots according to operator risk preferences.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06236v1",
-    "published_at": "2026-12-03T18:36:20+00:00",
-    "fetched_at": "2026-12-04T20:18:32.046934+00:00"
   }
 ]
