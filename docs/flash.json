@@ -1,5 +1,14 @@
 [
   {
+    "title": "Exploring the Physics of Electrified Gases",
+    "summary": "Associate professor Carmen Guerra-Garcia is researching electrified gases to advance lightning protection, fuel combustion, and atmospheric conversion.",
+    "category": "Aerospace",
+    "source_name": "MIT News",
+    "source_url": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
+    "published_at": "2026-12-06T05:00:00+00:00",
+    "fetched_at": "2026-12-06T12:45:33.751397+00:00"
+  },
+  {
     "title": "SDF-Based Separation Constraints Improve Topology Optimization",
     "summary": "Researchers propose a differentiable signed-distance separation energy to prevent primitive overlap in feature-mapping topology optimization.",
     "category": "Mechanical",
@@ -259,14 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.06252v1",
     "published_at": "2026-12-03T18:43:37+00:00",
     "fetched_at": "2026-12-04T20:18:32.046925+00:00"
-  },
-  {
-    "title": "Training Control Barrier-Value Functions",
-    "summary": "A new method learns Control Barrier-Value Functions using reinforcement learning to provide safe, time-invariant control filters with recovery guarantees.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06244v1",
-    "published_at": "2026-12-03T18:40:01+00:00",
-    "fetched_at": "2026-12-04T20:18:32.046929+00:00"
   }
 ]
