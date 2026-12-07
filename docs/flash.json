@@ -1,5 +1,23 @@
 [
   {
+    "title": "Why SK Hynix Shelved New York Fab Project",
+    "summary": "Geopolitics and memory market dynamics played a vital role in the cancellation of the $45 billion memory fab project.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
+    "published_at": "2026-12-07T08:52:07+00:00",
+    "fetched_at": "2026-12-07T14:47:10.345674+00:00"
+  },
+  {
+    "title": "Hynix Abandons $45B New York Fab Plan",
+    "summary": "Hynix cancelled its plans for a $45 billion NAND fab in New York after the US government blocked equipment shipments to its China fab.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/hynix-abandons-45bn-new-york-fab-plan-2026-12/",
+    "published_at": "2026-12-07T06:13:48+00:00",
+    "fetched_at": "2026-12-07T14:47:10.345660+00:00"
+  },
+  {
     "title": "Exploring the Physics of Electrified Gases",
     "summary": "Associate professor Carmen Guerra-Garcia is researching electrified gases to advance lightning protection, fuel combustion, and atmospheric conversion.",
     "category": "Aerospace",
@@ -61,122 +79,5 @@
     "source_url": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
     "published_at": "2026-12-04T15:48:45+00:00",
     "fetched_at": "2026-12-04T20:18:21.194671+00:00"
-  },
-  {
-    "title": "Addressing Energy Infrastructure Challenges for Data Centers",
-    "summary": "Ameresco co-president Nicole Bulgarino discusses energy infrastructure challenges and speed-to-power timing for data centers amid growing demand.",
-    "category": "Energy",
-    "source_name": "Renewable Energy World",
-    "source_url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/how-are-data-center-developers-navigating-speed-to-power-timing-and-energy-infrastructure-logistics/",
-    "published_at": "2026-12-04T14:16:25+00:00",
-    "fetched_at": "2026-12-04T20:18:25.257885+00:00"
-  },
-  {
-    "title": "Cognex Completes RealSense Acquisition",
-    "summary": "Cognex has acquired RealSense, adding 3D perception technology, proprietary cameras, and a developer ecosystem to its robotics portfolio.",
-    "category": "Robotics",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/cognex-completes-acquisition-of-realsense/",
-    "published_at": "2026-12-04T11:33:49+00:00",
-    "fetched_at": "2026-12-04T20:18:25.257895+00:00"
-  },
-  {
-    "title": "Proteus Space Secures Investment for AI Spacecraft Engineering",
-    "summary": "Lockheed Martin Ventures is investing in Proteus Space to advance its AI-enabled system for rapid custom spacecraft engineering.",
-    "category": "Aerospace",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/proteus-space-gets-backing-for-ai-enabled-spacecraft-engineering-2026-12/",
-    "published_at": "2026-12-04T11:14:27+00:00",
-    "fetched_at": "2026-12-04T20:18:25.257901+00:00"
-  },
-  {
-    "title": "Murata and Accenture Partner to Advance Manufacturing AI",
-    "summary": "Murata and Accenture launched a three-year collaboration to improve production quality and scale AI adoption in manufacturing.",
-    "category": "Other Engineering",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/murata-and-accenture-partner-to-transform-manufacturing-with-ai/",
-    "published_at": "2026-12-04T11:06:37+00:00",
-    "fetched_at": "2026-12-04T20:18:25.257906+00:00"
-  },
-  {
-    "title": "Race for Very Low Earth Orbit Using Air-Breathing Engines",
-    "summary": "Teams are developing novel propulsion systems that scoop up Earth's atmosphere to help satellites remain in very low Earth orbits.",
-    "category": "Aerospace",
-    "source_name": "MIT Technology Review",
-    "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
-    "published_at": "2026-12-04T10:00:00+00:00",
-    "fetched_at": "2026-12-04T20:18:25.257910+00:00"
-  },
-  {
-    "title": "Isar Aerospace Unveils Spectrum Super Heavy Rocket",
-    "summary": "German startup Isar Aerospace has announced plans to build the Spectrum Super Heavy, a partially reusable rocket designed to deliver 50 tonnes to orbit.",
-    "category": "Aerospace",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/space-systems/isar-spectrum-super-heavy-rocket/",
-    "published_at": "2026-12-04T08:03:00+00:00",
-    "fetched_at": "2026-12-04T20:18:25.257915+00:00"
-  },
-  {
-    "title": "China Proposes Humanoid Robot Regulations",
-    "summary": "China’s Information Ministry has proposed new regulations to govern ethical relationships between humans and humanoid robots.",
-    "category": "Robotics",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/china-proposes-regulation-between-humans-and-humanoid-robots-2026-12/",
-    "published_at": "2026-12-04T06:10:21+00:00",
-    "fetched_at": "2026-12-04T20:18:28.405993+00:00"
-  },
-  {
-    "title": "Bentley 1929 Blower Returns as Electric City Car",
-    "summary": "Bentley's 1929 Blower is being rebuilt as a smaller electric city car priced at $148,000.",
-    "category": "Mechanical",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/automotive/bentley-blower-jnr-hedley-studios-electric-road-legal/",
-    "published_at": "2026-12-04T03:53:06+00:00",
-    "fetched_at": "2026-12-04T04:59:35.890440+00:00"
-  },
-  {
-    "title": "Boeing Ghost Bat Drone Drops First Precision Bomb",
-    "summary": "Boeing's MQ-28 Ghost Bat combat drone completed its first air-to-ground strike test by autonomously dropping a GBU-39/B bomb in California.",
-    "category": "Aerospace",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/military/boeings-ghost-bat-drone-drops-first-precision-bomb-over-california/",
-    "published_at": "2026-12-04T00:13:51+00:00",
-    "fetched_at": "2026-12-04T04:59:35.890452+00:00"
-  },
-  {
-    "title": "New Book Introduces Generative AI for Civil Engineering",
-    "summary": "A new practitioner's guide explores how civil engineers can leverage artificial intelligence to enhance efficiency and decision-making.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/3d0a8e1f108268767cb0da37283cb2256c342fb8",
-    "published_at": "2026-12-04T00:00:00+00:00",
-    "fetched_at": "2026-12-03T14:23:28.868548+00:00"
-  },
-  {
-    "title": "Humanoid Robotics Advances Through Physical AI",
-    "summary": "Physical AI is expanding from factory automation to autonomous humanoid robots as edge AI, sensors, and automotive technology converge.",
-    "category": "Robotics",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
-    "published_at": "2026-12-03T21:16:52+00:00",
-    "fetched_at": "2026-12-04T04:59:35.890457+00:00"
-  },
-  {
-    "title": "Amazon Orders 120 Launches on Blue Origin Rocket",
-    "summary": "Amazon has purchased 120 launches on Blue Origin's New Glenn rocket to support its low Earth orbit broadband constellation.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
-    "published_at": "2026-12-03T20:00:00+00:00",
-    "fetched_at": "2026-12-04T04:59:35.890460+00:00"
-  },
-  {
-    "title": "Russian Startup Develops Pigeon Cyborg Bio-Drones",
-    "summary": "A Russian startup is offering pigeons equipped with neural implants and cameras for surveying large areas of land.",
-    "category": "Robotics",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/technology/neiry-cyborg-pigeons-camera-drones/",
-    "published_at": "2026-12-03T19:47:20+00:00",
-    "fetched_at": "2026-12-04T04:59:35.890463+00:00"
   }
 ]
