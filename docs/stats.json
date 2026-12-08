@@ -1,9 +1,9 @@
 {
-  "articles_analyzed": 7551,
+  "articles_analyzed": 7623,
   "funnel": {
-    "analyzed": 7438,
-    "relevant": 5075,
-    "substantive": 4735
+    "analyzed": 7510,
+    "relevant": 5140,
+    "substantive": 4798
   },
   "history": [
     {
@@ -421,10 +421,10 @@
     },
     {
       "d": "2026-12-08",
-      "total": 7551,
-      "analyzed": 30,
-      "relevant": 24,
-      "accepted": 20
+      "total": 7623,
+      "analyzed": 102,
+      "relevant": 89,
+      "accepted": 83
     }
   ],
   "sources": [
@@ -464,5 +464,5 @@
     "Computing",
     "Other Engineering"
   ],
-  "generated_at": "2026-12-08T01:02:27.867168+00:00"
+  "generated_at": "2026-12-08T15:15:46.075059+00:00"
 }

@@ -1,5 +1,212 @@
 [
   {
+    "title": "Turning Quantum Algorithms into Industrial Applications",
+    "summary": "Researchers Vedran Dunjko and Matthias Möller are investigating what is required to transform quantum algorithms into practical industrial applications.",
+    "category": "Computing",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/",
+    "published_at": "2026-12-08T14:00:00+00:00",
+    "fetched_at": "2026-12-08T15:15:49.390021+00:00"
+  },
+  {
+    "title": "NASA Goddard Faces Risks Following Cuts",
+    "summary": "A congressionally mandated assessment warns that workforce reductions and campus consolidation have weakened NASA Goddard's technical capabilities.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says",
+    "published_at": "2026-12-08T14:00:00+00:00",
+    "fetched_at": "2026-12-08T15:15:49.390035+00:00"
+  },
+  {
+    "title": "Enceladus Ice Grains Concentrate Alien Life Signatures",
+    "summary": "Researchers discovered that droplets from Enceladus undergo a freezing process that concentrates chemical compounds into individual ice grains, aiding alien life searches.",
+    "category": "Other Engineering",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+    "published_at": "2026-12-08T13:42:23+00:00",
+    "fetched_at": "2026-12-08T15:15:49.390042+00:00"
+  },
+  {
+    "title": "Stalled London Housing Sites Could Boost Economy",
+    "summary": "Removing planning barriers at London's top stalled housing sites could unlock thousands of homes and provide a major economic boost.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/london-stalled-housing-sites-could-unlock-1-2bn-economic-boost-report-says-08-12-2026/",
+    "published_at": "2026-12-08T13:20:48+00:00",
+    "fetched_at": "2026-12-08T15:15:49.390047+00:00"
+  },
+  {
+    "title": "Russia Mandates Drone-Proofing for Data Centers",
+    "summary": "Russia is requiring data center operators to move underground or build reinforced structures with protective defenses against drone attacks.",
+    "category": "Civil & Infrastructure",
+    "source_name": "IEEE Spectrum",
+    "source_url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+    "published_at": "2026-12-08T13:00:01+00:00",
+    "fetched_at": "2026-12-08T15:15:49.390052+00:00"
+  },
+  {
+    "title": "Sand Dunes Act as Natural Wind Speedometers",
+    "summary": "Stanford researchers found that sand dune grain sizes reveal past wind speeds, unlocking climate history on Earth and Mars.",
+    "category": "Other Engineering",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+    "published_at": "2026-12-08T12:49:00+00:00",
+    "fetched_at": "2026-12-08T15:15:49.390058+00:00"
+  },
+  {
+    "title": "Mouser and Amphenol Release AI Infrastructure eBook",
+    "summary": "Mouser Electronics and Amphenol collaborated on a new eBook examining connectivity and cooling technologies supporting artificial intelligence.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/mouser-and-amphenol-explore-ai-infrastructure-technologies/",
+    "published_at": "2026-12-08T10:25:52+00:00",
+    "fetched_at": "2026-12-08T15:15:49.390062+00:00"
+  },
+  {
+    "title": "Barhale Appointed to Barn Elms Shaft Project",
+    "summary": "Thames Water appointed Barhale to deliver an £8 million rehabilitation program for the Barn Elms shaft on the Thames-Lee water tunnel.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/barhale-appointed-to-8m-barn-elms-shaft-rehabilitation-project-08-12-2026/",
+    "published_at": "2026-12-08T09:00:11+00:00",
+    "fetched_at": "2026-12-08T15:15:49.390069+00:00"
+  },
+  {
+    "title": "Semiconductor Demand Shaped by Accelerator Demographics",
+    "summary": "Hardware longevity, architectural productivity, and secondary markets are reshaping semiconductor demand for data center accelerators.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/the-demographics-of-data-center-accelerators/",
+    "published_at": "2026-12-08T09:00:00+00:00",
+    "fetched_at": "2026-12-08T15:15:49.390074+00:00"
+  },
+  {
+    "title": "Compact A-Frame Tiny House Unveiled",
+    "summary": "The Mini Brda 2 offers a simple, affordable cabin option featuring classic A-frame styling for minimalists.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/tiny-houses/brda-2-mini-domy-a-frame/",
+    "published_at": "2026-12-08T08:33:00+00:00",
+    "fetched_at": "2026-12-08T15:16:00.135641+00:00"
+  },
+  {
+    "title": "Extending Advanced Inspection to Front-End Process Control",
+    "summary": "Manufacturers are connecting wafer surface, edge, and backside data to improve front-end manufacturing decisions.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control/",
+    "published_at": "2026-12-08T08:06:41+00:00",
+    "fetched_at": "2026-12-08T15:16:00.135651+00:00"
+  },
+  {
+    "title": "Photonics Qualification Faces High-Volume Testing Challenges",
+    "summary": "Shifts in optical performance after assembly are forcing manufacturers to rethink how optical engines are qualified.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/photonics-qualification-faces-high-volume-test/",
+    "published_at": "2026-12-08T08:03:54+00:00",
+    "fetched_at": "2026-12-08T15:16:00.135657+00:00"
+  },
+  {
+    "title": "OQC, Riverlane, and Phasecraft Win Quantum Computing Contract",
+    "summary": "The companies won a UK government ProQure contract to develop a testbed for fault-tolerant quantum computing.",
+    "category": "Computing",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/oqc-riverlane-and-phasecraft-win-proqure-contract-to-develop-quantum-computing-2026-12/",
+    "published_at": "2026-12-08T08:03:42+00:00",
+    "fetched_at": "2026-12-08T15:16:00.135662+00:00"
+  },
+  {
+    "title": "Advanced Manufacturing Challenges Traditional Semiconductor Production",
+    "summary": "Advanced manufacturing technologies are currently challenging traditional semiconductor production methods.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/beyond-the-silicon-age-part-1/",
+    "published_at": "2026-12-08T08:01:36+00:00",
+    "fetched_at": "2026-12-08T15:16:00.135668+00:00"
+  },
+  {
+    "title": "Agentic AI Accelerates Test and Data Analytics",
+    "summary": "Natural language processing is being used to capture engineering intent while AI accelerates test and data analytics workflows.",
+    "category": "Computing",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/agentic-ai-accelerates-test-and-data-analytics/",
+    "published_at": "2026-12-08T08:01:23+00:00",
+    "fetched_at": "2026-12-08T15:16:00.135673+00:00"
+  },
+  {
+    "title": "Phasecraft Secures Six Partnerships in ProQure Program",
+    "summary": "Phasecraft has been contracted as the quantum algorithms partner for six hardware companies in the ProQure initiative.",
+    "category": "Computing",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/phasecraft-wins-proqure-algorithm-v-2026-12/",
+    "published_at": "2026-12-08T06:13:45+00:00",
+    "fetched_at": "2026-12-08T15:16:00.135678+00:00"
+  },
+  {
+    "title": "October Semiconductor Sales Jump 150% Year-over-Year",
+    "summary": "The SIA reported that October semiconductor sales reached $182.7 billion, marking a 149.9% increase from the previous year.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/october-semi-sales-up-150-yoy-2026-12/",
+    "published_at": "2026-12-08T06:11:18+00:00",
+    "fetched_at": "2026-12-08T15:16:00.135683+00:00"
+  },
+  {
+    "title": "UK Semiconductor Funding Rises 6x Year-over-Year in 2026",
+    "summary": "UK semiconductor funding increased to $1.8 billion across 25 rounds in 2026, according to recent figures.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/uk-semiconductor-funding-up-6x-yoy-2026-12/",
+    "published_at": "2026-12-08T06:11:13+00:00",
+    "fetched_at": "2026-12-08T15:16:00.135688+00:00"
+  },
+  {
+    "title": "Q3 NAND Revenue Rises 25% to Reach $86 Billion",
+    "summary": "TrendForce reported that Q3 NAND revenue for the top five producers grew 25.2% quarter-over-quarter to reach $86.25 billion.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/q3-nand-revenue-up-25-qoq-to-86bn-2026-12/",
+    "published_at": "2026-12-08T06:08:07+00:00",
+    "fetched_at": "2026-12-08T15:16:00.135693+00:00"
+  },
+  {
+    "title": "Lyric Cycles Unveils Retro Electric Café Racer",
+    "summary": "California-based Lyric Cycles has introduced the Vinyl, an electric motorcycle styled after 1970s custom builds featuring no combustion engine.",
+    "category": "Other Engineering",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/motorcycles/lyric-vinyl/",
+    "published_at": "2026-12-08T03:47:00+00:00",
+    "fetched_at": "2026-12-08T15:16:04.768399+00:00"
+  },
+  {
+    "title": "New Technology Destroys Forever Chemicals",
+    "summary": "Scientists developed a new technology using hydrogen and palladium nanoparticles to break apart and remove over 90 percent of tested PFAS compounds.",
+    "category": "Other Engineering",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
+    "published_at": "2026-12-08T03:20:21+00:00",
+    "fetched_at": "2026-12-08T15:16:04.768409+00:00"
+  },
+  {
+    "title": "MIT Physicists Push Mechanical Beam Into Quantum Realm",
+    "summary": "Researchers used laser light and data filtering to strip away vibrational noise from a mechanical beam, pushing a large object toward the quantum world.",
+    "category": "Other Engineering",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+    "published_at": "2026-12-08T00:42:14+00:00",
+    "fetched_at": "2026-12-08T15:16:04.768414+00:00"
+  },
+  {
+    "title": "Microscopic Changes Reveal New Cellular Rewiring Method",
+    "summary": "Scientists found that tiny modifications to an enzyme can dramatically alter cellular signaling without impacting its catalytic function.",
+    "category": "Biomedical",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+    "published_at": "2026-12-08T00:25:16+00:00",
+    "fetched_at": "2026-12-08T15:16:04.768419+00:00"
+  },
+  {
     "title": "Theta waves dynamically sculpt cognitive processes",
     "summary": "Neuroscientists measuring brain cell activity found that theta frequency waves dynamically organize processes associated with cognition during a task.",
     "category": "Biomedical",
@@ -18,84 +225,48 @@
     "fetched_at": "2026-12-08T01:02:29.371229+00:00"
   },
   {
-    "title": "China's Tianwen-2 collects asteroid samples",
-    "summary": "The Tianwen-2 probe successfully collected samples from Earth's quasi-moon Kamo'oalewa, making China the third nation to collect space asteroid samples.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
-    "published_at": "2026-12-07T17:19:31+00:00",
-    "fetched_at": "2026-12-08T01:02:29.371234+00:00"
+    "title": "ContactForge Framework Accelerates Dexterous Robot Skill Learning",
+    "summary": "Researchers proposed ContactForge, a shared contact-centric world model that reduces the computational cost of acquiring dexterous robot manipulation skills.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.11705v1",
+    "published_at": "2026-12-07T18:58:35+00:00",
+    "fetched_at": "2026-12-08T15:16:04.768424+00:00"
   },
   {
-    "title": "Blocked drain contributed to Cumbria landslip and derailment",
-    "summary": "A blocked Network Rail drain caused water to flow down a slope, triggering a landslip that derailed a passenger train near Shap Summit.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/drain-due-for-maintenance-by-network-rail-contributed-to-shap-landslip-and-derailment-07-12-2026/",
-    "published_at": "2026-12-07T16:33:12+00:00",
-    "fetched_at": "2026-12-08T01:02:29.371238+00:00"
-  },
-  {
-    "title": "Nuclear ban treaty declaration condemns plant attacks",
-    "summary": "States supporting the Treaty on the Prohibition of Nuclear Weapons issued a declaration condemning attacks against nuclear power plants.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/nuclear-ban-treaty-declaration-condemns-attacks-on-nuclear-power-plants-07-12-2026/",
-    "published_at": "2026-12-07T15:16:34+00:00",
-    "fetched_at": "2026-12-08T01:02:29.371241+00:00"
-  },
-  {
-    "title": "Practical workflow for PCB signal and power integrity",
-    "summary": "A new design guide outlines a practical workflow from stackup to signoff to prevent expensive signal and power integrity problems in PCBs.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/",
-    "published_at": "2026-12-07T15:00:00+00:00",
-    "fetched_at": "2026-12-08T01:02:29.371245+00:00"
-  },
-  {
-    "title": "Opto-TRIAC operation and design guide for AC loads",
-    "summary": "This guide details the operation of phototriacs as isolated AC solid-state switches for controlling domestic and industrial AC loads.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/opto-triac-operation-and-design-guide/",
-    "published_at": "2026-12-07T15:00:00+00:00",
-    "fetched_at": "2026-12-08T01:02:29.371248+00:00"
-  },
-  {
-    "title": "Nobel Laureate Discusses AI's Impact on Science at MIT",
-    "summary": "Nobel laureate Demis Hassabis spoke with MIT President Sally Kornbluth about how artificial intelligence could transform scientific discovery.",
+    "title": "Scenario-Adaptive Power Allocation Improves Cell-Free MIMO Security",
+    "summary": "A proposed reinforcement learning policy improves secrecy rates in channel-charting-based secure cell-free MIMO systems by dynamically allocating power.",
     "category": "Computing",
-    "source_name": "MIT News",
-    "source_url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
-    "published_at": "2026-12-07T14:00:00+00:00",
-    "fetched_at": "2026-12-08T01:02:31.518140+00:00"
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.11669v1",
+    "published_at": "2026-12-07T18:48:20+00:00",
+    "fetched_at": "2026-12-08T15:16:04.768429+00:00"
   },
   {
-    "title": "Why SK Hynix Shelved New York Fab Project",
-    "summary": "Geopolitics and memory market dynamics played a vital role in the cancellation of the $45 billion memory fab project.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
-    "published_at": "2026-12-07T08:52:07+00:00",
-    "fetched_at": "2026-12-07T14:47:10.345674+00:00"
+    "title": "Testing Vehicle Communication Technologies for Connected Cars",
+    "summary": "Controlled real-vehicle measurements evaluate whether current LTE C-V2X and private 5G networks can support connected and automated vehicle demands.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.11668v1",
+    "published_at": "2026-12-07T18:48:08+00:00",
+    "fetched_at": "2026-12-08T15:16:04.768434+00:00"
   },
   {
-    "title": "Hynix Abandons $45B New York Fab Plan",
-    "summary": "Hynix cancelled its plans for a $45 billion NAND fab in New York after the US government blocked equipment shipments to its China fab.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/hynix-abandons-45bn-new-york-fab-plan-2026-12/",
-    "published_at": "2026-12-07T06:13:48+00:00",
-    "fetched_at": "2026-12-07T14:47:10.345660+00:00"
+    "title": "UniWAVE Unifies Video Generation for Closed-Loop Robot Control",
+    "summary": "Researchers introduced UniWAVE, a video-only framework enabling efficient closed-loop robot control and direct action prediction without complex multi-view pipelines.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.11656v1",
+    "published_at": "2026-12-07T18:44:17+00:00",
+    "fetched_at": "2026-12-08T15:16:04.768440+00:00"
   },
   {
-    "title": "Exploring the Physics of Electrified Gases",
-    "summary": "Associate professor Carmen Guerra-Garcia is researching electrified gases to advance lightning protection, fuel combustion, and atmospheric conversion.",
-    "category": "Aerospace",
-    "source_name": "MIT News",
-    "source_url": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
-    "published_at": "2026-12-06T05:00:00+00:00",
-    "fetched_at": "2026-12-06T12:45:33.751397+00:00"
+    "title": "RaSTAR Tracks Multiple People and Activities Using mmWave Radar",
+    "summary": "An end-to-end millimetre-wave radar system named RaSTAR provides continuous person-level tracking and activity recognition for multiple moving individuals.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.11655v1",
+    "published_at": "2026-12-07T18:42:01+00:00",
+    "fetched_at": "2026-12-08T15:16:04.768446+00:00"
   }
 ]
