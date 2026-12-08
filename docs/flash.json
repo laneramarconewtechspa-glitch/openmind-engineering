@@ -1,5 +1,77 @@
 [
   {
+    "title": "Theta waves dynamically sculpt cognitive processes",
+    "summary": "Neuroscientists measuring brain cell activity found that theta frequency waves dynamically organize processes associated with cognition during a task.",
+    "category": "Biomedical",
+    "source_name": "MIT News",
+    "source_url": "https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207",
+    "published_at": "2026-12-07T21:45:00+00:00",
+    "fetched_at": "2026-12-08T01:02:29.371215+00:00"
+  },
+  {
+    "title": "Hydropower project dispute lands in federal court",
+    "summary": "Eversource, National Grid, and Unitil are facing Hydro-Québec in federal court over $40 million regarding power delivery issues in Massachusetts.",
+    "category": "Energy",
+    "source_name": "Renewable Energy World",
+    "source_url": "https://www.renewableenergyworld.com/hydro-power/fate-of-landmark-hydropower-project-beset-by-years-of-delay-lands-in-federal-court/",
+    "published_at": "2026-12-07T20:07:00+00:00",
+    "fetched_at": "2026-12-08T01:02:29.371229+00:00"
+  },
+  {
+    "title": "China's Tianwen-2 collects asteroid samples",
+    "summary": "The Tianwen-2 probe successfully collected samples from Earth's quasi-moon Kamo'oalewa, making China the third nation to collect space asteroid samples.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video",
+    "published_at": "2026-12-07T17:19:31+00:00",
+    "fetched_at": "2026-12-08T01:02:29.371234+00:00"
+  },
+  {
+    "title": "Blocked drain contributed to Cumbria landslip and derailment",
+    "summary": "A blocked Network Rail drain caused water to flow down a slope, triggering a landslip that derailed a passenger train near Shap Summit.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/drain-due-for-maintenance-by-network-rail-contributed-to-shap-landslip-and-derailment-07-12-2026/",
+    "published_at": "2026-12-07T16:33:12+00:00",
+    "fetched_at": "2026-12-08T01:02:29.371238+00:00"
+  },
+  {
+    "title": "Nuclear ban treaty declaration condemns plant attacks",
+    "summary": "States supporting the Treaty on the Prohibition of Nuclear Weapons issued a declaration condemning attacks against nuclear power plants.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/nuclear-ban-treaty-declaration-condemns-attacks-on-nuclear-power-plants-07-12-2026/",
+    "published_at": "2026-12-07T15:16:34+00:00",
+    "fetched_at": "2026-12-08T01:02:29.371241+00:00"
+  },
+  {
+    "title": "Practical workflow for PCB signal and power integrity",
+    "summary": "A new design guide outlines a practical workflow from stackup to signoff to prevent expensive signal and power integrity problems in PCBs.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/",
+    "published_at": "2026-12-07T15:00:00+00:00",
+    "fetched_at": "2026-12-08T01:02:29.371245+00:00"
+  },
+  {
+    "title": "Opto-TRIAC operation and design guide for AC loads",
+    "summary": "This guide details the operation of phototriacs as isolated AC solid-state switches for controlling domestic and industrial AC loads.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/opto-triac-operation-and-design-guide/",
+    "published_at": "2026-12-07T15:00:00+00:00",
+    "fetched_at": "2026-12-08T01:02:29.371248+00:00"
+  },
+  {
+    "title": "Nobel Laureate Discusses AI's Impact on Science at MIT",
+    "summary": "Nobel laureate Demis Hassabis spoke with MIT President Sally Kornbluth about how artificial intelligence could transform scientific discovery.",
+    "category": "Computing",
+    "source_name": "MIT News",
+    "source_url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+    "published_at": "2026-12-07T14:00:00+00:00",
+    "fetched_at": "2026-12-08T01:02:31.518140+00:00"
+  },
+  {
     "title": "Why SK Hynix Shelved New York Fab Project",
     "summary": "Geopolitics and memory market dynamics played a vital role in the cancellation of the $45 billion memory fab project.",
     "category": "Electronics & Semiconductors",
@@ -25,59 +97,5 @@
     "source_url": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
     "published_at": "2026-12-06T05:00:00+00:00",
     "fetched_at": "2026-12-06T12:45:33.751397+00:00"
-  },
-  {
-    "title": "SDF-Based Separation Constraints Improve Topology Optimization",
-    "summary": "Researchers propose a differentiable signed-distance separation energy to prevent primitive overlap in feature-mapping topology optimization.",
-    "category": "Mechanical",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/76f8fbb00d0f084d8a4b733427fc43dc61942d24",
-    "published_at": "2026-12-05T00:00:00+00:00",
-    "fetched_at": "2026-12-04T20:18:21.194640+00:00"
-  },
-  {
-    "title": "Breaking Stress Criterion Applied to Dam Engineering",
-    "summary": "Finite-element simulations demonstrate the Breaking Stress Criterion as a single-parameter failure prediction method for dam structures.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/03afd71387dd7f0a53806185813a299c74b5f107",
-    "published_at": "2026-12-05T00:00:00+00:00",
-    "fetched_at": "2026-12-04T20:18:21.194655+00:00"
-  },
-  {
-    "title": "Intel's Physical AI & Robotics Strategy",
-    "summary": "Nagesh Puppala, GM of Physical AI & Robotics at Intel Corporation, discusses strategy and execution on a recent podcast.",
-    "category": "Robotics",
-    "source_name": "The Robot Report",
-    "source_url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
-    "published_at": "2026-12-04T23:33:53+00:00",
-    "fetched_at": "2026-12-05T12:48:44.691751+00:00"
-  },
-  {
-    "title": "Laser Drilling Technique Melts Solid Basalt for Geothermal Power",
-    "summary": "Startup Terrawave used a laser beam to melt through solid basalt, aiming to unlock deep geothermal energy anywhere.",
-    "category": "Energy",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/energy/terrawave-laser-drilling-geothermal-rock-quaise/",
-    "published_at": "2026-12-04T18:49:33+00:00",
-    "fetched_at": "2026-12-04T20:18:21.194661+00:00"
-  },
-  {
-    "title": "Duke Energy Indiana Seeks $431M Rate Hike for Coal Investments",
-    "summary": "Duke Energy Indiana plans to invest $730 million across three coal facilities amidst shifting regulations and rising gas plant costs.",
-    "category": "Energy",
-    "source_name": "Power Engineering",
-    "source_url": "https://www.power-eng.com/coal/duke-energy-indiana-coal-generation/",
-    "published_at": "2026-12-04T16:33:04+00:00",
-    "fetched_at": "2026-12-04T20:18:21.194666+00:00"
-  },
-  {
-    "title": "Astrobase Space Secures $75M Series A for Launch Capacity",
-    "summary": "Indian space startup Astrobase Space raised $75 million in a Series A round led by Peak XV Partners to develop its Everest engine.",
-    "category": "Aerospace",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/",
-    "published_at": "2026-12-04T15:48:45+00:00",
-    "fetched_at": "2026-12-04T20:18:21.194671+00:00"
   }
 ]
