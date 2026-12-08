@@ -1,5 +1,68 @@
 [
   {
+    "title": "Safety Systems and Culture: A Control-Loop Perspective",
+    "summary": "This paper conceptualizes the gap between safety management systems and operating behavior through an explicit engineering control-loop analogy.",
+    "category": "Other Engineering",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/c5bfab5179aacb8238a652f150503b6dd383955f",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "fetched_at": "2026-12-08T22:55:36.248621+00:00"
+  },
+  {
+    "title": "Polygonisation Effects on CAD Reconstruction in Reverse Engineering",
+    "summary": "This study analyzes how polygonisation profiles and section strategies influence dimensional deviations in CAD reconstruction from CT data.",
+    "category": "Mechanical",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/97139ec33ec7125e93d7b13caabd88b702223738",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "fetched_at": "2026-12-08T22:55:36.248633+00:00"
+  },
+  {
+    "title": "Post-Processing Techniques for Metal Additive Manufacturing",
+    "summary": "This review covers key post-processing methods used to improve the microstructure, surface quality, and mechanical performance of metal AM parts.",
+    "category": "Materials",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/3f5052c872d02f260cae8735d145db552264cef3",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "fetched_at": "2026-12-08T22:55:36.248639+00:00"
+  },
+  {
+    "title": "Patient Outcomes in 3D-Printed Medical Devices Evaluated",
+    "summary": "This study examines how patient outcomes are measured in research on 3D-printed medical devices, highlighting gaps in clinical trial reporting.",
+    "category": "Biomedical",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/16c207d427793a924a3ba3f4ee0c0fdeca462986",
+    "published_at": "2026-12-09T00:00:00+00:00",
+    "fetched_at": "2026-12-08T22:55:36.248644+00:00"
+  },
+  {
+    "title": "US Satellites Capture Interior of China's Shenlong Space Plane",
+    "summary": "Two private American Earth-observing satellites captured imagery of the interior of China's robotic Shenlong space plane.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
+    "published_at": "2026-12-08T21:37:02+00:00",
+    "fetched_at": "2026-12-08T22:55:36.248648+00:00"
+  },
+  {
+    "title": "Siemens Industrial AI Agent Expands to Process Industries",
+    "summary": "Siemens has expanded its industrial AI agent applications into the chemical and pharmaceutical process industries.",
+    "category": "Computing",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/industrial-ai-agent-moves-into-chemicals-and-pharma/",
+    "published_at": "2026-12-08T18:21:49+00:00",
+    "fetched_at": "2026-12-08T22:55:36.248652+00:00"
+  },
+  {
+    "title": "Finland Explores Small Modular Reactors for Helsinki Heating",
+    "summary": "Finland is evaluating potential sites and designs to build small modular nuclear reactors to supply clean heat to Helsinki's district heating network.",
+    "category": "Energy",
+    "source_name": "IEEE Spectrum",
+    "source_url": "https://spectrum.ieee.org/finland-small-modular-nuclear-reactors",
+    "published_at": "2026-12-08T14:00:01+00:00",
+    "fetched_at": "2026-12-08T22:55:40.317402+00:00"
+  },
+  {
     "title": "Turning Quantum Algorithms into Industrial Applications",
     "summary": "Researchers Vedran Dunjko and Matthias Möller are investigating what is required to transform quantum algorithms into practical industrial applications.",
     "category": "Computing",
@@ -205,68 +268,5 @@
     "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
     "published_at": "2026-12-08T00:25:16+00:00",
     "fetched_at": "2026-12-08T15:16:04.768419+00:00"
-  },
-  {
-    "title": "Theta waves dynamically sculpt cognitive processes",
-    "summary": "Neuroscientists measuring brain cell activity found that theta frequency waves dynamically organize processes associated with cognition during a task.",
-    "category": "Biomedical",
-    "source_name": "MIT News",
-    "source_url": "https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207",
-    "published_at": "2026-12-07T21:45:00+00:00",
-    "fetched_at": "2026-12-08T01:02:29.371215+00:00"
-  },
-  {
-    "title": "Hydropower project dispute lands in federal court",
-    "summary": "Eversource, National Grid, and Unitil are facing Hydro-Québec in federal court over $40 million regarding power delivery issues in Massachusetts.",
-    "category": "Energy",
-    "source_name": "Renewable Energy World",
-    "source_url": "https://www.renewableenergyworld.com/hydro-power/fate-of-landmark-hydropower-project-beset-by-years-of-delay-lands-in-federal-court/",
-    "published_at": "2026-12-07T20:07:00+00:00",
-    "fetched_at": "2026-12-08T01:02:29.371229+00:00"
-  },
-  {
-    "title": "ContactForge Framework Accelerates Dexterous Robot Skill Learning",
-    "summary": "Researchers proposed ContactForge, a shared contact-centric world model that reduces the computational cost of acquiring dexterous robot manipulation skills.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.11705v1",
-    "published_at": "2026-12-07T18:58:35+00:00",
-    "fetched_at": "2026-12-08T15:16:04.768424+00:00"
-  },
-  {
-    "title": "Scenario-Adaptive Power Allocation Improves Cell-Free MIMO Security",
-    "summary": "A proposed reinforcement learning policy improves secrecy rates in channel-charting-based secure cell-free MIMO systems by dynamically allocating power.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.11669v1",
-    "published_at": "2026-12-07T18:48:20+00:00",
-    "fetched_at": "2026-12-08T15:16:04.768429+00:00"
-  },
-  {
-    "title": "Testing Vehicle Communication Technologies for Connected Cars",
-    "summary": "Controlled real-vehicle measurements evaluate whether current LTE C-V2X and private 5G networks can support connected and automated vehicle demands.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.11668v1",
-    "published_at": "2026-12-07T18:48:08+00:00",
-    "fetched_at": "2026-12-08T15:16:04.768434+00:00"
-  },
-  {
-    "title": "UniWAVE Unifies Video Generation for Closed-Loop Robot Control",
-    "summary": "Researchers introduced UniWAVE, a video-only framework enabling efficient closed-loop robot control and direct action prediction without complex multi-view pipelines.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.11656v1",
-    "published_at": "2026-12-07T18:44:17+00:00",
-    "fetched_at": "2026-12-08T15:16:04.768440+00:00"
-  },
-  {
-    "title": "RaSTAR Tracks Multiple People and Activities Using mmWave Radar",
-    "summary": "An end-to-end millimetre-wave radar system named RaSTAR provides continuous person-level tracking and activity recognition for multiple moving individuals.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.11655v1",
-    "published_at": "2026-12-07T18:42:01+00:00",
-    "fetched_at": "2026-12-08T15:16:04.768446+00:00"
   }
 ]
