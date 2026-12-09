@@ -1,5 +1,104 @@
 [
   {
+    "title": "Morphology-Agnostic Multi-Agent Physical Character Control",
+    "summary": "Researchers introduced a hierarchical deep reinforcement learning framework for morphology-agnostic physical character control in diverse multi-agent crowds.",
+    "category": "Robotics",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/33984f72296b5f8ea4869b679c7a7fd0a23326de",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "fetched_at": "2026-12-09T18:10:25.471014+00:00"
+  },
+  {
+    "title": "Dynamic Efficiency Factor for Road Tunnel Fire Analysis",
+    "summary": "A new Dynamic Efficiency Factor framework integrates fire dynamics, ventilation effectiveness, hazard factors, and human evacuation for road tunnel safety.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/0e168984339ea239e65e5549847a211e33ea39c9",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "fetched_at": "2026-12-09T18:10:25.471027+00:00"
+  },
+  {
+    "title": "BMW Designworks Leads Design of Stair-Climbing AI Wheelchair",
+    "summary": "PixelWerks announced the AI-enabled PixelWerks One smart electric wheelchair designed by BMW Designworks.",
+    "category": "Robotics",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/urban-transport/pixelwerks-one-bmw-designworks-ai-wheelchair/",
+    "published_at": "2026-12-09T14:30:02+00:00",
+    "fetched_at": "2026-12-09T18:10:25.471031+00:00"
+  },
+  {
+    "title": "Auditing Latency-Sensitive AI Workloads for Inference Architecture",
+    "summary": "Experts advise auditing latency-sensitive AI workloads and memory placement before purchasing GPUs to achieve faster and cheaper inference.",
+    "category": "Computing",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/",
+    "published_at": "2026-12-09T13:43:03+00:00",
+    "fetched_at": "2026-12-09T18:10:25.471035+00:00"
+  },
+  {
+    "title": "NASA's Mars Odyssey Orbiter Ends 25-Year Mission",
+    "summary": "NASA's Mars Odyssey orbiter has officially ended its record-setting 25-year mission at Mars due to hardware malfunctions.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
+    "published_at": "2026-12-09T13:00:00+00:00",
+    "fetched_at": "2026-12-09T18:10:25.471039+00:00"
+  },
+  {
+    "title": "AI and Fiber Sensing Enable Early Warning Systems for Utilities",
+    "summary": "Pairing utility fiber sensing with artificial intelligence creates an early warning system to detect operational problems before they impact performance.",
+    "category": "Energy",
+    "source_name": "Renewable Energy World",
+    "source_url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/how-ai-turns-utility-fiber-cables-into-an-early-warning-system/",
+    "published_at": "2026-12-09T13:00:00+00:00",
+    "fetched_at": "2026-12-09T18:13:57.274113+00:00"
+  },
+  {
+    "title": "Octave to Develop AI Tools for Germany's Digital Twin",
+    "summary": "Octave will use airborne LiDAR data and AI tools to improve wildfire risk assessment, flood analysis, and infrastructure planning.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/octave-to-develop-ai-tools-for-germanys-national-digital-twin/",
+    "published_at": "2026-12-09T09:24:04+00:00",
+    "fetched_at": "2026-12-09T18:10:25.471041+00:00"
+  },
+  {
+    "title": "GE Vernova Sets Toy Circuit World Record",
+    "summary": "GE Vernova built an 800.916-meter toy circuit using 15,204 parts to promote STEAM education.",
+    "category": "Other Engineering",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/ge-vernova-sets-world-record-for-longest-toy-circuit/",
+    "published_at": "2026-12-09T09:15:52+00:00",
+    "fetched_at": "2026-12-09T18:10:28.204459+00:00"
+  },
+  {
+    "title": "BMO Demonstrates Quantum Utility in Machine Learning",
+    "summary": "BMO Financial Group demonstrated quantum utility in machine learning that requires up to 100 times fewer samples.",
+    "category": "Computing",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection/",
+    "published_at": "2026-12-09T08:40:04+00:00",
+    "fetched_at": "2026-12-09T18:10:28.204469+00:00"
+  },
+  {
+    "title": "Menlo Research Runs Humanoid Control on Single Linux System",
+    "summary": "Menlo Research successfully coordinates 25 humanoid robot motors and AI inference on one Arm Linux system within a 5 ms budget.",
+    "category": "Robotics",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/rethinking-humanoid-control/",
+    "published_at": "2026-12-09T08:02:43+00:00",
+    "fetched_at": "2026-12-09T18:10:28.204473+00:00"
+  },
+  {
+    "title": "Quantum Limits Exposed in Neutrino Laser Proposal",
+    "summary": "MIT researchers discovered that atomic recoil and quantum anti-memory prevent radioactive atoms from sustaining a neutrino laser.",
+    "category": "Computing",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+    "published_at": "2026-12-09T02:50:20+00:00",
+    "fetched_at": "2026-12-09T18:11:59.782450+00:00"
+  },
+  {
     "title": "Safety Systems and Culture: A Control-Loop Perspective",
     "summary": "This paper conceptualizes the gap between safety management systems and operating behavior through an explicit engineering control-loop analogy.",
     "category": "Other Engineering",
@@ -54,219 +153,120 @@
     "fetched_at": "2026-12-08T22:55:36.248652+00:00"
   },
   {
-    "title": "Finland Explores Small Modular Reactors for Helsinki Heating",
-    "summary": "Finland is evaluating potential sites and designs to build small modular nuclear reactors to supply clean heat to Helsinki's district heating network.",
-    "category": "Energy",
-    "source_name": "IEEE Spectrum",
-    "source_url": "https://spectrum.ieee.org/finland-small-modular-nuclear-reactors",
-    "published_at": "2026-12-08T14:00:01+00:00",
-    "fetched_at": "2026-12-08T22:55:40.317402+00:00"
-  },
-  {
-    "title": "Turning Quantum Algorithms into Industrial Applications",
-    "summary": "Researchers Vedran Dunjko and Matthias Möller are investigating what is required to transform quantum algorithms into practical industrial applications.",
+    "title": "SimNet++ Reconstructs Physically Interactive Worlds",
+    "summary": "Researchers introduced SimNet++, a dataset and framework reconstructing ScanNet++ scenes as editable, physically interactive twins using multimodal LLM agents.",
     "category": "Computing",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/quantum-computers-solve-weird-problems-can-industry-use-the-answers/",
-    "published_at": "2026-12-08T14:00:00+00:00",
-    "fetched_at": "2026-12-08T15:15:49.390021+00:00"
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.13621v1",
+    "published_at": "2026-12-08T18:09:38+00:00",
+    "fetched_at": "2026-12-09T18:11:59.782460+00:00"
   },
   {
-    "title": "NASA Goddard Faces Risks Following Cuts",
-    "summary": "A congressionally mandated assessment warns that workforce reductions and campus consolidation have weakened NASA Goddard's technical capabilities.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/future-nasa-missions-face-safety-and-success-risks-after-goddard-cuts-report-says",
-    "published_at": "2026-12-08T14:00:00+00:00",
-    "fetched_at": "2026-12-08T15:15:49.390035+00:00"
-  },
-  {
-    "title": "Enceladus Ice Grains Concentrate Alien Life Signatures",
-    "summary": "Researchers discovered that droplets from Enceladus undergo a freezing process that concentrates chemical compounds into individual ice grains, aiding alien life searches.",
+    "title": "Taxonomy Formed for Passenger Vehicle Fleet Remote Support",
+    "summary": "A new study derives a structured taxonomy and boundary rules for safety-relevant remote support functions in passenger road vehicle fleets.",
     "category": "Other Engineering",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
-    "published_at": "2026-12-08T13:42:23+00:00",
-    "fetched_at": "2026-12-08T15:15:49.390042+00:00"
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.13616v1",
+    "published_at": "2026-12-08T18:08:13+00:00",
+    "fetched_at": "2026-12-09T18:11:59.782465+00:00"
   },
   {
-    "title": "Stalled London Housing Sites Could Boost Economy",
-    "summary": "Removing planning barriers at London's top stalled housing sites could unlock thousands of homes and provide a major economic boost.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/london-stalled-housing-sites-could-unlock-1-2bn-economic-boost-report-says-08-12-2026/",
-    "published_at": "2026-12-08T13:20:48+00:00",
-    "fetched_at": "2026-12-08T15:15:49.390047+00:00"
+    "title": "VLA-HIL Evaluates Vision-Language-Action Models on Hardware",
+    "summary": "Researchers proposed VLA-HIL, a hardware-in-the-loop framework to jointly evaluate inference efficiency and robotic task performance on embedded platforms.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.13613v1",
+    "published_at": "2026-12-08T18:04:42+00:00",
+    "fetched_at": "2026-12-09T18:11:59.782469+00:00"
   },
   {
-    "title": "Russia Mandates Drone-Proofing for Data Centers",
-    "summary": "Russia is requiring data center operators to move underground or build reinforced structures with protective defenses against drone attacks.",
-    "category": "Civil & Infrastructure",
-    "source_name": "IEEE Spectrum",
-    "source_url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
-    "published_at": "2026-12-08T13:00:01+00:00",
-    "fetched_at": "2026-12-08T15:15:49.390052+00:00"
+    "title": "VAGA Improves Subtask Supervision for Robot Foundation Models",
+    "summary": "VAGA uses visual signal changes to localize action event boundaries and guide vision-language models in generating subtask annotations for robots.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.13611v1",
+    "published_at": "2026-12-08T18:02:58+00:00",
+    "fetched_at": "2026-12-09T18:11:59.782473+00:00"
   },
   {
-    "title": "Sand Dunes Act as Natural Wind Speedometers",
-    "summary": "Stanford researchers found that sand dune grain sizes reveal past wind speeds, unlocking climate history on Earth and Mars.",
-    "category": "Other Engineering",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
-    "published_at": "2026-12-08T12:49:00+00:00",
-    "fetched_at": "2026-12-08T15:15:49.390058+00:00"
-  },
-  {
-    "title": "Mouser and Amphenol Release AI Infrastructure eBook",
-    "summary": "Mouser Electronics and Amphenol collaborated on a new eBook examining connectivity and cooling technologies supporting artificial intelligence.",
+    "title": "Cross-Domain Equalization for CP-OFDM Using Reservoir Computing",
+    "summary": "A new receiver scheme combines delay-Doppler feature extraction with time-frequency pilot-based readout training for CP-OFDM equalization.",
     "category": "Electronics & Semiconductors",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/mouser-and-amphenol-explore-ai-infrastructure-technologies/",
-    "published_at": "2026-12-08T10:25:52+00:00",
-    "fetched_at": "2026-12-08T15:15:49.390062+00:00"
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.13606v1",
+    "published_at": "2026-12-08T18:01:04+00:00",
+    "fetched_at": "2026-12-09T18:11:59.782476+00:00"
   },
   {
-    "title": "Barhale Appointed to Barn Elms Shaft Project",
-    "summary": "Thames Water appointed Barhale to deliver an £8 million rehabilitation program for the Barn Elms shaft on the Thames-Lee water tunnel.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/barhale-appointed-to-8m-barn-elms-shaft-rehabilitation-project-08-12-2026/",
-    "published_at": "2026-12-08T09:00:11+00:00",
-    "fetched_at": "2026-12-08T15:15:49.390069+00:00"
+    "title": "T-GIC Framework Recognizes Smile Authenticity for Robots",
+    "summary": "Researchers proposed T-GIC, a compact feature extraction framework using eyebrow and cheek trajectories to improve smile authenticity recognition in social robotics.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.13598v1",
+    "published_at": "2026-12-08T17:58:01+00:00",
+    "fetched_at": "2026-12-09T18:11:59.782480+00:00"
   },
   {
-    "title": "Semiconductor Demand Shaped by Accelerator Demographics",
-    "summary": "Hardware longevity, architectural productivity, and secondary markets are reshaping semiconductor demand for data center accelerators.",
+    "title": "FlashRUA Decouples Motion and Stopping for Faster Robot Agents",
+    "summary": "FlashRUA decouples motion execution from visual stopping using an asynchronous function-call architecture, improving speed and safety for robot-use agents.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.13580v1",
+    "published_at": "2026-12-08T17:41:43+00:00",
+    "fetched_at": "2026-12-09T18:11:59.782483+00:00"
+  },
+  {
+    "title": "EVCL Metric Enhances Sparse View CT Imaging",
+    "summary": "Researchers introduced the Expected View Covariance Loss metric to optimize object pose and sparse-view selection for computed tomography scanning.",
     "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/the-demographics-of-data-center-accelerators/",
-    "published_at": "2026-12-08T09:00:00+00:00",
-    "fetched_at": "2026-12-08T15:15:49.390074+00:00"
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.13566v1",
+    "published_at": "2026-12-08T17:35:08+00:00",
+    "fetched_at": "2026-12-09T18:11:59.782487+00:00"
   },
   {
-    "title": "Compact A-Frame Tiny House Unveiled",
-    "summary": "The Mini Brda 2 offers a simple, affordable cabin option featuring classic A-frame styling for minimalists.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/tiny-houses/brda-2-mini-domy-a-frame/",
-    "published_at": "2026-12-08T08:33:00+00:00",
-    "fetched_at": "2026-12-08T15:16:00.135641+00:00"
-  },
-  {
-    "title": "Extending Advanced Inspection to Front-End Process Control",
-    "summary": "Manufacturers are connecting wafer surface, edge, and backside data to improve front-end manufacturing decisions.",
+    "title": "Recursive Gray-Code Method for GNSS Signal Acquisition",
+    "summary": "A recursive multi-hypothesis method evaluates deterministic secondary codes to improve GNSS acquisition sensitivity efficiently.",
     "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/extending-advanced-inspection-and-metrology-into-front-end-process-control/",
-    "published_at": "2026-12-08T08:06:41+00:00",
-    "fetched_at": "2026-12-08T15:16:00.135651+00:00"
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.13553v1",
+    "published_at": "2026-12-08T17:24:53+00:00",
+    "fetched_at": "2026-12-09T18:12:54.083071+00:00"
   },
   {
-    "title": "Photonics Qualification Faces High-Volume Testing Challenges",
-    "summary": "Shifts in optical performance after assembly are forcing manufacturers to rethink how optical engines are qualified.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/photonics-qualification-faces-high-volume-test/",
-    "published_at": "2026-12-08T08:03:54+00:00",
-    "fetched_at": "2026-12-08T15:16:00.135657+00:00"
+    "title": "AERIS-SLAM: Active-Emitter Infrared SLAM for Low-Light",
+    "summary": "AERIS-SLAM is a sparse infrared-depth system that removes projector patterns to track scene boundaries in extreme low-light scenes.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.13533v1",
+    "published_at": "2026-12-08T17:13:28+00:00",
+    "fetched_at": "2026-12-09T18:12:54.083080+00:00"
   },
   {
-    "title": "OQC, Riverlane, and Phasecraft Win Quantum Computing Contract",
-    "summary": "The companies won a UK government ProQure contract to develop a testbed for fault-tolerant quantum computing.",
+    "title": "OverDrive System for Real-Time Driving Programs",
+    "summary": "OverDrive optimizes and schedules vision-language driving programs to serve camera streams with strict latency constraints.",
     "category": "Computing",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/oqc-riverlane-and-phasecraft-win-proqure-contract-to-develop-quantum-computing-2026-12/",
-    "published_at": "2026-12-08T08:03:42+00:00",
-    "fetched_at": "2026-12-08T15:16:00.135662+00:00"
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.13518v1",
+    "published_at": "2026-12-08T17:07:31+00:00",
+    "fetched_at": "2026-12-09T18:12:54.083084+00:00"
   },
   {
-    "title": "Advanced Manufacturing Challenges Traditional Semiconductor Production",
-    "summary": "Advanced manufacturing technologies are currently challenging traditional semiconductor production methods.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/beyond-the-silicon-age-part-1/",
-    "published_at": "2026-12-08T08:01:36+00:00",
-    "fetched_at": "2026-12-08T15:16:00.135668+00:00"
-  },
-  {
-    "title": "Agentic AI Accelerates Test and Data Analytics",
-    "summary": "Natural language processing is being used to capture engineering intent while AI accelerates test and data analytics workflows.",
+    "title": "Adaptive Behavioral Foundation Models for Continual Training",
+    "summary": "AdaBFM adapts behavioural foundation models to unseen dynamics through continual fine-tuning on reward-free online experience.",
     "category": "Computing",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/agentic-ai-accelerates-test-and-data-analytics/",
-    "published_at": "2026-12-08T08:01:23+00:00",
-    "fetched_at": "2026-12-08T15:16:00.135673+00:00"
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.13513v1",
+    "published_at": "2026-12-08T17:04:37+00:00",
+    "fetched_at": "2026-12-09T18:12:54.083088+00:00"
   },
   {
-    "title": "Phasecraft Secures Six Partnerships in ProQure Program",
-    "summary": "Phasecraft has been contracted as the quantum algorithms partner for six hardware companies in the ProQure initiative.",
-    "category": "Computing",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/phasecraft-wins-proqure-algorithm-v-2026-12/",
-    "published_at": "2026-12-08T06:13:45+00:00",
-    "fetched_at": "2026-12-08T15:16:00.135678+00:00"
-  },
-  {
-    "title": "October Semiconductor Sales Jump 150% Year-over-Year",
-    "summary": "The SIA reported that October semiconductor sales reached $182.7 billion, marking a 149.9% increase from the previous year.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/october-semi-sales-up-150-yoy-2026-12/",
-    "published_at": "2026-12-08T06:11:18+00:00",
-    "fetched_at": "2026-12-08T15:16:00.135683+00:00"
-  },
-  {
-    "title": "UK Semiconductor Funding Rises 6x Year-over-Year in 2026",
-    "summary": "UK semiconductor funding increased to $1.8 billion across 25 rounds in 2026, according to recent figures.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/uk-semiconductor-funding-up-6x-yoy-2026-12/",
-    "published_at": "2026-12-08T06:11:13+00:00",
-    "fetched_at": "2026-12-08T15:16:00.135688+00:00"
-  },
-  {
-    "title": "Q3 NAND Revenue Rises 25% to Reach $86 Billion",
-    "summary": "TrendForce reported that Q3 NAND revenue for the top five producers grew 25.2% quarter-over-quarter to reach $86.25 billion.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/q3-nand-revenue-up-25-qoq-to-86bn-2026-12/",
-    "published_at": "2026-12-08T06:08:07+00:00",
-    "fetched_at": "2026-12-08T15:16:00.135693+00:00"
-  },
-  {
-    "title": "Lyric Cycles Unveils Retro Electric Café Racer",
-    "summary": "California-based Lyric Cycles has introduced the Vinyl, an electric motorcycle styled after 1970s custom builds featuring no combustion engine.",
-    "category": "Other Engineering",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/motorcycles/lyric-vinyl/",
-    "published_at": "2026-12-08T03:47:00+00:00",
-    "fetched_at": "2026-12-08T15:16:04.768399+00:00"
-  },
-  {
-    "title": "New Technology Destroys Forever Chemicals",
-    "summary": "Scientists developed a new technology using hydrogen and palladium nanoparticles to break apart and remove over 90 percent of tested PFAS compounds.",
-    "category": "Other Engineering",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-    "published_at": "2026-12-08T03:20:21+00:00",
-    "fetched_at": "2026-12-08T15:16:04.768409+00:00"
-  },
-  {
-    "title": "MIT Physicists Push Mechanical Beam Into Quantum Realm",
-    "summary": "Researchers used laser light and data filtering to strip away vibrational noise from a mechanical beam, pushing a large object toward the quantum world.",
-    "category": "Other Engineering",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
-    "published_at": "2026-12-08T00:42:14+00:00",
-    "fetched_at": "2026-12-08T15:16:04.768414+00:00"
-  },
-  {
-    "title": "Microscopic Changes Reveal New Cellular Rewiring Method",
-    "summary": "Scientists found that tiny modifications to an enzyme can dramatically alter cellular signaling without impacting its catalytic function.",
-    "category": "Biomedical",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
-    "published_at": "2026-12-08T00:25:16+00:00",
-    "fetched_at": "2026-12-08T15:16:04.768419+00:00"
+    "title": "Contact-Informed Visuomotor Interface for Manipulation",
+    "summary": "CIVI encodes force and torque information into RGB observations to improve performance in contact-rich robotic manipulation tasks.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.13510v1",
+    "published_at": "2026-12-08T17:02:33+00:00",
+    "fetched_at": "2026-12-09T18:12:54.083091+00:00"
   }
 ]
