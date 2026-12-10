@@ -1,5 +1,248 @@
 [
   {
+    "title": "Canon EOS R6 V Tested for Astrophotography",
+    "summary": "The Canon EOS R6 V mirrorless video camera was put through its paces shooting astrophotography.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/stargazing/skywatching-kit/is-canons-mirrorless-video-camera-a-stellar-choice-for-astrophotography",
+    "published_at": "2026-12-10T18:00:00+00:00",
+    "fetched_at": "2026-12-10T19:20:40.089601+00:00"
+  },
+  {
+    "title": "Smart Commissioning for Complex Projects",
+    "summary": "ABB Automation expert Roy Tanner explains how smart commissioning helps deliver complex projects on time and on budget.",
+    "category": "Other Engineering",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/smart-commissioning-delivers-when-project-risk-and-cost-are-critical/",
+    "published_at": "2026-12-10T16:30:14+00:00",
+    "fetched_at": "2026-12-10T19:20:40.089614+00:00"
+  },
+  {
+    "title": "Teradyne Robotics Sues Dobot Over Patents",
+    "summary": "Teradyne Robotics has filed a patent lawsuit against Chinese cobot maker Dobot and its subsidiaries and distributors.",
+    "category": "Robotics",
+    "source_name": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+    "published_at": "2026-12-10T16:27:27+00:00",
+    "fetched_at": "2026-12-10T19:20:40.089619+00:00"
+  },
+  {
+    "title": "Sunspot Collisions May Trigger Solar Storms",
+    "summary": "A new study suggests that monster solar storms may be triggered by colliding sunspots.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/sun/monster-solar-storms-may-be-triggered-by-colliding-sunspots-study-suggests",
+    "published_at": "2026-12-10T16:00:00+00:00",
+    "fetched_at": "2026-12-10T19:20:40.089623+00:00"
+  },
+  {
+    "title": "Space Force Targets Budget and Procurement Rules",
+    "summary": "The Space Force outlined plans to delegate authority over technical requirements and seek greater flexibility from Congress.",
+    "category": "Aerospace",
+    "source_name": "SpaceNews",
+    "source_url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+    "published_at": "2026-12-10T15:36:06+00:00",
+    "fetched_at": "2026-12-10T19:20:40.089626+00:00"
+  },
+  {
+    "title": "3C Datalec Expands in the Americas",
+    "summary": "3C Datalec is expanding its operations into the Americas by training engineers in Calgary to overcome skilled labor shortages.",
+    "category": "Computing",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/3c-datalec-merger-drives-americas-expansion-from-canada/",
+    "published_at": "2026-12-10T15:18:13+00:00",
+    "fetched_at": "2026-12-10T19:20:40.089630+00:00"
+  },
+  {
+    "title": "Connector Selection for Safety Systems",
+    "summary": "Engineers must select connectors that maintain power and communications despite harsh environmental conditions and physical interference.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/connector-selection-for-safety-and-security-systems/",
+    "published_at": "2026-12-10T15:00:00+00:00",
+    "fetched_at": "2026-12-10T19:20:40.089634+00:00"
+  },
+  {
+    "title": "Medtech Pricing Reaches an Inflection Point",
+    "summary": "L.E.K. Consulting's Nathalie Allan discusses the total cost of care and subscription models in medtech pricing.",
+    "category": "Biomedical",
+    "source_name": "MD+DI",
+    "source_url": "https://www.mddionline.com/business/medtech-pricing-reaches-an-inflection-point",
+    "published_at": "2026-12-10T14:44:05+00:00",
+    "fetched_at": "2026-12-10T19:20:40.089637+00:00"
+  },
+  {
+    "title": "Airships and Satellites Compete for 6G Connections",
+    "summary": "Companies are developing satellite and high-altitude stratospheric networks to provide direct-to-device cellular coverage in remote or unserved areas.",
+    "category": "Aerospace",
+    "source_name": "IEEE Spectrum",
+    "source_url": "https://spectrum.ieee.org/direct-to-device-satellite-airship",
+    "published_at": "2026-12-10T14:00:01+00:00",
+    "fetched_at": "2026-12-10T19:20:40.089641+00:00"
+  },
+  {
+    "title": "Herzog & de Meuron Renovates Swiss Sanatorium",
+    "summary": "The historic 1914 Solsana sanatorium in Switzerland has been transformed into the Grand Hotel Sonnenhof.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Global Construction Review",
+    "source_url": "https://www.globalconstructionreview.com/herzog-de-meuron-transforms-swiss-sanatorium-into-grand-hotel/",
+    "published_at": "2026-12-10T13:57:04+00:00",
+    "fetched_at": "2026-12-10T19:20:40.089644+00:00"
+  },
+  {
+    "title": "Foundations Laid for Bangkok Porsche Tower",
+    "summary": "Ananda Development and Stonehenge Inter completed the foundation work for the Porsche Design Tower Bangkok.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Global Construction Review",
+    "source_url": "https://www.globalconstructionreview.com/foundation-laid-for-bangkok-porsche-tower/",
+    "published_at": "2026-12-10T13:52:20+00:00",
+    "fetched_at": "2026-12-10T19:20:42.855893+00:00"
+  },
+  {
+    "title": "Cleaner Vehicle Exhaust Holds Toxic Trade-Offs",
+    "summary": "Researchers found that while modern vehicle emissions decline, certain hybrid cars can produce higher health risks and toxic pollutants under specific conditions.",
+    "category": "Mechanical",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+    "published_at": "2026-12-10T13:30:51+00:00",
+    "fetched_at": "2026-12-10T19:20:42.855903+00:00"
+  },
+  {
+    "title": "Europa Clipper Captures Earth During Flyby",
+    "summary": "NASA's Jupiter-bound Europa Clipper captured infrared views of Earth during a flyby that tested instruments intended to investigate Europa.",
+    "category": "Aerospace",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+    "published_at": "2026-12-10T12:01:33+00:00",
+    "fetched_at": "2026-12-10T19:20:42.855908+00:00"
+  },
+  {
+    "title": "Claude AI Helps Discover Possible Dwarf Planet",
+    "summary": "Scientists used Claude AI to spot a possible dwarf planet in public data within five hours, later confirming the finding.",
+    "category": "Computing",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours",
+    "published_at": "2026-12-10T11:00:00+00:00",
+    "fetched_at": "2026-12-10T19:20:42.855912+00:00"
+  },
+  {
+    "title": "Midlands Rail Hub Alters Digbeth Plan After Opposition",
+    "summary": "The Midlands Rail Hub Alliance modified its Birmingham expansion plans following negative public consultation feedback.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/midlands-rail-hub-alliance-alters-digbeth-expansion-plan-following-local-opposition-10-12-2026/",
+    "published_at": "2026-12-10T10:18:58+00:00",
+    "fetched_at": "2026-12-10T19:20:42.855915+00:00"
+  },
+  {
+    "title": "Google to Install Quantum Computer at MIT by 2028",
+    "summary": "Google will place its first university-based quantum computing system inside MIT's new Quantum Systems Laboratory by 2028.",
+    "category": "Computing",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/",
+    "published_at": "2026-12-10T09:29:43+00:00",
+    "fetched_at": "2026-12-10T19:20:42.855919+00:00"
+  },
+  {
+    "title": "Banelec Secures Major Nuclear Power Distribution Order",
+    "summary": "Engineering firm Banelec secured an order to supply 300 power distribution units for the nuclear sector.",
+    "category": "Energy",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/black-country-engineering-firm-secures-major-nuclear-order-10-12-2026/",
+    "published_at": "2026-12-10T09:26:38+00:00",
+    "fetched_at": "2026-12-10T19:20:42.855922+00:00"
+  },
+  {
+    "title": "Scaling Data Centers Exposes Interconnect Gap",
+    "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap with competing tradeoffs.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
+    "published_at": "2026-12-10T08:02:49+00:00",
+    "fetched_at": "2026-12-10T19:20:46.277129+00:00"
+  },
+  {
+    "title": "Demystifying DPC in PCIe",
+    "summary": "Downstream Port Containment helps prevent corrupted traffic from spreading through the rest of the system.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/demystifying-downstream-port-containment-dpc-in-pcie/",
+    "published_at": "2026-12-10T08:01:28+00:00",
+    "fetched_at": "2026-12-10T19:20:46.277139+00:00"
+  },
+  {
+    "title": "Designing For Less Memory",
+    "summary": "Memory selection, design, and interfacing are major architectural trade-offs during supply constraints and high prices.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/designing-for-less-memory/",
+    "published_at": "2026-12-10T08:01:25+00:00",
+    "fetched_at": "2026-12-10T19:20:46.277170+00:00"
+  },
+  {
+    "title": "Coastal Erosion Risk for Properties",
+    "summary": "A new Environment Agency draft strategy reports that 3500 properties could be at risk from coastal erosion by 2055.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/coastal-flooding-expected-to-become-greatest-driver-of-future-flood-damage-10-12-2026/",
+    "published_at": "2026-12-10T06:30:59+00:00",
+    "fetched_at": "2026-12-10T19:20:46.277173+00:00"
+  },
+  {
+    "title": "Nscale Pauses Datacenter Construction",
+    "summary": "Nscale has temporarily paused construction at its Monarch Compute Centre in West Virginia while raising funds after a planned IPO.",
+    "category": "Computing",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/nscale-stops-construction-at-its-monarch-datacentre-site-2026-12/",
+    "published_at": "2026-12-10T06:17:46+00:00",
+    "fetched_at": "2026-12-10T19:20:46.277177+00:00"
+  },
+  {
+    "title": "Rapidus and Nvidia to Accelerate IC Production",
+    "summary": "Rapidus announced an initiative with Nvidia to use AI and digital twin technology to speed up integrated circuit production.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/rapidus-and-nvidia-to-accelerate-ic-production-2026-12/",
+    "published_at": "2026-12-10T06:15:51+00:00",
+    "fetched_at": "2026-12-10T19:20:46.277180+00:00"
+  },
+  {
+    "title": "Sharp Rise in UK Defence Tech Funding",
+    "summary": "A Tracxn report shows UK defence tech funding increased 4.5-fold with 2.1 billion dollars raised in 2026 year to date.",
+    "category": "Other Engineering",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/sharp-rise-in-uk-defence-funding-activity-2026-12/",
+    "published_at": "2026-12-10T06:14:39+00:00",
+    "fetched_at": "2026-12-10T19:20:46.277183+00:00"
+  },
+  {
+    "title": "Polyfunctional Robots Projected to Lead",
+    "summary": "Polyfunctional robots are projected to take the lead over monofunctional robots in the smart robot market by 2029.",
+    "category": "Robotics",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/robot-future-is-polyfunctional-2026-12/",
+    "published_at": "2026-12-10T06:10:54+00:00",
+    "fetched_at": "2026-12-10T19:20:46.277186+00:00"
+  },
+  {
+    "title": "Tiny Magnets Aim to Improve Prosthetics",
+    "summary": "Scientists discovered that the brain interprets muscle sensations as coordinated patterns, which could improve natural prosthetic limbs.",
+    "category": "Biomedical",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005152.htm",
+    "published_at": "2026-12-10T04:01:19+00:00",
+    "fetched_at": "2026-12-10T19:20:46.277190+00:00"
+  },
+  {
+    "title": "Robot Submarine Makes Deep Trench Discovery",
+    "summary": "An expedition to the Mariana Trench discovered evidence of the deepest explosive underwater volcanic eruptions ever recorded.",
+    "category": "Robotics",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
+    "published_at": "2026-12-10T03:10:07+00:00",
+    "fetched_at": "2026-12-10T19:20:46.277193+00:00"
+  },
+  {
     "title": "Morphology-Agnostic Multi-Agent Physical Character Control",
     "summary": "Researchers introduced a hierarchical deep reinforcement learning framework for morphology-agnostic physical character control in diverse multi-agent crowds.",
     "category": "Robotics",
@@ -25,248 +268,5 @@
     "source_url": "https://www.power-eng.com/energy-storage/batteries/ameren-missouri-plans-over-a-gw-of-new-battery-and-solar-projects/",
     "published_at": "2026-12-09T21:33:53+00:00",
     "fetched_at": "2026-12-10T02:01:57.331176+00:00"
-  },
-  {
-    "title": "Canada Announces Multi-Utility Flexibility Market Projects",
-    "summary": "DIGITAL and partners announced two projects worth $39.6 million to modernize Ontario's energy system.",
-    "category": "Energy",
-    "source_name": "Renewable Energy World",
-    "source_url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/canada-is-getting-its-first-multi-utility-flexibility-market/",
-    "published_at": "2026-12-09T21:30:58+00:00",
-    "fetched_at": "2026-12-10T02:01:57.331188+00:00"
-  },
-  {
-    "title": "Italian Space Agency to Build NASA Moon Base Habitat",
-    "summary": "Italy signed an agreement to contribute a habitat module to NASA's Moon Base in exchange for astronaut seats.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/artemis/nasa-taps-italian-space-agency-to-build-moon-base-habitat-module",
-    "published_at": "2026-12-09T20:00:00+00:00",
-    "fetched_at": "2026-12-10T02:01:57.331193+00:00"
-  },
-  {
-    "title": "BMW Designworks Leads Design of Stair-Climbing AI Wheelchair",
-    "summary": "PixelWerks announced the AI-enabled PixelWerks One smart electric wheelchair designed by BMW Designworks.",
-    "category": "Robotics",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/urban-transport/pixelwerks-one-bmw-designworks-ai-wheelchair/",
-    "published_at": "2026-12-09T14:30:02+00:00",
-    "fetched_at": "2026-12-09T18:10:25.471031+00:00"
-  },
-  {
-    "title": "Auditing Latency-Sensitive AI Workloads for Inference Architecture",
-    "summary": "Experts advise auditing latency-sensitive AI workloads and memory placement before purchasing GPUs to achieve faster and cheaper inference.",
-    "category": "Computing",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/",
-    "published_at": "2026-12-09T13:43:03+00:00",
-    "fetched_at": "2026-12-09T18:10:25.471035+00:00"
-  },
-  {
-    "title": "NASA's Mars Odyssey Orbiter Ends 25-Year Mission",
-    "summary": "NASA's Mars Odyssey orbiter has officially ended its record-setting 25-year mission at Mars due to hardware malfunctions.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/mars-rovers/nasas-mars-odyssey-orbiter-ends-its-record-setting-25-year-mission-at-the-red-planet",
-    "published_at": "2026-12-09T13:00:00+00:00",
-    "fetched_at": "2026-12-09T18:10:25.471039+00:00"
-  },
-  {
-    "title": "AI and Fiber Sensing Enable Early Warning Systems for Utilities",
-    "summary": "Pairing utility fiber sensing with artificial intelligence creates an early warning system to detect operational problems before they impact performance.",
-    "category": "Energy",
-    "source_name": "Renewable Energy World",
-    "source_url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/how-ai-turns-utility-fiber-cables-into-an-early-warning-system/",
-    "published_at": "2026-12-09T13:00:00+00:00",
-    "fetched_at": "2026-12-09T18:13:57.274113+00:00"
-  },
-  {
-    "title": "Octave to Develop AI Tools for Germany's Digital Twin",
-    "summary": "Octave will use airborne LiDAR data and AI tools to improve wildfire risk assessment, flood analysis, and infrastructure planning.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/octave-to-develop-ai-tools-for-germanys-national-digital-twin/",
-    "published_at": "2026-12-09T09:24:04+00:00",
-    "fetched_at": "2026-12-09T18:10:25.471041+00:00"
-  },
-  {
-    "title": "GE Vernova Sets Toy Circuit World Record",
-    "summary": "GE Vernova built an 800.916-meter toy circuit using 15,204 parts to promote STEAM education.",
-    "category": "Other Engineering",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/ge-vernova-sets-world-record-for-longest-toy-circuit/",
-    "published_at": "2026-12-09T09:15:52+00:00",
-    "fetched_at": "2026-12-09T18:10:28.204459+00:00"
-  },
-  {
-    "title": "BMO Demonstrates Quantum Utility in Machine Learning",
-    "summary": "BMO Financial Group demonstrated quantum utility in machine learning that requires up to 100 times fewer samples.",
-    "category": "Computing",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection/",
-    "published_at": "2026-12-09T08:40:04+00:00",
-    "fetched_at": "2026-12-09T18:10:28.204469+00:00"
-  },
-  {
-    "title": "Menlo Research Runs Humanoid Control on Single Linux System",
-    "summary": "Menlo Research successfully coordinates 25 humanoid robot motors and AI inference on one Arm Linux system within a 5 ms budget.",
-    "category": "Robotics",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/rethinking-humanoid-control/",
-    "published_at": "2026-12-09T08:02:43+00:00",
-    "fetched_at": "2026-12-09T18:10:28.204473+00:00"
-  },
-  {
-    "title": "Quantum Limits Exposed in Neutrino Laser Proposal",
-    "summary": "MIT researchers discovered that atomic recoil and quantum anti-memory prevent radioactive atoms from sustaining a neutrino laser.",
-    "category": "Computing",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
-    "published_at": "2026-12-09T02:50:20+00:00",
-    "fetched_at": "2026-12-09T18:11:59.782450+00:00"
-  },
-  {
-    "title": "Safety Systems and Culture: A Control-Loop Perspective",
-    "summary": "This paper conceptualizes the gap between safety management systems and operating behavior through an explicit engineering control-loop analogy.",
-    "category": "Other Engineering",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/c5bfab5179aacb8238a652f150503b6dd383955f",
-    "published_at": "2026-12-09T00:00:00+00:00",
-    "fetched_at": "2026-12-08T22:55:36.248621+00:00"
-  },
-  {
-    "title": "Polygonisation Effects on CAD Reconstruction in Reverse Engineering",
-    "summary": "This study analyzes how polygonisation profiles and section strategies influence dimensional deviations in CAD reconstruction from CT data.",
-    "category": "Mechanical",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/97139ec33ec7125e93d7b13caabd88b702223738",
-    "published_at": "2026-12-09T00:00:00+00:00",
-    "fetched_at": "2026-12-08T22:55:36.248633+00:00"
-  },
-  {
-    "title": "Post-Processing Techniques for Metal Additive Manufacturing",
-    "summary": "This review covers key post-processing methods used to improve the microstructure, surface quality, and mechanical performance of metal AM parts.",
-    "category": "Materials",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/3f5052c872d02f260cae8735d145db552264cef3",
-    "published_at": "2026-12-09T00:00:00+00:00",
-    "fetched_at": "2026-12-08T22:55:36.248639+00:00"
-  },
-  {
-    "title": "Patient Outcomes in 3D-Printed Medical Devices Evaluated",
-    "summary": "This study examines how patient outcomes are measured in research on 3D-printed medical devices, highlighting gaps in clinical trial reporting.",
-    "category": "Biomedical",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/16c207d427793a924a3ba3f4ee0c0fdeca462986",
-    "published_at": "2026-12-09T00:00:00+00:00",
-    "fetched_at": "2026-12-08T22:55:36.248644+00:00"
-  },
-  {
-    "title": "US Satellites Capture Interior of China's Shenlong Space Plane",
-    "summary": "Two private American Earth-observing satellites captured imagery of the interior of China's robotic Shenlong space plane.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos",
-    "published_at": "2026-12-08T21:37:02+00:00",
-    "fetched_at": "2026-12-08T22:55:36.248648+00:00"
-  },
-  {
-    "title": "Siemens Industrial AI Agent Expands to Process Industries",
-    "summary": "Siemens has expanded its industrial AI agent applications into the chemical and pharmaceutical process industries.",
-    "category": "Computing",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/industrial-ai-agent-moves-into-chemicals-and-pharma/",
-    "published_at": "2026-12-08T18:21:49+00:00",
-    "fetched_at": "2026-12-08T22:55:36.248652+00:00"
-  },
-  {
-    "title": "SimNet++ Reconstructs Physically Interactive Worlds",
-    "summary": "Researchers introduced SimNet++, a dataset and framework reconstructing ScanNet++ scenes as editable, physically interactive twins using multimodal LLM agents.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13621v1",
-    "published_at": "2026-12-08T18:09:38+00:00",
-    "fetched_at": "2026-12-09T18:11:59.782460+00:00"
-  },
-  {
-    "title": "Taxonomy Formed for Passenger Vehicle Fleet Remote Support",
-    "summary": "A new study derives a structured taxonomy and boundary rules for safety-relevant remote support functions in passenger road vehicle fleets.",
-    "category": "Other Engineering",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13616v1",
-    "published_at": "2026-12-08T18:08:13+00:00",
-    "fetched_at": "2026-12-09T18:11:59.782465+00:00"
-  },
-  {
-    "title": "VLA-HIL Evaluates Vision-Language-Action Models on Hardware",
-    "summary": "Researchers proposed VLA-HIL, a hardware-in-the-loop framework to jointly evaluate inference efficiency and robotic task performance on embedded platforms.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13613v1",
-    "published_at": "2026-12-08T18:04:42+00:00",
-    "fetched_at": "2026-12-09T18:11:59.782469+00:00"
-  },
-  {
-    "title": "VAGA Improves Subtask Supervision for Robot Foundation Models",
-    "summary": "VAGA uses visual signal changes to localize action event boundaries and guide vision-language models in generating subtask annotations for robots.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13611v1",
-    "published_at": "2026-12-08T18:02:58+00:00",
-    "fetched_at": "2026-12-09T18:11:59.782473+00:00"
-  },
-  {
-    "title": "Cross-Domain Equalization for CP-OFDM Using Reservoir Computing",
-    "summary": "A new receiver scheme combines delay-Doppler feature extraction with time-frequency pilot-based readout training for CP-OFDM equalization.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13606v1",
-    "published_at": "2026-12-08T18:01:04+00:00",
-    "fetched_at": "2026-12-09T18:11:59.782476+00:00"
-  },
-  {
-    "title": "T-GIC Framework Recognizes Smile Authenticity for Robots",
-    "summary": "Researchers proposed T-GIC, a compact feature extraction framework using eyebrow and cheek trajectories to improve smile authenticity recognition in social robotics.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13598v1",
-    "published_at": "2026-12-08T17:58:01+00:00",
-    "fetched_at": "2026-12-09T18:11:59.782480+00:00"
-  },
-  {
-    "title": "FlashRUA Decouples Motion and Stopping for Faster Robot Agents",
-    "summary": "FlashRUA decouples motion execution from visual stopping using an asynchronous function-call architecture, improving speed and safety for robot-use agents.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13580v1",
-    "published_at": "2026-12-08T17:41:43+00:00",
-    "fetched_at": "2026-12-09T18:11:59.782483+00:00"
-  },
-  {
-    "title": "EVCL Metric Enhances Sparse View CT Imaging",
-    "summary": "Researchers introduced the Expected View Covariance Loss metric to optimize object pose and sparse-view selection for computed tomography scanning.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13566v1",
-    "published_at": "2026-12-08T17:35:08+00:00",
-    "fetched_at": "2026-12-09T18:11:59.782487+00:00"
-  },
-  {
-    "title": "Recursive Gray-Code Method for GNSS Signal Acquisition",
-    "summary": "A recursive multi-hypothesis method evaluates deterministic secondary codes to improve GNSS acquisition sensitivity efficiently.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13553v1",
-    "published_at": "2026-12-08T17:24:53+00:00",
-    "fetched_at": "2026-12-09T18:12:54.083071+00:00"
-  },
-  {
-    "title": "AERIS-SLAM: Active-Emitter Infrared SLAM for Low-Light",
-    "summary": "AERIS-SLAM is a sparse infrared-depth system that removes projector patterns to track scene boundaries in extreme low-light scenes.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13533v1",
-    "published_at": "2026-12-08T17:13:28+00:00",
-    "fetched_at": "2026-12-09T18:12:54.083080+00:00"
   }
 ]
