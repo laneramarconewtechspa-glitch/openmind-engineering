@@ -18,6 +18,33 @@
     "fetched_at": "2026-12-09T18:10:25.471027+00:00"
   },
   {
+    "title": "Ameren Missouri Plans Solar and Battery Storage Projects",
+    "summary": "Ameren Missouri requested regulatory approval to develop statewide solar and battery storage projects.",
+    "category": "Energy",
+    "source_name": "Power Engineering",
+    "source_url": "https://www.power-eng.com/energy-storage/batteries/ameren-missouri-plans-over-a-gw-of-new-battery-and-solar-projects/",
+    "published_at": "2026-12-09T21:33:53+00:00",
+    "fetched_at": "2026-12-10T02:01:57.331176+00:00"
+  },
+  {
+    "title": "Canada Announces Multi-Utility Flexibility Market Projects",
+    "summary": "DIGITAL and partners announced two projects worth $39.6 million to modernize Ontario's energy system.",
+    "category": "Energy",
+    "source_name": "Renewable Energy World",
+    "source_url": "https://www.renewableenergyworld.com/power-grid/grid-modernization/canada-is-getting-its-first-multi-utility-flexibility-market/",
+    "published_at": "2026-12-09T21:30:58+00:00",
+    "fetched_at": "2026-12-10T02:01:57.331188+00:00"
+  },
+  {
+    "title": "Italian Space Agency to Build NASA Moon Base Habitat",
+    "summary": "Italy signed an agreement to contribute a habitat module to NASA's Moon Base in exchange for astronaut seats.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/artemis/nasa-taps-italian-space-agency-to-build-moon-base-habitat-module",
+    "published_at": "2026-12-09T20:00:00+00:00",
+    "fetched_at": "2026-12-10T02:01:57.331193+00:00"
+  },
+  {
     "title": "BMW Designworks Leads Design of Stair-Climbing AI Wheelchair",
     "summary": "PixelWerks announced the AI-enabled PixelWerks One smart electric wheelchair designed by BMW Designworks.",
     "category": "Robotics",
@@ -241,32 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.13533v1",
     "published_at": "2026-12-08T17:13:28+00:00",
     "fetched_at": "2026-12-09T18:12:54.083080+00:00"
-  },
-  {
-    "title": "OverDrive System for Real-Time Driving Programs",
-    "summary": "OverDrive optimizes and schedules vision-language driving programs to serve camera streams with strict latency constraints.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13518v1",
-    "published_at": "2026-12-08T17:07:31+00:00",
-    "fetched_at": "2026-12-09T18:12:54.083084+00:00"
-  },
-  {
-    "title": "Adaptive Behavioral Foundation Models for Continual Training",
-    "summary": "AdaBFM adapts behavioural foundation models to unseen dynamics through continual fine-tuning on reward-free online experience.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13513v1",
-    "published_at": "2026-12-08T17:04:37+00:00",
-    "fetched_at": "2026-12-09T18:12:54.083088+00:00"
-  },
-  {
-    "title": "Contact-Informed Visuomotor Interface for Manipulation",
-    "summary": "CIVI encodes force and torque information into RGB observations to improve performance in contact-rich robotic manipulation tasks.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13510v1",
-    "published_at": "2026-12-08T17:02:33+00:00",
-    "fetched_at": "2026-12-09T18:12:54.083091+00:00"
   }
 ]
