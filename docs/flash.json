@@ -1,5 +1,59 @@
 [
   {
+    "title": "Tensor's Level 4 Robocar Enters Series Production",
+    "summary": "Tensor's Level 4 autonomous sedan has entered series production, featuring a vanishing steering wheel for hands-free driving.",
+    "category": "Robotics",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/automotive/tensor-robocar-series-production-vinfast/",
+    "published_at": "2026-12-11T02:33:00+00:00",
+    "fetched_at": "2026-12-11T05:04:04.810659+00:00"
+  },
+  {
+    "title": "Dream Drawer Transforms Dacia Jogger Into Micro-Camper",
+    "summary": "The new Dream Drawer slide-out expansion turns a wagon into a tiny camper in seconds.",
+    "category": "Mechanical",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/campervans/dream-in-car-camper-drawer/",
+    "published_at": "2026-12-11T02:03:00+00:00",
+    "fetched_at": "2026-12-11T05:04:04.810672+00:00"
+  },
+  {
+    "title": "Bel Fuse Expands Manufacturing Operations in India",
+    "summary": "Bel Fuse is adding manufacturing capacity in India and a sales hub in Noida to diversify away from China.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china/",
+    "published_at": "2026-12-10T23:00:00+00:00",
+    "fetched_at": "2026-12-11T05:04:04.810679+00:00"
+  },
+  {
+    "title": "SpaceX Targets 10,000 Starship Launches Per Year",
+    "summary": "SpaceX aims to launch its Starship megarocket over 10,000 times annually by 2030 without disrupting air travel.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
+    "published_at": "2026-12-10T21:46:26+00:00",
+    "fetched_at": "2026-12-11T05:04:04.810683+00:00"
+  },
+  {
+    "title": "Leo AI Introduces New Simulation and Drawing Agents",
+    "summary": "Leo AI has launched new drawing agents and a simulation agent that utilizes traditional finite element analysis.",
+    "category": "Computing",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/leo-ai-launches-simulation-and-drawing-agents/",
+    "published_at": "2026-12-10T20:17:56+00:00",
+    "fetched_at": "2026-12-11T05:04:04.810688+00:00"
+  },
+  {
+    "title": "PNNL Urges Utilities to Improve Wildfire Resilience",
+    "summary": "Pacific Northwest National Laboratory highlights a knowledge gap in wildfire resilience and calls for optimized mitigation investments.",
+    "category": "Energy",
+    "source_name": "Renewable Energy World",
+    "source_url": "https://www.renewableenergyworld.com/power-grid/outage-management/wildfire-prevention-needs-to-evolve-heres-how-utilities-can-optimize-their-portfolios/",
+    "published_at": "2026-12-10T19:39:37+00:00",
+    "fetched_at": "2026-12-11T05:04:04.810693+00:00"
+  },
+  {
     "title": "Canon EOS R6 V Tested for Astrophotography",
     "summary": "The Canon EOS R6 V mirrorless video camera was put through its paces shooting astrophotography.",
     "category": "Electronics & Semiconductors",
@@ -7,6 +61,51 @@
     "source_url": "https://www.space.com/stargazing/skywatching-kit/is-canons-mirrorless-video-camera-a-stellar-choice-for-astrophotography",
     "published_at": "2026-12-10T18:00:00+00:00",
     "fetched_at": "2026-12-10T19:20:40.089601+00:00"
+  },
+  {
+    "title": "WarpGeo-VLA Improves UAV Navigation",
+    "summary": "WarpGeo-VLA combines vision-language-action understanding with geometric prediction and action refinement to improve fine-grained UAV navigation.",
+    "category": "Aerospace",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17206v1",
+    "published_at": "2026-12-10T17:59:09+00:00",
+    "fetched_at": "2026-12-11T05:04:08.511793+00:00"
+  },
+  {
+    "title": "Quantised GBP Cuts Multi-Robot Communication",
+    "summary": "An online quantisation scheme for Gaussian Belief Propagation achieves a 98% reduction in transmitted bits for multi-robot communication.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17096v1",
+    "published_at": "2026-12-10T16:57:50+00:00",
+    "fetched_at": "2026-12-11T05:04:08.511802+00:00"
+  },
+  {
+    "title": "Parametric Identification for Inverter-Based Resources",
+    "summary": "Researchers introduced a hybrid optimization approach to parameterize generic models of grid-forming and grid-following converters from black-box simulations.",
+    "category": "Energy",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17091v1",
+    "published_at": "2026-12-10T16:56:22+00:00",
+    "fetched_at": "2026-12-11T05:04:08.511807+00:00"
+  },
+  {
+    "title": "Calibration-Free Language-to-Motion Control for Robots",
+    "summary": "Language-to-Motion Residual Control connects natural language instructions to calibration-free low-level control across hardware variations.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17077v1",
+    "published_at": "2026-12-10T16:50:34+00:00",
+    "fetched_at": "2026-12-11T05:04:08.511811+00:00"
+  },
+  {
+    "title": "Fast Optimization for 3D CT Reconstruction",
+    "summary": "Two new approaches speed up implicit neural representation training for 3D cone-beam CT reconstruction using voxel-based projectors.",
+    "category": "Biomedical",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17075v1",
+    "published_at": "2026-12-10T16:49:33+00:00",
+    "fetched_at": "2026-12-11T05:04:08.511816+00:00"
   },
   {
     "title": "Smart Commissioning for Complex Projects",
@@ -27,6 +126,33 @@
     "fetched_at": "2026-12-10T19:20:40.089619+00:00"
   },
   {
+    "title": "Model-Based Fault Detection for Rolling Bearings",
+    "summary": "A new likelihood-based detector combines likelihood marginalization and generalized locally optimum tests for early rolling bearing fault detection.",
+    "category": "Mechanical",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17033v1",
+    "published_at": "2026-12-10T16:20:15+00:00",
+    "fetched_at": "2026-12-11T05:04:08.511820+00:00"
+  },
+  {
+    "title": "DoS-VLA Distills Safety Policies into VLA Models",
+    "summary": "DoS-VLA combines task-guided safety teacher construction and event-aware policy distillation to ensure safety in robotic manipulation.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17024v1",
+    "published_at": "2026-12-10T16:15:30+00:00",
+    "fetched_at": "2026-12-11T05:04:08.511824+00:00"
+  },
+  {
+    "title": "Zero-Trust Link Adaptation for Cellular Networks",
+    "summary": "Zero-Trust Link Adaptation verifies reported channel state information against base-station evidence to prevent cellular network manipulation.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17018v1",
+    "published_at": "2026-12-10T16:14:04+00:00",
+    "fetched_at": "2026-12-11T05:04:08.511828+00:00"
+  },
+  {
     "title": "Sunspot Collisions May Trigger Solar Storms",
     "summary": "A new study suggests that monster solar storms may be triggered by colliding sunspots.",
     "category": "Aerospace",
@@ -34,6 +160,24 @@
     "source_url": "https://www.space.com/astronomy/sun/monster-solar-storms-may-be-triggered-by-colliding-sunspots-study-suggests",
     "published_at": "2026-12-10T16:00:00+00:00",
     "fetched_at": "2026-12-10T19:20:40.089623+00:00"
+  },
+  {
+    "title": "Feasibility-Aware Attitude Trajectory Planner for Small Satellites",
+    "summary": "Researchers developed a continuous attitude trajectory planner for small satellites using a digital twin and the ALTRO algorithm to handle nonlinear dynamics and actuator constraints.",
+    "category": "Aerospace",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.16983v1",
+    "published_at": "2026-12-10T15:59:49+00:00",
+    "fetched_at": "2026-12-11T05:04:11.020140+00:00"
+  },
+  {
+    "title": "Vacancy Flow Network for 3D Robot Navigation",
+    "summary": "Researchers introduce Vacancy Flow Network, a geometry-conditioned neural framework that provides navigation guidance for online 3D robot navigation with improved obstacle clearance.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.16977v1",
+    "published_at": "2026-12-10T15:53:55+00:00",
+    "fetched_at": "2026-12-11T05:04:11.020182+00:00"
   },
   {
     "title": "Space Force Targets Budget and Procurement Rules",
@@ -124,149 +268,5 @@
     "source_url": "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours",
     "published_at": "2026-12-10T11:00:00+00:00",
     "fetched_at": "2026-12-10T19:20:42.855912+00:00"
-  },
-  {
-    "title": "Midlands Rail Hub Alters Digbeth Plan After Opposition",
-    "summary": "The Midlands Rail Hub Alliance modified its Birmingham expansion plans following negative public consultation feedback.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/midlands-rail-hub-alliance-alters-digbeth-expansion-plan-following-local-opposition-10-12-2026/",
-    "published_at": "2026-12-10T10:18:58+00:00",
-    "fetched_at": "2026-12-10T19:20:42.855915+00:00"
-  },
-  {
-    "title": "Google to Install Quantum Computer at MIT by 2028",
-    "summary": "Google will place its first university-based quantum computing system inside MIT's new Quantum Systems Laboratory by 2028.",
-    "category": "Computing",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/",
-    "published_at": "2026-12-10T09:29:43+00:00",
-    "fetched_at": "2026-12-10T19:20:42.855919+00:00"
-  },
-  {
-    "title": "Banelec Secures Major Nuclear Power Distribution Order",
-    "summary": "Engineering firm Banelec secured an order to supply 300 power distribution units for the nuclear sector.",
-    "category": "Energy",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/black-country-engineering-firm-secures-major-nuclear-order-10-12-2026/",
-    "published_at": "2026-12-10T09:26:38+00:00",
-    "fetched_at": "2026-12-10T19:20:42.855922+00:00"
-  },
-  {
-    "title": "Scaling Data Centers Exposes Interconnect Gap",
-    "summary": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap with competing tradeoffs.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
-    "published_at": "2026-12-10T08:02:49+00:00",
-    "fetched_at": "2026-12-10T19:20:46.277129+00:00"
-  },
-  {
-    "title": "Demystifying DPC in PCIe",
-    "summary": "Downstream Port Containment helps prevent corrupted traffic from spreading through the rest of the system.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/demystifying-downstream-port-containment-dpc-in-pcie/",
-    "published_at": "2026-12-10T08:01:28+00:00",
-    "fetched_at": "2026-12-10T19:20:46.277139+00:00"
-  },
-  {
-    "title": "Designing For Less Memory",
-    "summary": "Memory selection, design, and interfacing are major architectural trade-offs during supply constraints and high prices.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/designing-for-less-memory/",
-    "published_at": "2026-12-10T08:01:25+00:00",
-    "fetched_at": "2026-12-10T19:20:46.277170+00:00"
-  },
-  {
-    "title": "Coastal Erosion Risk for Properties",
-    "summary": "A new Environment Agency draft strategy reports that 3500 properties could be at risk from coastal erosion by 2055.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/coastal-flooding-expected-to-become-greatest-driver-of-future-flood-damage-10-12-2026/",
-    "published_at": "2026-12-10T06:30:59+00:00",
-    "fetched_at": "2026-12-10T19:20:46.277173+00:00"
-  },
-  {
-    "title": "Nscale Pauses Datacenter Construction",
-    "summary": "Nscale has temporarily paused construction at its Monarch Compute Centre in West Virginia while raising funds after a planned IPO.",
-    "category": "Computing",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/nscale-stops-construction-at-its-monarch-datacentre-site-2026-12/",
-    "published_at": "2026-12-10T06:17:46+00:00",
-    "fetched_at": "2026-12-10T19:20:46.277177+00:00"
-  },
-  {
-    "title": "Rapidus and Nvidia to Accelerate IC Production",
-    "summary": "Rapidus announced an initiative with Nvidia to use AI and digital twin technology to speed up integrated circuit production.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/rapidus-and-nvidia-to-accelerate-ic-production-2026-12/",
-    "published_at": "2026-12-10T06:15:51+00:00",
-    "fetched_at": "2026-12-10T19:20:46.277180+00:00"
-  },
-  {
-    "title": "Sharp Rise in UK Defence Tech Funding",
-    "summary": "A Tracxn report shows UK defence tech funding increased 4.5-fold with 2.1 billion dollars raised in 2026 year to date.",
-    "category": "Other Engineering",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/sharp-rise-in-uk-defence-funding-activity-2026-12/",
-    "published_at": "2026-12-10T06:14:39+00:00",
-    "fetched_at": "2026-12-10T19:20:46.277183+00:00"
-  },
-  {
-    "title": "Polyfunctional Robots Projected to Lead",
-    "summary": "Polyfunctional robots are projected to take the lead over monofunctional robots in the smart robot market by 2029.",
-    "category": "Robotics",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/robot-future-is-polyfunctional-2026-12/",
-    "published_at": "2026-12-10T06:10:54+00:00",
-    "fetched_at": "2026-12-10T19:20:46.277186+00:00"
-  },
-  {
-    "title": "Tiny Magnets Aim to Improve Prosthetics",
-    "summary": "Scientists discovered that the brain interprets muscle sensations as coordinated patterns, which could improve natural prosthetic limbs.",
-    "category": "Biomedical",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005152.htm",
-    "published_at": "2026-12-10T04:01:19+00:00",
-    "fetched_at": "2026-12-10T19:20:46.277190+00:00"
-  },
-  {
-    "title": "Robot Submarine Makes Deep Trench Discovery",
-    "summary": "An expedition to the Mariana Trench discovered evidence of the deepest explosive underwater volcanic eruptions ever recorded.",
-    "category": "Robotics",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
-    "published_at": "2026-12-10T03:10:07+00:00",
-    "fetched_at": "2026-12-10T19:20:46.277193+00:00"
-  },
-  {
-    "title": "Morphology-Agnostic Multi-Agent Physical Character Control",
-    "summary": "Researchers introduced a hierarchical deep reinforcement learning framework for morphology-agnostic physical character control in diverse multi-agent crowds.",
-    "category": "Robotics",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/33984f72296b5f8ea4869b679c7a7fd0a23326de",
-    "published_at": "2026-12-10T00:00:00+00:00",
-    "fetched_at": "2026-12-09T18:10:25.471014+00:00"
-  },
-  {
-    "title": "Dynamic Efficiency Factor for Road Tunnel Fire Analysis",
-    "summary": "A new Dynamic Efficiency Factor framework integrates fire dynamics, ventilation effectiveness, hazard factors, and human evacuation for road tunnel safety.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/0e168984339ea239e65e5549847a211e33ea39c9",
-    "published_at": "2026-12-10T00:00:00+00:00",
-    "fetched_at": "2026-12-09T18:10:25.471027+00:00"
-  },
-  {
-    "title": "Ameren Missouri Plans Solar and Battery Storage Projects",
-    "summary": "Ameren Missouri requested regulatory approval to develop statewide solar and battery storage projects.",
-    "category": "Energy",
-    "source_name": "Power Engineering",
-    "source_url": "https://www.power-eng.com/energy-storage/batteries/ameren-missouri-plans-over-a-gw-of-new-battery-and-solar-projects/",
-    "published_at": "2026-12-09T21:33:53+00:00",
-    "fetched_at": "2026-12-10T02:01:57.331176+00:00"
   }
 ]
