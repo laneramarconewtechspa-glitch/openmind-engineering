@@ -1,5 +1,23 @@
 [
   {
+    "title": "Voyager 1 Phones Home",
+    "summary": "NASA's Voyager 1 probe resumed communication from interstellar space after four weeks of silence.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
+    "published_at": "2026-12-11T15:33:42+00:00",
+    "fetched_at": "2026-12-11T20:24:22.657255+00:00"
+  },
+  {
+    "title": "Completing Silicon Photonics Verification",
+    "summary": "Workflows have been developed to reconstruct curved geometries and extract true centerlines for silicon photonics verification.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/",
+    "published_at": "2026-12-11T08:01:00+00:00",
+    "fetched_at": "2026-12-11T20:24:22.657268+00:00"
+  },
+  {
     "title": "Tensor's Level 4 Robocar Enters Series Production",
     "summary": "Tensor's Level 4 autonomous sedan has entered series production, featuring a vanishing steering wheel for hands-free driving.",
     "category": "Robotics",
@@ -52,6 +70,42 @@
     "source_url": "https://www.renewableenergyworld.com/power-grid/outage-management/wildfire-prevention-needs-to-evolve-heres-how-utilities-can-optimize-their-portfolios/",
     "published_at": "2026-12-10T19:39:37+00:00",
     "fetched_at": "2026-12-11T05:04:04.810693+00:00"
+  },
+  {
+    "title": "Generative Action Synthesis for Robots",
+    "summary": "Researchers proposed Generative Action Synthesis to infer robot joint commands and action labels from kinematic-only motion demonstrations.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17334v1",
+    "published_at": "2026-12-10T18:59:32+00:00",
+    "fetched_at": "2026-12-11T20:24:22.657273+00:00"
+  },
+  {
+    "title": "DexReach GPU Framework Boosts Bimanual Robot Manipulation",
+    "summary": "Researchers introduce DexReach, a GPU-accelerated whole-body grasp and contact-aware motion framework that improves transfer rates and safety filtering across various embodiments.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17331v1",
+    "published_at": "2026-12-10T18:59:12+00:00",
+    "fetched_at": "2026-12-11T20:24:25.624450+00:00"
+  },
+  {
+    "title": "Multi-Objective Layout Optimization for Automated Warehouses",
+    "summary": "A new layout optimization approach balances warehouse storage capacity and robot throughput using Quality Diversity algorithms and Mixed Integer Linear Programming.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17322v1",
+    "published_at": "2026-12-10T18:58:23+00:00",
+    "fetched_at": "2026-12-11T20:24:25.624459+00:00"
+  },
+  {
+    "title": "CanonMimic Enables Zero-Shot Motion Tracking on Humanoids",
+    "summary": "CanonMimic maps observations and actions into a canonical interface, allowing a single policy to achieve zero-shot motion tracking across unseen humanoid morphologies.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17317v1",
+    "published_at": "2026-12-10T18:57:20+00:00",
+    "fetched_at": "2026-12-11T20:24:25.624464+00:00"
   },
   {
     "title": "Canon EOS R6 V Tested for Astrophotography",
@@ -214,59 +268,5 @@
     "source_url": "https://www.mddionline.com/business/medtech-pricing-reaches-an-inflection-point",
     "published_at": "2026-12-10T14:44:05+00:00",
     "fetched_at": "2026-12-10T19:20:40.089637+00:00"
-  },
-  {
-    "title": "Airships and Satellites Compete for 6G Connections",
-    "summary": "Companies are developing satellite and high-altitude stratospheric networks to provide direct-to-device cellular coverage in remote or unserved areas.",
-    "category": "Aerospace",
-    "source_name": "IEEE Spectrum",
-    "source_url": "https://spectrum.ieee.org/direct-to-device-satellite-airship",
-    "published_at": "2026-12-10T14:00:01+00:00",
-    "fetched_at": "2026-12-10T19:20:40.089641+00:00"
-  },
-  {
-    "title": "Herzog & de Meuron Renovates Swiss Sanatorium",
-    "summary": "The historic 1914 Solsana sanatorium in Switzerland has been transformed into the Grand Hotel Sonnenhof.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Global Construction Review",
-    "source_url": "https://www.globalconstructionreview.com/herzog-de-meuron-transforms-swiss-sanatorium-into-grand-hotel/",
-    "published_at": "2026-12-10T13:57:04+00:00",
-    "fetched_at": "2026-12-10T19:20:40.089644+00:00"
-  },
-  {
-    "title": "Foundations Laid for Bangkok Porsche Tower",
-    "summary": "Ananda Development and Stonehenge Inter completed the foundation work for the Porsche Design Tower Bangkok.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Global Construction Review",
-    "source_url": "https://www.globalconstructionreview.com/foundation-laid-for-bangkok-porsche-tower/",
-    "published_at": "2026-12-10T13:52:20+00:00",
-    "fetched_at": "2026-12-10T19:20:42.855893+00:00"
-  },
-  {
-    "title": "Cleaner Vehicle Exhaust Holds Toxic Trade-Offs",
-    "summary": "Researchers found that while modern vehicle emissions decline, certain hybrid cars can produce higher health risks and toxic pollutants under specific conditions.",
-    "category": "Mechanical",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
-    "published_at": "2026-12-10T13:30:51+00:00",
-    "fetched_at": "2026-12-10T19:20:42.855903+00:00"
-  },
-  {
-    "title": "Europa Clipper Captures Earth During Flyby",
-    "summary": "NASA's Jupiter-bound Europa Clipper captured infrared views of Earth during a flyby that tested instruments intended to investigate Europa.",
-    "category": "Aerospace",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
-    "published_at": "2026-12-10T12:01:33+00:00",
-    "fetched_at": "2026-12-10T19:20:42.855908+00:00"
-  },
-  {
-    "title": "Claude AI Helps Discover Possible Dwarf Planet",
-    "summary": "Scientists used Claude AI to spot a possible dwarf planet in public data within five hours, later confirming the finding.",
-    "category": "Computing",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/astronomy/dwarf-planets/claude-ai-discovered-a-possible-dwarf-planet-hiding-in-public-data-in-just-5-hours",
-    "published_at": "2026-12-10T11:00:00+00:00",
-    "fetched_at": "2026-12-10T19:20:42.855912+00:00"
   }
 ]
