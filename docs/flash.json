@@ -1,5 +1,68 @@
 [
   {
+    "title": "Canada Dual-Use Chip Push",
+    "summary": "Conference panelists state that homegrown innovators need real customers and clear mission requirements to win military business.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
+    "published_at": "2026-12-11T23:00:00+00:00",
+    "fetched_at": "2026-12-12T04:54:10.224511+00:00"
+  },
+  {
+    "title": "The Data Problem in Physical AI",
+    "summary": "The infrastructure powering physical AI must evolve before the robotics industry can scale past its current data hurdles.",
+    "category": "Robotics",
+    "source_name": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+    "published_at": "2026-12-11T22:37:08+00:00",
+    "fetched_at": "2026-12-12T04:54:10.224524+00:00"
+  },
+  {
+    "title": "Macronix NVM Storage Solutions",
+    "summary": "Macronix NVM addresses storage hurdles in AI, automotive, and healthcare using secure high-performance flash, 3D NOR, and sNOVA manufacturing.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/",
+    "published_at": "2026-12-11T21:11:05+00:00",
+    "fetched_at": "2026-12-12T04:54:10.224529+00:00"
+  },
+  {
+    "title": "Materials Shaping the Next Chip Era",
+    "summary": "Atomic-pure materials and advanced packaging are defining the next era of chips as artificial intelligence pushes investments past one trillion dollars.",
+    "category": "Materials",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era/",
+    "published_at": "2026-12-11T21:02:24+00:00",
+    "fetched_at": "2026-12-12T04:54:10.224533+00:00"
+  },
+  {
+    "title": "Wolfspeed CEO on Silicon Carbide Integration",
+    "summary": "Wolfspeed CEO Robert Feurle explains how crystal-to-chip integration positions silicon carbide for AI data centers, electric vehicles, and power electronics.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/",
+    "published_at": "2026-12-11T20:53:28+00:00",
+    "fetched_at": "2026-12-12T04:54:10.224537+00:00"
+  },
+  {
+    "title": "ECSN Forecasts 2027 Growth and Slowdown",
+    "summary": "The ecsn leadership group predicts quick growth for the UK and Ireland in early 2027 followed by a slower second half.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/ecsn-predicts-growth-for-early-2027-but-slow-in-second-half-2026-12/",
+    "published_at": "2026-12-11T17:01:10+00:00",
+    "fetched_at": "2026-12-12T04:54:10.224540+00:00"
+  },
+  {
+    "title": "Antaris Raises $3 Million for Space AI",
+    "summary": "Space AI company Antaris raised $3 million in funding from Japanese investors, including the Mirai Creation Fund IV.",
+    "category": "Aerospace",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/finance/antaris-space-ai-company-raises-3m-investment-for-expansion-2026-12/",
+    "published_at": "2026-12-11T15:35:45+00:00",
+    "fetched_at": "2026-12-12T04:54:10.224543+00:00"
+  },
+  {
     "title": "Voyager 1 Phones Home",
     "summary": "NASA's Voyager 1 probe resumed communication from interstellar space after four weeks of silence.",
     "category": "Aerospace",
@@ -9,6 +72,33 @@
     "fetched_at": "2026-12-11T20:24:22.657255+00:00"
   },
   {
+    "title": "Cheddar 2 Reservoir Costs Surge by £1.2bn",
+    "summary": "The estimated construction cost for the Cheddar 2 reservoir rose from £688M to £1.88bn after regulators declined to fast-track the project.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/cheddar-2-costs-rise-by-1-2bn-as-rapid-demands-south-west-water-prove-reservoir-is-worth-money-11-12-2026/",
+    "published_at": "2026-12-11T15:30:48+00:00",
+    "fetched_at": "2026-12-12T04:54:12.961192+00:00"
+  },
+  {
+    "title": "Pagabo Launches £1bn Public-Sector Refit Framework",
+    "summary": "Procurement specialist Pagabo has opened bidding for a new £1bn national framework focused on public-sector building refits and estate improvements.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/pagabo-opens-1bn-public-sector-refit-framework-to-bidders-11-12-2026/",
+    "published_at": "2026-12-11T14:18:40+00:00",
+    "fetched_at": "2026-12-12T04:54:12.961204+00:00"
+  },
+  {
+    "title": "UK Space Agency Seeks Hydrographic PNT Proposals",
+    "summary": "The UK Space Agency issued a call for proposals to deliver a critical position, navigation, and timing capability for hydrographic studies.",
+    "category": "Aerospace",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/uk-space-agency-calls-for-proposals-to-update-hydrographic-pnt-capability-2026-12/",
+    "published_at": "2026-12-11T10:06:52+00:00",
+    "fetched_at": "2026-12-12T04:54:12.961209+00:00"
+  },
+  {
     "title": "Completing Silicon Photonics Verification",
     "summary": "Workflows have been developed to reconstruct curved geometries and extract true centerlines for silicon photonics verification.",
     "category": "Electronics & Semiconductors",
@@ -16,6 +106,15 @@
     "source_url": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/",
     "published_at": "2026-12-11T08:01:00+00:00",
     "fetched_at": "2026-12-11T20:24:22.657268+00:00"
+  },
+  {
+    "title": "16,000 Humanoid Robots Shipped in Q3",
+    "summary": "Counterpoint Research reports that 16,000 humanoid robots were shipped in the third quarter, pushing cumulative 2026 shipments past 38,000 units.",
+    "category": "Robotics",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/16000-humanoid-robots-sold-in-q3-2026-12/",
+    "published_at": "2026-12-11T06:11:33+00:00",
+    "fetched_at": "2026-12-12T04:54:12.961212+00:00"
   },
   {
     "title": "Tensor's Level 4 Robocar Enters Series Production",
@@ -169,104 +268,5 @@
     "source_url": "https://www.engineering.com/smart-commissioning-delivers-when-project-risk-and-cost-are-critical/",
     "published_at": "2026-12-10T16:30:14+00:00",
     "fetched_at": "2026-12-10T19:20:40.089614+00:00"
-  },
-  {
-    "title": "Teradyne Robotics Sues Dobot Over Patents",
-    "summary": "Teradyne Robotics has filed a patent lawsuit against Chinese cobot maker Dobot and its subsidiaries and distributors.",
-    "category": "Robotics",
-    "source_name": "The Robot Report",
-    "source_url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
-    "published_at": "2026-12-10T16:27:27+00:00",
-    "fetched_at": "2026-12-10T19:20:40.089619+00:00"
-  },
-  {
-    "title": "Model-Based Fault Detection for Rolling Bearings",
-    "summary": "A new likelihood-based detector combines likelihood marginalization and generalized locally optimum tests for early rolling bearing fault detection.",
-    "category": "Mechanical",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.17033v1",
-    "published_at": "2026-12-10T16:20:15+00:00",
-    "fetched_at": "2026-12-11T05:04:08.511820+00:00"
-  },
-  {
-    "title": "DoS-VLA Distills Safety Policies into VLA Models",
-    "summary": "DoS-VLA combines task-guided safety teacher construction and event-aware policy distillation to ensure safety in robotic manipulation.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.17024v1",
-    "published_at": "2026-12-10T16:15:30+00:00",
-    "fetched_at": "2026-12-11T05:04:08.511824+00:00"
-  },
-  {
-    "title": "Zero-Trust Link Adaptation for Cellular Networks",
-    "summary": "Zero-Trust Link Adaptation verifies reported channel state information against base-station evidence to prevent cellular network manipulation.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.17018v1",
-    "published_at": "2026-12-10T16:14:04+00:00",
-    "fetched_at": "2026-12-11T05:04:08.511828+00:00"
-  },
-  {
-    "title": "Sunspot Collisions May Trigger Solar Storms",
-    "summary": "A new study suggests that monster solar storms may be triggered by colliding sunspots.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/astronomy/sun/monster-solar-storms-may-be-triggered-by-colliding-sunspots-study-suggests",
-    "published_at": "2026-12-10T16:00:00+00:00",
-    "fetched_at": "2026-12-10T19:20:40.089623+00:00"
-  },
-  {
-    "title": "Feasibility-Aware Attitude Trajectory Planner for Small Satellites",
-    "summary": "Researchers developed a continuous attitude trajectory planner for small satellites using a digital twin and the ALTRO algorithm to handle nonlinear dynamics and actuator constraints.",
-    "category": "Aerospace",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.16983v1",
-    "published_at": "2026-12-10T15:59:49+00:00",
-    "fetched_at": "2026-12-11T05:04:11.020140+00:00"
-  },
-  {
-    "title": "Vacancy Flow Network for 3D Robot Navigation",
-    "summary": "Researchers introduce Vacancy Flow Network, a geometry-conditioned neural framework that provides navigation guidance for online 3D robot navigation with improved obstacle clearance.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.16977v1",
-    "published_at": "2026-12-10T15:53:55+00:00",
-    "fetched_at": "2026-12-11T05:04:11.020182+00:00"
-  },
-  {
-    "title": "Space Force Targets Budget and Procurement Rules",
-    "summary": "The Space Force outlined plans to delegate authority over technical requirements and seek greater flexibility from Congress.",
-    "category": "Aerospace",
-    "source_name": "SpaceNews",
-    "source_url": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
-    "published_at": "2026-12-10T15:36:06+00:00",
-    "fetched_at": "2026-12-10T19:20:40.089626+00:00"
-  },
-  {
-    "title": "3C Datalec Expands in the Americas",
-    "summary": "3C Datalec is expanding its operations into the Americas by training engineers in Calgary to overcome skilled labor shortages.",
-    "category": "Computing",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/3c-datalec-merger-drives-americas-expansion-from-canada/",
-    "published_at": "2026-12-10T15:18:13+00:00",
-    "fetched_at": "2026-12-10T19:20:40.089630+00:00"
-  },
-  {
-    "title": "Connector Selection for Safety Systems",
-    "summary": "Engineers must select connectors that maintain power and communications despite harsh environmental conditions and physical interference.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/connector-selection-for-safety-and-security-systems/",
-    "published_at": "2026-12-10T15:00:00+00:00",
-    "fetched_at": "2026-12-10T19:20:40.089634+00:00"
-  },
-  {
-    "title": "Medtech Pricing Reaches an Inflection Point",
-    "summary": "L.E.K. Consulting's Nathalie Allan discusses the total cost of care and subscription models in medtech pricing.",
-    "category": "Biomedical",
-    "source_name": "MD+DI",
-    "source_url": "https://www.mddionline.com/business/medtech-pricing-reaches-an-inflection-point",
-    "published_at": "2026-12-10T14:44:05+00:00",
-    "fetched_at": "2026-12-10T19:20:40.089637+00:00"
   }
 ]
