@@ -1,9 +1,9 @@
 {
-  "count": 8012,
+  "count": 8030,
   "funnel": {
-    "analyzed": 7899,
-    "relevant": 5451,
-    "substantive": 5092
+    "analyzed": 7917,
+    "relevant": 5463,
+    "substantive": 5104
   },
   "history": [
     {
@@ -421,10 +421,10 @@
     },
     {
       "d": "2026-12-13",
-      "total": 8012,
-      "analyzed": 1,
-      "relevant": 1,
-      "accepted": 1
+      "total": 8030,
+      "analyzed": 19,
+      "relevant": 13,
+      "accepted": 13
     }
   ]
 }
