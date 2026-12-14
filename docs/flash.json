@@ -1,5 +1,32 @@
 [
   {
+    "title": "Accelerating Processing-Using-DRAM via Dynamic Number Representation",
+    "summary": "Researchers from ETH Zurich and NYU introduced PolyPUM to enhance processing-using-DRAM performance using dynamic number representation selection.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
+    "published_at": "2026-12-14T00:02:00+00:00",
+    "fetched_at": "2026-12-14T03:01:37.640938+00:00"
+  },
+  {
+    "title": "Accelerating Parallel RTL Simulation Using Wafer-Scale Architectures",
+    "summary": "Researchers at the University of Toronto and Cerebras Systems published WaferSim to exploit wafer-scale spatial architectures for massively parallel RTL simulation.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems/",
+    "published_at": "2026-12-13T23:54:54+00:00",
+    "fetched_at": "2026-12-14T03:01:37.640953+00:00"
+  },
+  {
+    "title": "Integrating High-Bandwidth Flash for GPU MoE Inference",
+    "summary": "Oxford researchers proposed a latency-tolerant integration of high-bandwidth flash to support capacity-intensive LLM inference on a single GPU.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/",
+    "published_at": "2026-12-13T23:45:18+00:00",
+    "fetched_at": "2026-12-14T03:01:37.640959+00:00"
+  },
+  {
     "title": "Canada Dual-Use Chip Push",
     "summary": "Conference panelists state that homegrown innovators need real customers and clear mission requirements to win military business.",
     "category": "Electronics & Semiconductors",
@@ -115,95 +142,5 @@
     "source_url": "https://www.electronicsweekly.com/news/business/16000-humanoid-robots-sold-in-q3-2026-12/",
     "published_at": "2026-12-11T06:11:33+00:00",
     "fetched_at": "2026-12-12T04:54:12.961212+00:00"
-  },
-  {
-    "title": "Tensor's Level 4 Robocar Enters Series Production",
-    "summary": "Tensor's Level 4 autonomous sedan has entered series production, featuring a vanishing steering wheel for hands-free driving.",
-    "category": "Robotics",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/automotive/tensor-robocar-series-production-vinfast/",
-    "published_at": "2026-12-11T02:33:00+00:00",
-    "fetched_at": "2026-12-11T05:04:04.810659+00:00"
-  },
-  {
-    "title": "Dream Drawer Transforms Dacia Jogger Into Micro-Camper",
-    "summary": "The new Dream Drawer slide-out expansion turns a wagon into a tiny camper in seconds.",
-    "category": "Mechanical",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/campervans/dream-in-car-camper-drawer/",
-    "published_at": "2026-12-11T02:03:00+00:00",
-    "fetched_at": "2026-12-11T05:04:04.810672+00:00"
-  },
-  {
-    "title": "Bel Fuse Expands Manufacturing Operations in India",
-    "summary": "Bel Fuse is adding manufacturing capacity in India and a sales hub in Noida to diversify away from China.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/bel-fuse-expands-india-manufacturing-as-it-diversifies-from-china/",
-    "published_at": "2026-12-10T23:00:00+00:00",
-    "fetched_at": "2026-12-11T05:04:04.810679+00:00"
-  },
-  {
-    "title": "SpaceX Targets 10,000 Starship Launches Per Year",
-    "summary": "SpaceX aims to launch its Starship megarocket over 10,000 times annually by 2030 without disrupting air travel.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says",
-    "published_at": "2026-12-10T21:46:26+00:00",
-    "fetched_at": "2026-12-11T05:04:04.810683+00:00"
-  },
-  {
-    "title": "Leo AI Introduces New Simulation and Drawing Agents",
-    "summary": "Leo AI has launched new drawing agents and a simulation agent that utilizes traditional finite element analysis.",
-    "category": "Computing",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/leo-ai-launches-simulation-and-drawing-agents/",
-    "published_at": "2026-12-10T20:17:56+00:00",
-    "fetched_at": "2026-12-11T05:04:04.810688+00:00"
-  },
-  {
-    "title": "PNNL Urges Utilities to Improve Wildfire Resilience",
-    "summary": "Pacific Northwest National Laboratory highlights a knowledge gap in wildfire resilience and calls for optimized mitigation investments.",
-    "category": "Energy",
-    "source_name": "Renewable Energy World",
-    "source_url": "https://www.renewableenergyworld.com/power-grid/outage-management/wildfire-prevention-needs-to-evolve-heres-how-utilities-can-optimize-their-portfolios/",
-    "published_at": "2026-12-10T19:39:37+00:00",
-    "fetched_at": "2026-12-11T05:04:04.810693+00:00"
-  },
-  {
-    "title": "Generative Action Synthesis for Robots",
-    "summary": "Researchers proposed Generative Action Synthesis to infer robot joint commands and action labels from kinematic-only motion demonstrations.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.17334v1",
-    "published_at": "2026-12-10T18:59:32+00:00",
-    "fetched_at": "2026-12-11T20:24:22.657273+00:00"
-  },
-  {
-    "title": "DexReach GPU Framework Boosts Bimanual Robot Manipulation",
-    "summary": "Researchers introduce DexReach, a GPU-accelerated whole-body grasp and contact-aware motion framework that improves transfer rates and safety filtering across various embodiments.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.17331v1",
-    "published_at": "2026-12-10T18:59:12+00:00",
-    "fetched_at": "2026-12-11T20:24:25.624450+00:00"
-  },
-  {
-    "title": "Multi-Objective Layout Optimization for Automated Warehouses",
-    "summary": "A new layout optimization approach balances warehouse storage capacity and robot throughput using Quality Diversity algorithms and Mixed Integer Linear Programming.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.17322v1",
-    "published_at": "2026-12-10T18:58:23+00:00",
-    "fetched_at": "2026-12-11T20:24:25.624459+00:00"
-  },
-  {
-    "title": "CanonMimic Enables Zero-Shot Motion Tracking on Humanoids",
-    "summary": "CanonMimic maps observations and actions into a canonical interface, allowing a single policy to achieve zero-shot motion tracking across unseen humanoid morphologies.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.17317v1",
-    "published_at": "2026-12-10T18:57:20+00:00",
-    "fetched_at": "2026-12-11T20:24:25.624464+00:00"
   }
 ]
