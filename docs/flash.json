@@ -1,5 +1,41 @@
 [
   {
+    "title": "Programming Nanoparticles for New Materials",
+    "summary": "Researcher Rob Macfarlane discusses how his lab is advancing nanoparticles for next-generation materials.",
+    "category": "Materials",
+    "source_name": "NSF",
+    "source_url": "https://www.nsf.gov/news/podcast-programming-nanoparticles-build-new-materials",
+    "published_at": "2026-12-14T16:23:11+00:00",
+    "fetched_at": "2026-12-14T20:18:23.906444+00:00"
+  },
+  {
+    "title": "New Horizons Probes Deep Space After Voyager",
+    "summary": "NASA's New Horizons spacecraft is probing deep space and studying the outer solar system as Voyager probes age.",
+    "category": "Aerospace",
+    "source_name": "IEEE Spectrum",
+    "source_url": "https://spectrum.ieee.org/voyager",
+    "published_at": "2026-12-14T14:00:02+00:00",
+    "fetched_at": "2026-12-14T20:18:23.906456+00:00"
+  },
+  {
+    "title": "Pomegranate Compound Boosts Heart Function in Tests",
+    "summary": "Researchers discovered that urolithin A improved measures of heart function by up to 80% in animal models.",
+    "category": "Biomedical",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261212221851.htm",
+    "published_at": "2026-12-14T09:27:03+00:00",
+    "fetched_at": "2026-12-14T20:18:23.906461+00:00"
+  },
+  {
+    "title": "Volkswagen to Design In-house Chips",
+    "summary": "Volkswagen will develop Lambda 51° chips for assisted driving, infotainment, and physical AI in Dresden.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/",
+    "published_at": "2026-12-14T06:59:29+00:00",
+    "fetched_at": "2026-12-14T20:18:23.906466+00:00"
+  },
+  {
     "title": "Accelerating Processing-Using-DRAM via Dynamic Number Representation",
     "summary": "Researchers from ETH Zurich and NYU introduced PolyPUM to enhance processing-using-DRAM performance using dynamic number representation selection.",
     "category": "Electronics & Semiconductors",
@@ -7,6 +43,15 @@
     "source_url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
     "published_at": "2026-12-14T00:02:00+00:00",
     "fetched_at": "2026-12-14T03:01:37.640938+00:00"
+  },
+  {
+    "title": "Solidifying Silty Clay with Ternary Composite",
+    "summary": "A study developed a composite solidification system using sodium silicate, slag, and basalt fiber to improve silty clay.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/794092d2cc790bb7b3050fb9fc867c8551a2f76b",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "fetched_at": "2026-12-14T20:18:23.906470+00:00"
   },
   {
     "title": "Accelerating Parallel RTL Simulation Using Wafer-Scale Architectures",
@@ -70,77 +115,5 @@
     "source_url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/",
     "published_at": "2026-12-11T20:53:28+00:00",
     "fetched_at": "2026-12-12T04:54:10.224537+00:00"
-  },
-  {
-    "title": "ECSN Forecasts 2027 Growth and Slowdown",
-    "summary": "The ecsn leadership group predicts quick growth for the UK and Ireland in early 2027 followed by a slower second half.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/products/rf-microwave-optoelectronics/ecsn-predicts-growth-for-early-2027-but-slow-in-second-half-2026-12/",
-    "published_at": "2026-12-11T17:01:10+00:00",
-    "fetched_at": "2026-12-12T04:54:10.224540+00:00"
-  },
-  {
-    "title": "Antaris Raises $3 Million for Space AI",
-    "summary": "Space AI company Antaris raised $3 million in funding from Japanese investors, including the Mirai Creation Fund IV.",
-    "category": "Aerospace",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/finance/antaris-space-ai-company-raises-3m-investment-for-expansion-2026-12/",
-    "published_at": "2026-12-11T15:35:45+00:00",
-    "fetched_at": "2026-12-12T04:54:10.224543+00:00"
-  },
-  {
-    "title": "Voyager 1 Phones Home",
-    "summary": "NASA's Voyager 1 probe resumed communication from interstellar space after four weeks of silence.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
-    "published_at": "2026-12-11T15:33:42+00:00",
-    "fetched_at": "2026-12-11T20:24:22.657255+00:00"
-  },
-  {
-    "title": "Cheddar 2 Reservoir Costs Surge by £1.2bn",
-    "summary": "The estimated construction cost for the Cheddar 2 reservoir rose from £688M to £1.88bn after regulators declined to fast-track the project.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/cheddar-2-costs-rise-by-1-2bn-as-rapid-demands-south-west-water-prove-reservoir-is-worth-money-11-12-2026/",
-    "published_at": "2026-12-11T15:30:48+00:00",
-    "fetched_at": "2026-12-12T04:54:12.961192+00:00"
-  },
-  {
-    "title": "Pagabo Launches £1bn Public-Sector Refit Framework",
-    "summary": "Procurement specialist Pagabo has opened bidding for a new £1bn national framework focused on public-sector building refits and estate improvements.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/pagabo-opens-1bn-public-sector-refit-framework-to-bidders-11-12-2026/",
-    "published_at": "2026-12-11T14:18:40+00:00",
-    "fetched_at": "2026-12-12T04:54:12.961204+00:00"
-  },
-  {
-    "title": "UK Space Agency Seeks Hydrographic PNT Proposals",
-    "summary": "The UK Space Agency issued a call for proposals to deliver a critical position, navigation, and timing capability for hydrographic studies.",
-    "category": "Aerospace",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/uk-space-agency-calls-for-proposals-to-update-hydrographic-pnt-capability-2026-12/",
-    "published_at": "2026-12-11T10:06:52+00:00",
-    "fetched_at": "2026-12-12T04:54:12.961209+00:00"
-  },
-  {
-    "title": "Completing Silicon Photonics Verification",
-    "summary": "Workflows have been developed to reconstruct curved geometries and extract true centerlines for silicon photonics verification.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/from-polygons-back-to-geometry-completing-the-silicon-photonics-verification-flow/",
-    "published_at": "2026-12-11T08:01:00+00:00",
-    "fetched_at": "2026-12-11T20:24:22.657268+00:00"
-  },
-  {
-    "title": "16,000 Humanoid Robots Shipped in Q3",
-    "summary": "Counterpoint Research reports that 16,000 humanoid robots were shipped in the third quarter, pushing cumulative 2026 shipments past 38,000 units.",
-    "category": "Robotics",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/16000-humanoid-robots-sold-in-q3-2026-12/",
-    "published_at": "2026-12-11T06:11:33+00:00",
-    "fetched_at": "2026-12-12T04:54:12.961212+00:00"
   }
 ]
