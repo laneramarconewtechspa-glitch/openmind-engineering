@@ -1,5 +1,221 @@
 [
   {
+    "title": "Compact Smart Telescope Delivers High Value",
+    "summary": "The ZWO Seestar S30 Pro smart telescope offers great optics and an intuitive app for under US$700.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/consumer-tech/review-smart-telescope-seestar-s30-pro/",
+    "published_at": "2026-12-15T08:27:42+00:00",
+    "fetched_at": "2026-12-15T09:17:25.530791+00:00"
+  },
+  {
+    "title": "Exploring What Comes After AXI Bridges",
+    "summary": "Researchers are investigating new ways to simplify and speed up data movement in multi-die assemblies.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/what-comes-after-axi-bridges/",
+    "published_at": "2026-12-15T08:15:33+00:00",
+    "fetched_at": "2026-12-15T09:17:25.530805+00:00"
+  },
+  {
+    "title": "AI Moves Into Live Transport Systems",
+    "summary": "The transition of artificial intelligence from pilot programs into live transport systems raises questions over regulation and human oversight.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/interview-wsp-transport-expert-on-challenges-as-ai-moves-from-pilots-into-live-operations-15-12-2026/",
+    "published_at": "2026-12-15T06:30:37+00:00",
+    "fetched_at": "2026-12-15T09:17:25.530809+00:00"
+  },
+  {
+    "title": "Smartphone Shipments Forecast to Drop",
+    "summary": "Smartphone shipments are forecast to decline to 982.5 million units in 2027, falling below 1 billion for the first time since 2013.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/phone-units-to-fall-below-1bn-next-year-2026-12/",
+    "published_at": "2026-12-15T06:07:50+00:00",
+    "fetched_at": "2026-12-15T09:17:25.530813+00:00"
+  },
+  {
+    "title": "Double-Decker Solar Cells Aim to Extend EV Range",
+    "summary": "Researchers are exploring double-decker solar cells to help power electric vehicles using energy from the sun.",
+    "category": "Energy",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/technology/double-decker-solar-cells-extend-ev-range/",
+    "published_at": "2026-12-14T23:32:00+00:00",
+    "fetched_at": "2026-12-15T09:17:25.530817+00:00"
+  },
+  {
+    "title": "Busy Launch Week Features Ten Orbital Missions",
+    "summary": "Ten orbital launches and one suborbital launch are scheduled for missions involving SatNet, Starlink, and Amazon Leo.",
+    "category": "Aerospace",
+    "source_name": "NASASpaceflight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+    "published_at": "2026-12-14T22:58:33+00:00",
+    "fetched_at": "2026-12-15T09:17:25.530820+00:00"
+  },
+  {
+    "title": "Regulators Set December Deadline for Consumers Energy Dam Sale",
+    "summary": "The Michigan Public Service Commission set a deadline for Consumers Energy to compromise on its proposed hydroelectric dam sale.",
+    "category": "Energy",
+    "source_name": "Renewable Energy World",
+    "source_url": "https://www.renewableenergyworld.com/hydro-power/dams-civil-structures/no-settlement-reached-as-regulators-prepare-to-decide-fate-of-consumers-energy-dam-sale/",
+    "published_at": "2026-12-14T21:53:36+00:00",
+    "fetched_at": "2026-12-15T09:17:29.050818+00:00"
+  },
+  {
+    "title": "Gain-Cell Memory Improves Energy-Efficient LLM Inference",
+    "summary": "Researchers published a study on efficient LLM inference on 2.5D chiplet architecture using 2T gain-cell memory.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
+    "published_at": "2026-12-14T21:36:42+00:00",
+    "fetched_at": "2026-12-15T09:17:29.050829+00:00"
+  },
+  {
+    "title": "Room-Temperature Deposition Method for Low-k Boron Nitride Dielectrics",
+    "summary": "Researchers demonstrated room-temperature plasma-enhanced growth to produce amorphous boron nitride thin films integrated on silicon.",
+    "category": "Materials",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/room-temp-deposition-of-low-k-boron-nitride-dielectrics-for-advanced-interconnects-ut-austin-tel/",
+    "published_at": "2026-12-14T21:11:08+00:00",
+    "fetched_at": "2026-12-15T09:17:29.050832+00:00"
+  },
+  {
+    "title": "NSF Invests $31 Million in Energy-Water Security Consortia",
+    "summary": "The U.S. National Science Foundation announced funding for six consortia to develop energy-water technologies in the Colorado River Basin.",
+    "category": "Energy",
+    "source_name": "Renewable Energy World",
+    "source_url": "https://www.renewableenergyworld.com/hydro-power/nsf-invests-over-31-million-in-six-energy-water-security-consortia/",
+    "published_at": "2026-12-14T20:29:00+00:00",
+    "fetched_at": "2026-12-15T09:17:29.050836+00:00"
+  },
+  {
+    "title": "SuperSafe Framework Enables Safe Humanoid Whole-Body Control",
+    "summary": "Researchers presented a control framework that uses constrained reinforcement learning to track human motions on a physical humanoid robot safely.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.22962v1",
+    "published_at": "2026-12-14T18:59:51+00:00",
+    "fetched_at": "2026-12-15T09:17:29.050839+00:00"
+  },
+  {
+    "title": "Unscented Nonlinear Recursive Input-Rejection Estimation for Structures",
+    "summary": "A study developed an unscented realization of the nonlinear recursive input-rejection estimator for structural state-parameter identification.",
+    "category": "Civil & Infrastructure",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.22960v1",
+    "published_at": "2026-12-14T18:59:41+00:00",
+    "fetched_at": "2026-12-15T09:17:29.050841+00:00"
+  },
+  {
+    "title": "FiberField Neural Fields Model White Matter Microstructure",
+    "summary": "Researchers introduced FiberField, a two-stage model using neural fields to estimate white matter microstructural properties from diffusion MRI.",
+    "category": "Biomedical",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.22923v1",
+    "published_at": "2026-12-14T18:55:20+00:00",
+    "fetched_at": "2026-12-15T09:17:29.050844+00:00"
+  },
+  {
+    "title": "Worst-Case Actuator Design Approach for Semilinear Systems",
+    "summary": "Researchers developed a numerical method combining an initial-condition oracle with a bundle method for worst-case actuator design.",
+    "category": "Other Engineering",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.22917v1",
+    "published_at": "2026-12-14T18:52:54+00:00",
+    "fetched_at": "2026-12-15T09:17:29.050847+00:00"
+  },
+  {
+    "title": "Power System Bifurcations and Subsynchronous Oscillations With Large Loads",
+    "summary": "A study analyzed how constant power loads from large data centers can lead to singularity induced bifurcations and subsynchronous oscillations.",
+    "category": "Energy",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.22909v1",
+    "published_at": "2026-12-14T18:51:01+00:00",
+    "fetched_at": "2026-12-15T09:17:29.050849+00:00"
+  },
+  {
+    "title": "Spotlight-WAM Improves Few-Shot Robot Manipulation",
+    "summary": "Spotlight-WAM uses interaction grounding as a prior to improve few-shot robot manipulation across standard benchmarks and real bimanual robots.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.22905v1",
+    "published_at": "2026-12-14T18:49:33+00:00",
+    "fetched_at": "2026-12-15T09:17:32.689658+00:00"
+  },
+  {
+    "title": "L1 Optimal Control for Positive Systems with Jump Diffusions",
+    "summary": "Researchers present an L1-optimal control problem class for positive systems driven by multiplicative Brownian noise and random discrete events.",
+    "category": "Other Engineering",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.22870v1",
+    "published_at": "2026-12-14T18:34:05+00:00",
+    "fetched_at": "2026-12-15T09:17:32.689669+00:00"
+  },
+  {
+    "title": "Reins General-Purpose Agent Sets Autonomous Driving Records",
+    "summary": "Equipped with tools and a simple harness, a general-purpose agent sets new camera-only state-of-the-art results on closed-loop driving benchmarks.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.22840v1",
+    "published_at": "2026-12-14T18:15:58+00:00",
+    "fetched_at": "2026-12-15T09:17:32.689673+00:00"
+  },
+  {
+    "title": "Runtime Monitoring of Robot Behavior Using Model-Checked Differentiable Networks",
+    "summary": "Researchers build learned Signal Temporal Logic monitors that are model-checked against exact monitors to verify robot behavior during runtime.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.22822v1",
+    "published_at": "2026-12-14T18:06:01+00:00",
+    "fetched_at": "2026-12-15T09:17:32.689676+00:00"
+  },
+  {
+    "title": "New Carbon-Aware Market Clearing Model for Electricity Markets",
+    "summary": "A novel carbon-aware market clearing model allows electricity consumers to submit carbon caps as constraints to transparently account for emissions.",
+    "category": "Energy",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.22764v1",
+    "published_at": "2026-12-14T17:39:17+00:00",
+    "fetched_at": "2026-12-15T09:17:32.689679+00:00"
+  },
+  {
+    "title": "Learning Low-Dimensional Locomotion Structure for Exoskeleton Control",
+    "summary": "Researchers characterize the locomotor state learned by demographic estimators and validate it using biomechanics-in-the-loop control of an ankle exoskeleton.",
+    "category": "Biomedical",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.22762v1",
+    "published_at": "2026-12-14T17:35:34+00:00",
+    "fetched_at": "2026-12-15T09:17:32.689682+00:00"
+  },
+  {
+    "title": "Fixed-Point Characterization of Embedded Incremental SVD",
+    "summary": "This work develops fixed-point incremental variants of Brand-style iSVD for embedded sensing systems under tight latency, power, and memory constraints.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.22752v1",
+    "published_at": "2026-12-14T17:31:10+00:00",
+    "fetched_at": "2026-12-15T09:17:32.689685+00:00"
+  },
+  {
+    "title": "ReWAM Unified Framework for Representation-Centric World-Action Modeling",
+    "summary": "ReWAM provides a unified framework for studying how different world representations shape planning performance in world-action models.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.22746v1",
+    "published_at": "2026-12-14T17:29:26+00:00",
+    "fetched_at": "2026-12-15T09:17:32.689688+00:00"
+  },
+  {
+    "title": "Avove Starts First Phase of £23M Wastewater Programme",
+    "summary": "Avove has begun the first phase of Northumbrian Water’s £23M wastewater infrastructure improvement programme to increase network capacity and water quality.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/avove-begins-first-phase-of-23m-northumbrian-water-wastewater-programme-14-12-2026/",
+    "published_at": "2026-12-14T16:33:53+00:00",
+    "fetched_at": "2026-12-15T09:17:32.689694+00:00"
+  },
+  {
     "title": "Programming Nanoparticles for New Materials",
     "summary": "Researcher Rob Macfarlane discusses how his lab is advancing nanoparticles for next-generation materials.",
     "category": "Materials",
@@ -7,6 +223,24 @@
     "source_url": "https://www.nsf.gov/news/podcast-programming-nanoparticles-build-new-materials",
     "published_at": "2026-12-14T16:23:11+00:00",
     "fetched_at": "2026-12-14T20:18:23.906444+00:00"
+  },
+  {
+    "title": "UK Blames Russia for Cyber Attack on Energy Sector",
+    "summary": "The UK Government blamed Russia for a cyber attack against a target in Britain's energy sector.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/russian-cyber-attack-on-non-nuclear-power-plant-a-stress-test-of-uk-critical-infrastructure-14-12-2026/",
+    "published_at": "2026-12-14T15:54:06+00:00",
+    "fetched_at": "2026-12-15T09:17:35.673486+00:00"
+  },
+  {
+    "title": "Statnett Cuts North Sea Link Electricity Supply",
+    "summary": "Statnett has cut the maximum volume of electricity sent via the North Sea Link interconnector due to UK Neso restrictions.",
+    "category": "Energy",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/norways-statnett-blames-neso-for-loss-of-300mw-of-electricity-grid-supply-14-12-2026/",
+    "published_at": "2026-12-14T15:07:40+00:00",
+    "fetched_at": "2026-12-15T09:17:35.673498+00:00"
   },
   {
     "title": "New Horizons Probes Deep Space After Voyager",
@@ -18,102 +252,21 @@
     "fetched_at": "2026-12-14T20:18:23.906456+00:00"
   },
   {
-    "title": "Pomegranate Compound Boosts Heart Function in Tests",
-    "summary": "Researchers discovered that urolithin A improved measures of heart function by up to 80% in animal models.",
-    "category": "Biomedical",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/12/261212221851.htm",
-    "published_at": "2026-12-14T09:27:03+00:00",
-    "fetched_at": "2026-12-14T20:18:23.906461+00:00"
+    "title": "£2.9M Awarded for Bio-Methanol Pilot Plant",
+    "summary": "A consortium building a pilot plant to produce bio-methanol from waste received £2.9M from the UK Clean Maritime Demonstration Competition.",
+    "category": "Energy",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/2-9m-awarded-to-pilot-plant-making-bio-methanol-from-waste-14-12-2026/",
+    "published_at": "2026-12-14T12:24:09+00:00",
+    "fetched_at": "2026-12-15T09:17:35.673507+00:00"
   },
   {
-    "title": "Volkswagen to Design In-house Chips",
-    "summary": "Volkswagen will develop Lambda 51° chips for assisted driving, infotainment, and physical AI in Dresden.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/",
-    "published_at": "2026-12-14T06:59:29+00:00",
-    "fetched_at": "2026-12-14T20:18:23.906466+00:00"
-  },
-  {
-    "title": "Accelerating Processing-Using-DRAM via Dynamic Number Representation",
-    "summary": "Researchers from ETH Zurich and NYU introduced PolyPUM to enhance processing-using-DRAM performance using dynamic number representation selection.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
-    "published_at": "2026-12-14T00:02:00+00:00",
-    "fetched_at": "2026-12-14T03:01:37.640938+00:00"
-  },
-  {
-    "title": "Solidifying Silty Clay with Ternary Composite",
-    "summary": "A study developed a composite solidification system using sodium silicate, slag, and basalt fiber to improve silty clay.",
+    "title": "Arcadis Cuts Building Tender Price Forecasts",
+    "summary": "Arcadis lowered its tender price inflation forecasts for UK building sectors as falling workloads weaken the construction outlook.",
     "category": "Civil & Infrastructure",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/794092d2cc790bb7b3050fb9fc867c8551a2f76b",
-    "published_at": "2026-12-14T00:00:00+00:00",
-    "fetched_at": "2026-12-14T20:18:23.906470+00:00"
-  },
-  {
-    "title": "Accelerating Parallel RTL Simulation Using Wafer-Scale Architectures",
-    "summary": "Researchers at the University of Toronto and Cerebras Systems published WaferSim to exploit wafer-scale spatial architectures for massively parallel RTL simulation.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems/",
-    "published_at": "2026-12-13T23:54:54+00:00",
-    "fetched_at": "2026-12-14T03:01:37.640953+00:00"
-  },
-  {
-    "title": "Integrating High-Bandwidth Flash for GPU MoE Inference",
-    "summary": "Oxford researchers proposed a latency-tolerant integration of high-bandwidth flash to support capacity-intensive LLM inference on a single GPU.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/",
-    "published_at": "2026-12-13T23:45:18+00:00",
-    "fetched_at": "2026-12-14T03:01:37.640959+00:00"
-  },
-  {
-    "title": "Canada Dual-Use Chip Push",
-    "summary": "Conference panelists state that homegrown innovators need real customers and clear mission requirements to win military business.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
-    "published_at": "2026-12-11T23:00:00+00:00",
-    "fetched_at": "2026-12-12T04:54:10.224511+00:00"
-  },
-  {
-    "title": "The Data Problem in Physical AI",
-    "summary": "The infrastructure powering physical AI must evolve before the robotics industry can scale past its current data hurdles.",
-    "category": "Robotics",
-    "source_name": "The Robot Report",
-    "source_url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
-    "published_at": "2026-12-11T22:37:08+00:00",
-    "fetched_at": "2026-12-12T04:54:10.224524+00:00"
-  },
-  {
-    "title": "Macronix NVM Storage Solutions",
-    "summary": "Macronix NVM addresses storage hurdles in AI, automotive, and healthcare using secure high-performance flash, 3D NOR, and sNOVA manufacturing.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/macronix-nvm-overcoming-next-gen-storage-hurdles-in-ai-automotive-and-healthcare/",
-    "published_at": "2026-12-11T21:11:05+00:00",
-    "fetched_at": "2026-12-12T04:54:10.224529+00:00"
-  },
-  {
-    "title": "Materials Shaping the Next Chip Era",
-    "summary": "Atomic-pure materials and advanced packaging are defining the next era of chips as artificial intelligence pushes investments past one trillion dollars.",
-    "category": "Materials",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/why-materials-will-decide-the-next-chip-era/",
-    "published_at": "2026-12-11T21:02:24+00:00",
-    "fetched_at": "2026-12-12T04:54:10.224533+00:00"
-  },
-  {
-    "title": "Wolfspeed CEO on Silicon Carbide Integration",
-    "summary": "Wolfspeed CEO Robert Feurle explains how crystal-to-chip integration positions silicon carbide for AI data centers, electric vehicles, and power electronics.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/wolfspeed-ceo-robert-feurle-on-the-power-of-vertical-integration-from-crystal-to-chip/",
-    "published_at": "2026-12-11T20:53:28+00:00",
-    "fetched_at": "2026-12-12T04:54:10.224537+00:00"
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/arcadis-cuts-building-tender-price-forecasts-as-housing-weakens-but-infrastructure-demand-holds-firm-14-12-2026/",
+    "published_at": "2026-12-14T10:44:33+00:00",
+    "fetched_at": "2026-12-15T09:17:35.673511+00:00"
   }
 ]
