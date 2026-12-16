@@ -9,6 +9,42 @@
     "fetched_at": "2026-12-16T05:30:43.646288+00:00"
   },
   {
+    "title": "TRAPPIST-1 Starlight Can Mimic Alien Life Signs",
+    "summary": "Starlight from TRAPPIST-1 can mimic gold-standard signs of alien life and trick astronomers, according to a new study.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life",
+    "published_at": "2026-12-16T19:00:00+00:00",
+    "fetched_at": "2026-12-16T20:43:27.067823+00:00"
+  },
+  {
+    "title": "Lore Space to Launch Commercial Mars Orbiter in 2028",
+    "summary": "Startup Lore Space plans to launch its Mars-1 orbiter in 2028 as the first fully commercial Red Planet mission.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
+    "published_at": "2026-12-16T18:25:37+00:00",
+    "fetched_at": "2026-12-16T20:43:27.067836+00:00"
+  },
+  {
+    "title": "Siemens Tests Humanoid Robots with PIA and AGIBOT",
+    "summary": "Siemens, PIA Automation, and AGIBOT are conducting tests to reduce error sources and improve process stability for humanoid robots.",
+    "category": "Robotics",
+    "source_name": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
+    "published_at": "2026-12-16T16:00:13+00:00",
+    "fetched_at": "2026-12-16T20:43:27.067841+00:00"
+  },
+  {
+    "title": "Seagate Space and LEAP Partner on Offshore Launch",
+    "summary": "Seagate Space Corporation and LEAP signed a Memorandum of Understanding to advance offshore launch capabilities.",
+    "category": "Aerospace",
+    "source_name": "SpaceNews",
+    "source_url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
+    "published_at": "2026-12-16T15:00:00+00:00",
+    "fetched_at": "2026-12-16T20:43:27.067845+00:00"
+  },
+  {
     "title": "China Leads Global Humanoid Robot Production",
     "summary": "The People’s Republic of China currently leads in global humanoid robot shipments and demand.",
     "category": "Robotics",
@@ -153,6 +189,15 @@
     "fetched_at": "2026-12-16T00:07:55.808160+00:00"
   },
   {
+    "title": "Boston Dynamics Partners with Veho for Spot Deliveries",
+    "summary": "Boston Dynamics and Veho are collaborating to tackle the challenges of last-mile delivery using the Spot robot.",
+    "category": "Robotics",
+    "source_name": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
+    "published_at": "2026-12-15T21:08:36+00:00",
+    "fetched_at": "2026-12-16T20:43:27.067848+00:00"
+  },
+  {
     "title": "RoboRSIBench Evaluates Recursive Self-Improvement in Embodied Agents",
     "summary": "Researchers introduced RoboRSIBench, a benchmark designed to evaluate recursive self-improvement and skill transfer in embodied artificial intelligence agents.",
     "category": "Computing",
@@ -207,6 +252,15 @@
     "fetched_at": "2026-12-16T05:30:50.158654+00:00"
   },
   {
+    "title": "ABB Releases OmniCore RobotDriver for AI Developers",
+    "summary": "OmniCore RobotDriver allows developers to use C++, Python, and ROS 2 to control ABB robots and collect motion data.",
+    "category": "Robotics",
+    "source_name": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
+    "published_at": "2026-12-15T17:51:13+00:00",
+    "fetched_at": "2026-12-16T20:43:34.223925+00:00"
+  },
+  {
     "title": "Mixed-Dimensional Graph Coordination for Agricultural Robot Teams",
     "summary": "A mixed-dimensional graph-based framework coordinates heterogeneous ground and aerial robot teams during energy- and payload-constrained agricultural field operations.",
     "category": "Robotics",
@@ -214,59 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.24982v1",
     "published_at": "2026-12-15T17:50:48+00:00",
     "fetched_at": "2026-12-16T05:30:50.158658+00:00"
-  },
-  {
-    "title": "Space-Time Robustness and Control Synthesis for EvSTL",
-    "summary": "This paper introduces space-time robustness as a generalized robustness measure and presents a control synthesis algorithm for Event-based Signal Temporal Logic.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.24940v1",
-    "published_at": "2026-12-15T17:29:36+00:00",
-    "fetched_at": "2026-12-16T05:30:50.158662+00:00"
-  },
-  {
-    "title": "RehearseBot: Sandbox Rehearsal for Agentic Manipulation",
-    "summary": "RehearseBot is a multi-agent framework that reconstructs observed scenes into physical sandboxes to let a robot rehearse programs and receive feedback before acting.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.24939v1",
-    "published_at": "2026-12-15T17:29:15+00:00",
-    "fetched_at": "2026-12-16T05:30:50.158665+00:00"
-  },
-  {
-    "title": "Camera-Based VLA Contact-Rich Manipulation via ExTra",
-    "summary": "ExTra uses contact offsets from external joint torque to enable vision-language-action models to perform contact-rich manipulation without force sensors.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.24864v1",
-    "published_at": "2026-12-15T16:49:49+00:00",
-    "fetched_at": "2026-12-16T05:30:50.158669+00:00"
-  },
-  {
-    "title": "FIWARE-Based IoRT Platform for Patient Monitoring",
-    "summary": "A FIWARE-based Internet of Robotic Things platform integrates wearable sensors and telepresence robotics for secure and scalable remote clinical monitoring of neurodegenerative patients.",
-    "category": "Biomedical",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.24852v1",
-    "published_at": "2026-12-15T16:42:57+00:00",
-    "fetched_at": "2026-12-16T05:30:50.158672+00:00"
-  },
-  {
-    "title": "Wrist-Mapped Teleoperation of Industrial Manipulators",
-    "summary": "This work compares two wrist-orientation strategies for teleoperating a 7-DoF industrial manipulator to reduce undesirable proximal motion in confined workspaces.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.24847v1",
-    "published_at": "2026-12-15T16:42:23+00:00",
-    "fetched_at": "2026-12-16T05:30:50.158675+00:00"
-  },
-  {
-    "title": "Agentic KV Memory Control for World Action Models",
-    "summary": "AMiND connects an agent's reasoning directly to a world action model's execution by allowing a vision-language model agent to manipulate the native keys and values cache.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.24836v1",
-    "published_at": "2026-12-15T16:38:47+00:00",
-    "fetched_at": "2026-12-16T05:30:50.158678+00:00"
   }
 ]
