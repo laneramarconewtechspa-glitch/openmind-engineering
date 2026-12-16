@@ -1,5 +1,68 @@
 [
   {
+    "title": "Managing Complexity in Mass Rapid Transit Construction",
+    "summary": "A new systems-based framework addresses the complex engineering, logistical, and governance challenges of urban Mass Rapid Transit construction.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/70d919123b6d19560763101573efd93df6b6ba64",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "fetched_at": "2026-12-16T00:07:55.808147+00:00"
+  },
+  {
+    "title": "Stainless Steel Flarex Turns Backpacking Stove Into Heater",
+    "summary": "The compact stainless steel Flarex sleeve converts a basic backpacking burner into a windproof cooking and 360-degree infrared heating system.",
+    "category": "Mechanical",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/outdoor-cooking/flarex-infrared-camp-heater-stove/",
+    "published_at": "2026-12-15T22:03:00+00:00",
+    "fetched_at": "2026-12-16T00:07:55.808160+00:00"
+  },
+  {
+    "title": "Modeling Granular Chemical Reactions in Uranium Dioxide",
+    "summary": "Computational materials science research models uranium dioxide reactions to help engineer higher-burnup nuclear fuels and reduce fissile waste.",
+    "category": "Materials",
+    "source_name": "MIT News",
+    "source_url": "https://news.mit.edu/2026/mack-cleveland-using-computational-materials-science-engineer-higher-burnup-fuels-1215",
+    "published_at": "2026-12-15T16:00:00+00:00",
+    "fetched_at": "2026-12-16T00:07:55.808166+00:00"
+  },
+  {
+    "title": "Kilmarnock Academy Wins 2026 RTX Quadcopter Challenge",
+    "summary": "Students from Kilmarnock Academy won first prize at the 2026 RTX Quadcopter Challenge with their quadcopter design.",
+    "category": "Robotics",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/design/stem/kilmarnock-academy-drone-scoops-first-prize-at-2026-rtx-quadcopter-challenge-2026-12/",
+    "published_at": "2026-12-15T15:13:41+00:00",
+    "fetched_at": "2026-12-16T00:07:55.808170+00:00"
+  },
+  {
+    "title": "ZHA Nears Completion on Interconnected Taikang Financial Centre",
+    "summary": "ZHA's nearly complete Taikang Financial Centre skyscraper features an innovative design composed of three separate interconnected towers.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/architecture/taikang-financial-centre-zha/",
+    "published_at": "2026-12-15T15:04:20+00:00",
+    "fetched_at": "2026-12-16T00:07:55.808175+00:00"
+  },
+  {
+    "title": "Egis and Schema Partner for Infrastructure Work",
+    "summary": "France's Egis and Philippines consultant Schema partnered to target transport, urban development, utilities, bridges, and renewable energy infrastructure.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Global Construction Review",
+    "source_url": "https://www.globalconstructionreview.com/egis-partners-with-philippines-firm-to-target-infrastructure/",
+    "published_at": "2026-12-15T14:21:02+00:00",
+    "fetched_at": "2026-12-16T00:08:01.412964+00:00"
+  },
+  {
+    "title": "Heysham 1 Nuclear Plant Faces Outage and Notice",
+    "summary": "A boiler tube leak caused an unplanned outage at the Heysham 1 nuclear plant, and a CO2 leak led to an improvement notice from regulators.",
+    "category": "Energy",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/heysham-nuclear-plants-boiler-leak-led-to-outage-and-co2-leak-resulted-in-regulatory-action-15-12-2026/",
+    "published_at": "2026-12-15T12:38:37+00:00",
+    "fetched_at": "2026-12-16T00:08:01.412973+00:00"
+  },
+  {
     "title": "Compact Smart Telescope Delivers High Value",
     "summary": "The ZWO Seestar S30 Pro smart telescope offers great optics and an intuitive app for under US$700.",
     "category": "Electronics & Semiconductors",
@@ -34,6 +97,15 @@
     "source_url": "https://www.electronicsweekly.com/news/business/phone-units-to-fall-below-1bn-next-year-2026-12/",
     "published_at": "2026-12-15T06:07:50+00:00",
     "fetched_at": "2026-12-15T09:17:25.530813+00:00"
+  },
+  {
+    "title": "Survey Investigates HVAC Industry Readiness Among Trainees in India",
+    "summary": "A survey of early-career HVAC professionals in Chennai identifies technical competence, professional skills, and industry adaptability as significant predictors of workplace readiness.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/b56eb31e787db5e7da7ffa0bd92e5c07b0e6c7f3",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "fetched_at": "2026-12-16T00:08:03.860272+00:00"
   },
   {
     "title": "Double-Decker Solar Cells Aim to Extend EV Range",
@@ -196,77 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.22752v1",
     "published_at": "2026-12-14T17:31:10+00:00",
     "fetched_at": "2026-12-15T09:17:32.689685+00:00"
-  },
-  {
-    "title": "ReWAM Unified Framework for Representation-Centric World-Action Modeling",
-    "summary": "ReWAM provides a unified framework for studying how different world representations shape planning performance in world-action models.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22746v1",
-    "published_at": "2026-12-14T17:29:26+00:00",
-    "fetched_at": "2026-12-15T09:17:32.689688+00:00"
-  },
-  {
-    "title": "Avove Starts First Phase of £23M Wastewater Programme",
-    "summary": "Avove has begun the first phase of Northumbrian Water’s £23M wastewater infrastructure improvement programme to increase network capacity and water quality.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/avove-begins-first-phase-of-23m-northumbrian-water-wastewater-programme-14-12-2026/",
-    "published_at": "2026-12-14T16:33:53+00:00",
-    "fetched_at": "2026-12-15T09:17:32.689694+00:00"
-  },
-  {
-    "title": "Programming Nanoparticles for New Materials",
-    "summary": "Researcher Rob Macfarlane discusses how his lab is advancing nanoparticles for next-generation materials.",
-    "category": "Materials",
-    "source_name": "NSF",
-    "source_url": "https://www.nsf.gov/news/podcast-programming-nanoparticles-build-new-materials",
-    "published_at": "2026-12-14T16:23:11+00:00",
-    "fetched_at": "2026-12-14T20:18:23.906444+00:00"
-  },
-  {
-    "title": "UK Blames Russia for Cyber Attack on Energy Sector",
-    "summary": "The UK Government blamed Russia for a cyber attack against a target in Britain's energy sector.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/russian-cyber-attack-on-non-nuclear-power-plant-a-stress-test-of-uk-critical-infrastructure-14-12-2026/",
-    "published_at": "2026-12-14T15:54:06+00:00",
-    "fetched_at": "2026-12-15T09:17:35.673486+00:00"
-  },
-  {
-    "title": "Statnett Cuts North Sea Link Electricity Supply",
-    "summary": "Statnett has cut the maximum volume of electricity sent via the North Sea Link interconnector due to UK Neso restrictions.",
-    "category": "Energy",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/norways-statnett-blames-neso-for-loss-of-300mw-of-electricity-grid-supply-14-12-2026/",
-    "published_at": "2026-12-14T15:07:40+00:00",
-    "fetched_at": "2026-12-15T09:17:35.673498+00:00"
-  },
-  {
-    "title": "New Horizons Probes Deep Space After Voyager",
-    "summary": "NASA's New Horizons spacecraft is probing deep space and studying the outer solar system as Voyager probes age.",
-    "category": "Aerospace",
-    "source_name": "IEEE Spectrum",
-    "source_url": "https://spectrum.ieee.org/voyager",
-    "published_at": "2026-12-14T14:00:02+00:00",
-    "fetched_at": "2026-12-14T20:18:23.906456+00:00"
-  },
-  {
-    "title": "£2.9M Awarded for Bio-Methanol Pilot Plant",
-    "summary": "A consortium building a pilot plant to produce bio-methanol from waste received £2.9M from the UK Clean Maritime Demonstration Competition.",
-    "category": "Energy",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/2-9m-awarded-to-pilot-plant-making-bio-methanol-from-waste-14-12-2026/",
-    "published_at": "2026-12-14T12:24:09+00:00",
-    "fetched_at": "2026-12-15T09:17:35.673507+00:00"
-  },
-  {
-    "title": "Arcadis Cuts Building Tender Price Forecasts",
-    "summary": "Arcadis lowered its tender price inflation forecasts for UK building sectors as falling workloads weaken the construction outlook.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/arcadis-cuts-building-tender-price-forecasts-as-housing-weakens-but-infrastructure-demand-holds-firm-14-12-2026/",
-    "published_at": "2026-12-14T10:44:33+00:00",
-    "fetched_at": "2026-12-15T09:17:35.673511+00:00"
   }
 ]
