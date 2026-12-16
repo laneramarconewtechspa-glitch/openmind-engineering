@@ -1,5 +1,14 @@
 [
   {
+    "title": "Machine Learning Applied to Crack Detection in Cantilever Beams",
+    "summary": "Researchers demonstrated a machine learning approach using ANSYS finite element data and CNNs to detect and locate cracks in cantilever beams with high accuracy.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/93c3a0fe48260d5698c1708e202cea8d02f0532d",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "fetched_at": "2026-12-16T05:30:43.646288+00:00"
+  },
+  {
     "title": "Managing Complexity in Mass Rapid Transit Construction",
     "summary": "A new systems-based framework addresses the complex engineering, logistical, and governance challenges of urban Mass Rapid Transit construction.",
     "category": "Civil & Infrastructure",
@@ -9,6 +18,15 @@
     "fetched_at": "2026-12-16T00:07:55.808147+00:00"
   },
   {
+    "title": "Edwards Lifesciences Recalls Ecliptis LAA Exclusion System",
+    "summary": "Edwards Lifesciences has recalled its Ecliptis LAA Exclusion System six months after FDA approval due to implant clip detachment during procedures.",
+    "category": "Biomedical",
+    "source_name": "MD+DI",
+    "source_url": "https://www.mddionline.com/cardiovascular/six-months-after-fda-nod-edwards-recalls-ecliptis-laa-exclusion-system",
+    "published_at": "2026-12-15T22:20:36+00:00",
+    "fetched_at": "2026-12-16T05:30:43.646301+00:00"
+  },
+  {
     "title": "Stainless Steel Flarex Turns Backpacking Stove Into Heater",
     "summary": "The compact stainless steel Flarex sleeve converts a basic backpacking burner into a windproof cooking and 360-degree infrared heating system.",
     "category": "Mechanical",
@@ -16,6 +34,132 @@
     "source_url": "https://newatlas.com/outdoor-cooking/flarex-infrared-camp-heater-stove/",
     "published_at": "2026-12-15T22:03:00+00:00",
     "fetched_at": "2026-12-16T00:07:55.808160+00:00"
+  },
+  {
+    "title": "RoboRSIBench Evaluates Recursive Self-Improvement in Embodied Agents",
+    "summary": "Researchers introduced RoboRSIBench, a benchmark designed to evaluate recursive self-improvement and skill transfer in embodied artificial intelligence agents.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.25122v1",
+    "published_at": "2026-12-15T18:54:04+00:00",
+    "fetched_at": "2026-12-16T05:30:43.646306+00:00"
+  },
+  {
+    "title": "Medtronic Unveils Unified AiBLE Surgical Ecosystem",
+    "summary": "Medtronic is merging its Hugo and Sentire surgical robotics platforms into a single ecosystem while pursuing future endoluminal robotics regulatory submissions.",
+    "category": "Robotics",
+    "source_name": "MD+DI",
+    "source_url": "https://www.mddionline.com/robotics/one-ecosystem-to-rule-them-all-medtronic-s-plan-for-hugo-sentire-and-beyond",
+    "published_at": "2026-12-15T18:33:34+00:00",
+    "fetched_at": "2026-12-16T05:30:43.646310+00:00"
+  },
+  {
+    "title": "Graph-Based Multi-Agent RL Models Complex Driving Behavior",
+    "summary": "A combination of graph-based environment representations and multi-agent reinforcement learning was used to model interactive driving behavior in dense traffic roundabouts.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.25046v1",
+    "published_at": "2026-12-15T18:25:18+00:00",
+    "fetched_at": "2026-12-16T05:30:43.646313+00:00"
+  },
+  {
+    "title": "Parameter Sharing RL for Multi-Agent Driving in Roundabouts",
+    "summary": "Researchers utilized a parameter-sharing reinforcement learning approach with the SAC algorithm to model safe multi-agent driving behavior in roundabout scenarios.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.25028v1",
+    "published_at": "2026-12-15T18:16:01+00:00",
+    "fetched_at": "2026-12-16T05:30:43.646317+00:00"
+  },
+  {
+    "title": "Hierarchical Policy Learning Survey for Dexterous Manipulation",
+    "summary": "This survey divides dexterous manipulation systems into System 2, System 1, and System 0, and reviews representative methods and training data for each layer.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.24999v1",
+    "published_at": "2026-12-15T18:01:01+00:00",
+    "fetched_at": "2026-12-16T05:30:50.158644+00:00"
+  },
+  {
+    "title": "Safe Best-Mode Identification in Switched LQR Systems",
+    "summary": "We introduce best-mode identification for switched linear-quadratic regulator systems and develop the Safe Best-Mode Identification algorithm to jointly address control and selection.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.24989v1",
+    "published_at": "2026-12-15T17:54:52+00:00",
+    "fetched_at": "2026-12-16T05:30:50.158654+00:00"
+  },
+  {
+    "title": "Mixed-Dimensional Graph Coordination for Agricultural Robot Teams",
+    "summary": "A mixed-dimensional graph-based framework coordinates heterogeneous ground and aerial robot teams during energy- and payload-constrained agricultural field operations.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.24982v1",
+    "published_at": "2026-12-15T17:50:48+00:00",
+    "fetched_at": "2026-12-16T05:30:50.158658+00:00"
+  },
+  {
+    "title": "Space-Time Robustness and Control Synthesis for EvSTL",
+    "summary": "This paper introduces space-time robustness as a generalized robustness measure and presents a control synthesis algorithm for Event-based Signal Temporal Logic.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.24940v1",
+    "published_at": "2026-12-15T17:29:36+00:00",
+    "fetched_at": "2026-12-16T05:30:50.158662+00:00"
+  },
+  {
+    "title": "RehearseBot: Sandbox Rehearsal for Agentic Manipulation",
+    "summary": "RehearseBot is a multi-agent framework that reconstructs observed scenes into physical sandboxes to let a robot rehearse programs and receive feedback before acting.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.24939v1",
+    "published_at": "2026-12-15T17:29:15+00:00",
+    "fetched_at": "2026-12-16T05:30:50.158665+00:00"
+  },
+  {
+    "title": "Camera-Based VLA Contact-Rich Manipulation via ExTra",
+    "summary": "ExTra uses contact offsets from external joint torque to enable vision-language-action models to perform contact-rich manipulation without force sensors.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.24864v1",
+    "published_at": "2026-12-15T16:49:49+00:00",
+    "fetched_at": "2026-12-16T05:30:50.158669+00:00"
+  },
+  {
+    "title": "FIWARE-Based IoRT Platform for Patient Monitoring",
+    "summary": "A FIWARE-based Internet of Robotic Things platform integrates wearable sensors and telepresence robotics for secure and scalable remote clinical monitoring of neurodegenerative patients.",
+    "category": "Biomedical",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.24852v1",
+    "published_at": "2026-12-15T16:42:57+00:00",
+    "fetched_at": "2026-12-16T05:30:50.158672+00:00"
+  },
+  {
+    "title": "Wrist-Mapped Teleoperation of Industrial Manipulators",
+    "summary": "This work compares two wrist-orientation strategies for teleoperating a 7-DoF industrial manipulator to reduce undesirable proximal motion in confined workspaces.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.24847v1",
+    "published_at": "2026-12-15T16:42:23+00:00",
+    "fetched_at": "2026-12-16T05:30:50.158675+00:00"
+  },
+  {
+    "title": "Agentic KV Memory Control for World Action Models",
+    "summary": "AMiND connects an agent's reasoning directly to a world action model's execution by allowing a vision-language model agent to manipulate the native keys and values cache.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.24836v1",
+    "published_at": "2026-12-15T16:38:47+00:00",
+    "fetched_at": "2026-12-16T05:30:50.158678+00:00"
+  },
+  {
+    "title": "VLM-Powered Framework Detects Hazard-Relevant Robot Out-of-Distribution States",
+    "summary": "Researchers propose a framework using vision-language models to preferentially detect hazard-relevant out-of-distribution states in robots while reducing unnecessary interventions.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.24829v1",
+    "published_at": "2026-12-15T16:35:27+00:00",
+    "fetched_at": "2026-12-16T05:30:54.322010+00:00"
   },
   {
     "title": "Modeling Granular Chemical Reactions in Uranium Dioxide",
@@ -124,149 +268,5 @@
     "source_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
     "published_at": "2026-12-14T22:58:33+00:00",
     "fetched_at": "2026-12-15T09:17:25.530820+00:00"
-  },
-  {
-    "title": "Regulators Set December Deadline for Consumers Energy Dam Sale",
-    "summary": "The Michigan Public Service Commission set a deadline for Consumers Energy to compromise on its proposed hydroelectric dam sale.",
-    "category": "Energy",
-    "source_name": "Renewable Energy World",
-    "source_url": "https://www.renewableenergyworld.com/hydro-power/dams-civil-structures/no-settlement-reached-as-regulators-prepare-to-decide-fate-of-consumers-energy-dam-sale/",
-    "published_at": "2026-12-14T21:53:36+00:00",
-    "fetched_at": "2026-12-15T09:17:29.050818+00:00"
-  },
-  {
-    "title": "Gain-Cell Memory Improves Energy-Efficient LLM Inference",
-    "summary": "Researchers published a study on efficient LLM inference on 2.5D chiplet architecture using 2T gain-cell memory.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
-    "published_at": "2026-12-14T21:36:42+00:00",
-    "fetched_at": "2026-12-15T09:17:29.050829+00:00"
-  },
-  {
-    "title": "Room-Temperature Deposition Method for Low-k Boron Nitride Dielectrics",
-    "summary": "Researchers demonstrated room-temperature plasma-enhanced growth to produce amorphous boron nitride thin films integrated on silicon.",
-    "category": "Materials",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/room-temp-deposition-of-low-k-boron-nitride-dielectrics-for-advanced-interconnects-ut-austin-tel/",
-    "published_at": "2026-12-14T21:11:08+00:00",
-    "fetched_at": "2026-12-15T09:17:29.050832+00:00"
-  },
-  {
-    "title": "NSF Invests $31 Million in Energy-Water Security Consortia",
-    "summary": "The U.S. National Science Foundation announced funding for six consortia to develop energy-water technologies in the Colorado River Basin.",
-    "category": "Energy",
-    "source_name": "Renewable Energy World",
-    "source_url": "https://www.renewableenergyworld.com/hydro-power/nsf-invests-over-31-million-in-six-energy-water-security-consortia/",
-    "published_at": "2026-12-14T20:29:00+00:00",
-    "fetched_at": "2026-12-15T09:17:29.050836+00:00"
-  },
-  {
-    "title": "SuperSafe Framework Enables Safe Humanoid Whole-Body Control",
-    "summary": "Researchers presented a control framework that uses constrained reinforcement learning to track human motions on a physical humanoid robot safely.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22962v1",
-    "published_at": "2026-12-14T18:59:51+00:00",
-    "fetched_at": "2026-12-15T09:17:29.050839+00:00"
-  },
-  {
-    "title": "Unscented Nonlinear Recursive Input-Rejection Estimation for Structures",
-    "summary": "A study developed an unscented realization of the nonlinear recursive input-rejection estimator for structural state-parameter identification.",
-    "category": "Civil & Infrastructure",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22960v1",
-    "published_at": "2026-12-14T18:59:41+00:00",
-    "fetched_at": "2026-12-15T09:17:29.050841+00:00"
-  },
-  {
-    "title": "FiberField Neural Fields Model White Matter Microstructure",
-    "summary": "Researchers introduced FiberField, a two-stage model using neural fields to estimate white matter microstructural properties from diffusion MRI.",
-    "category": "Biomedical",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22923v1",
-    "published_at": "2026-12-14T18:55:20+00:00",
-    "fetched_at": "2026-12-15T09:17:29.050844+00:00"
-  },
-  {
-    "title": "Worst-Case Actuator Design Approach for Semilinear Systems",
-    "summary": "Researchers developed a numerical method combining an initial-condition oracle with a bundle method for worst-case actuator design.",
-    "category": "Other Engineering",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22917v1",
-    "published_at": "2026-12-14T18:52:54+00:00",
-    "fetched_at": "2026-12-15T09:17:29.050847+00:00"
-  },
-  {
-    "title": "Power System Bifurcations and Subsynchronous Oscillations With Large Loads",
-    "summary": "A study analyzed how constant power loads from large data centers can lead to singularity induced bifurcations and subsynchronous oscillations.",
-    "category": "Energy",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22909v1",
-    "published_at": "2026-12-14T18:51:01+00:00",
-    "fetched_at": "2026-12-15T09:17:29.050849+00:00"
-  },
-  {
-    "title": "Spotlight-WAM Improves Few-Shot Robot Manipulation",
-    "summary": "Spotlight-WAM uses interaction grounding as a prior to improve few-shot robot manipulation across standard benchmarks and real bimanual robots.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22905v1",
-    "published_at": "2026-12-14T18:49:33+00:00",
-    "fetched_at": "2026-12-15T09:17:32.689658+00:00"
-  },
-  {
-    "title": "L1 Optimal Control for Positive Systems with Jump Diffusions",
-    "summary": "Researchers present an L1-optimal control problem class for positive systems driven by multiplicative Brownian noise and random discrete events.",
-    "category": "Other Engineering",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22870v1",
-    "published_at": "2026-12-14T18:34:05+00:00",
-    "fetched_at": "2026-12-15T09:17:32.689669+00:00"
-  },
-  {
-    "title": "Reins General-Purpose Agent Sets Autonomous Driving Records",
-    "summary": "Equipped with tools and a simple harness, a general-purpose agent sets new camera-only state-of-the-art results on closed-loop driving benchmarks.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22840v1",
-    "published_at": "2026-12-14T18:15:58+00:00",
-    "fetched_at": "2026-12-15T09:17:32.689673+00:00"
-  },
-  {
-    "title": "Runtime Monitoring of Robot Behavior Using Model-Checked Differentiable Networks",
-    "summary": "Researchers build learned Signal Temporal Logic monitors that are model-checked against exact monitors to verify robot behavior during runtime.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22822v1",
-    "published_at": "2026-12-14T18:06:01+00:00",
-    "fetched_at": "2026-12-15T09:17:32.689676+00:00"
-  },
-  {
-    "title": "New Carbon-Aware Market Clearing Model for Electricity Markets",
-    "summary": "A novel carbon-aware market clearing model allows electricity consumers to submit carbon caps as constraints to transparently account for emissions.",
-    "category": "Energy",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22764v1",
-    "published_at": "2026-12-14T17:39:17+00:00",
-    "fetched_at": "2026-12-15T09:17:32.689679+00:00"
-  },
-  {
-    "title": "Learning Low-Dimensional Locomotion Structure for Exoskeleton Control",
-    "summary": "Researchers characterize the locomotor state learned by demographic estimators and validate it using biomechanics-in-the-loop control of an ankle exoskeleton.",
-    "category": "Biomedical",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22762v1",
-    "published_at": "2026-12-14T17:35:34+00:00",
-    "fetched_at": "2026-12-15T09:17:32.689682+00:00"
-  },
-  {
-    "title": "Fixed-Point Characterization of Embedded Incremental SVD",
-    "summary": "This work develops fixed-point incremental variants of Brand-style iSVD for embedded sensing systems under tight latency, power, and memory constraints.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22752v1",
-    "published_at": "2026-12-14T17:31:10+00:00",
-    "fetched_at": "2026-12-15T09:17:32.689685+00:00"
   }
 ]
