@@ -9,6 +9,123 @@
     "fetched_at": "2026-12-16T05:30:43.646288+00:00"
   },
   {
+    "title": "China Leads Global Humanoid Robot Production",
+    "summary": "The People’s Republic of China currently leads in global humanoid robot shipments and demand.",
+    "category": "Robotics",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/china-dominates-global-humanoid-robot-production/",
+    "published_at": "2026-12-16T14:50:00+00:00",
+    "fetched_at": "2026-12-16T15:50:05.543186+00:00"
+  },
+  {
+    "title": "UK Scales Back Hydrogen Infrastructure Plans",
+    "summary": "The government has abandoned plans to fund the UK's first regional hydrogen network, redirecting £500M into defence.",
+    "category": "Energy",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/hydrogen-infrastructure-plans-scaled-back-as-500m-network-funding-redirected-to-defence-16-12-2026/",
+    "published_at": "2026-12-16T13:47:13+00:00",
+    "fetched_at": "2026-12-16T15:50:05.543191+00:00"
+  },
+  {
+    "title": "Enterprise IT Leaders Shift Toward Hybrid Computing",
+    "summary": "IT leaders are reassessing cloud-first strategies, with Gartner naming hybrid computing the top trend reshaping enterprise infrastructure.",
+    "category": "Computing",
+    "source_name": "MIT Technology Review",
+    "source_url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "published_at": "2026-12-16T13:30:00+00:00",
+    "fetched_at": "2026-12-16T15:49:09.972795+00:00"
+  },
+  {
+    "title": "Balancing Data Accessibility and Security in the AI Era",
+    "summary": "Organizations face challenges in expanding AI data access while navigating sensitive information risks and looming post-quantum cryptography mandates.",
+    "category": "Computing",
+    "source_name": "MIT Technology Review",
+    "source_url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "published_at": "2026-12-16T13:00:00+00:00",
+    "fetched_at": "2026-12-16T15:49:09.972808+00:00"
+  },
+  {
+    "title": "Building Blocks of Life Found in Asteroid Samples",
+    "summary": "New studies of asteroid samples returned by NASA's OSIRIS-REx mission reveal crucial phosphorus compounds formed naturally in space.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission",
+    "published_at": "2026-12-16T13:00:00+00:00",
+    "fetched_at": "2026-12-16T15:49:09.972813+00:00"
+  },
+  {
+    "title": "Red Dragon Fruit Peel Used to Make Healthier Bread",
+    "summary": "Researchers incorporated extracted compounds from red dragon fruit peel into bread to increase antioxidant activity and slow starch digestion.",
+    "category": "Other Engineering",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
+    "published_at": "2026-12-16T12:50:50+00:00",
+    "fetched_at": "2026-12-16T15:49:09.972817+00:00"
+  },
+  {
+    "title": "AMD Expands Hyperloom Support to Radeon GPUs and Ryzen AI",
+    "summary": "The open-source tool uses AI agents to automate inference profiling, optimization, and validation while maintaining model accuracy.",
+    "category": "Computing",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/amd-expands-hyperloom-support-to-radeon-gpus-and-ryzen-ai/",
+    "published_at": "2026-12-16T11:41:03+00:00",
+    "fetched_at": "2026-12-16T15:49:09.972821+00:00"
+  },
+  {
+    "title": "Keysight Named a Leader in Gartner's Agentic QA Report",
+    "summary": "Keysight's Eggplant uses AI to validate complex business workflows and assess system upgrade impacts across environments.",
+    "category": "Computing",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/keysight-named-a-leader-in-gartners-agentic-qa-report/",
+    "published_at": "2026-12-16T11:33:49+00:00",
+    "fetched_at": "2026-12-16T15:49:09.972824+00:00"
+  },
+  {
+    "title": "Honeywell Partners with Binghamton University on Data Centers",
+    "summary": "The collaboration will develop and test sensing technologies to address data center cooling, energy, and operational challenges.",
+    "category": "Energy",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/honeywell-partners-with-binghamton-university-on-data-centers/",
+    "published_at": "2026-12-16T11:28:22+00:00",
+    "fetched_at": "2026-12-16T15:49:09.972828+00:00"
+  },
+  {
+    "title": "Dutch Photonic Memory Startup Secures Pre-Seed Funding",
+    "summary": "A Dutch startup has raised pre-seed funding to develop photonic memory for combination with photonic compute platforms for AI.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/dutch-photonic-memory-startup-raises-pre-seed/",
+    "published_at": "2026-12-16T09:00:00+00:00",
+    "fetched_at": "2026-12-16T15:49:09.972831+00:00"
+  },
+  {
+    "title": "UK Firms Join Antarctic Station Upgrade",
+    "summary": "Hugh Broughton Architects and Mott MacDonald are part of an alliance delivering critical infrastructure upgrades at Australia's Davis station.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/british-architecture-and-engineering-firms-involved-in-antarctic-station-upgrade-16-12-2026/",
+    "published_at": "2026-12-16T06:30:53+00:00",
+    "fetched_at": "2026-12-16T15:50:05.543163+00:00"
+  },
+  {
+    "title": "MIPI Alliance Forms Die-To-Die BoF Group",
+    "summary": "The MIPI Alliance announced the formation of a Die-to-Die Birds of a Feather Group to standardize wired interfaces.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/die-to-die-birds-of-a-feather-group-formed-2026-12/",
+    "published_at": "2026-12-16T06:11:48+00:00",
+    "fetched_at": "2026-12-16T15:50:05.543176+00:00"
+  },
+  {
+    "title": "Q3 Datacentre Component Costs Surge 202%",
+    "summary": "Q3 datacentre semiconductor and component revenue rose significantly year-over-year, driven by sharply higher memory and storage prices.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/q3-datacentre-component-cost-up-202-yoy-2026-12/",
+    "published_at": "2026-12-16T06:08:50+00:00",
+    "fetched_at": "2026-12-16T15:50:05.543180+00:00"
+  },
+  {
     "title": "Managing Complexity in Mass Rapid Transit Construction",
     "summary": "A new systems-based framework addresses the complex engineering, logistical, and governance challenges of urban Mass Rapid Transit construction.",
     "category": "Civil & Infrastructure",
@@ -151,122 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.24836v1",
     "published_at": "2026-12-15T16:38:47+00:00",
     "fetched_at": "2026-12-16T05:30:50.158678+00:00"
-  },
-  {
-    "title": "VLM-Powered Framework Detects Hazard-Relevant Robot Out-of-Distribution States",
-    "summary": "Researchers propose a framework using vision-language models to preferentially detect hazard-relevant out-of-distribution states in robots while reducing unnecessary interventions.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.24829v1",
-    "published_at": "2026-12-15T16:35:27+00:00",
-    "fetched_at": "2026-12-16T05:30:54.322010+00:00"
-  },
-  {
-    "title": "Modeling Granular Chemical Reactions in Uranium Dioxide",
-    "summary": "Computational materials science research models uranium dioxide reactions to help engineer higher-burnup nuclear fuels and reduce fissile waste.",
-    "category": "Materials",
-    "source_name": "MIT News",
-    "source_url": "https://news.mit.edu/2026/mack-cleveland-using-computational-materials-science-engineer-higher-burnup-fuels-1215",
-    "published_at": "2026-12-15T16:00:00+00:00",
-    "fetched_at": "2026-12-16T00:07:55.808166+00:00"
-  },
-  {
-    "title": "Kilmarnock Academy Wins 2026 RTX Quadcopter Challenge",
-    "summary": "Students from Kilmarnock Academy won first prize at the 2026 RTX Quadcopter Challenge with their quadcopter design.",
-    "category": "Robotics",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/design/stem/kilmarnock-academy-drone-scoops-first-prize-at-2026-rtx-quadcopter-challenge-2026-12/",
-    "published_at": "2026-12-15T15:13:41+00:00",
-    "fetched_at": "2026-12-16T00:07:55.808170+00:00"
-  },
-  {
-    "title": "ZHA Nears Completion on Interconnected Taikang Financial Centre",
-    "summary": "ZHA's nearly complete Taikang Financial Centre skyscraper features an innovative design composed of three separate interconnected towers.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/architecture/taikang-financial-centre-zha/",
-    "published_at": "2026-12-15T15:04:20+00:00",
-    "fetched_at": "2026-12-16T00:07:55.808175+00:00"
-  },
-  {
-    "title": "Egis and Schema Partner for Infrastructure Work",
-    "summary": "France's Egis and Philippines consultant Schema partnered to target transport, urban development, utilities, bridges, and renewable energy infrastructure.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Global Construction Review",
-    "source_url": "https://www.globalconstructionreview.com/egis-partners-with-philippines-firm-to-target-infrastructure/",
-    "published_at": "2026-12-15T14:21:02+00:00",
-    "fetched_at": "2026-12-16T00:08:01.412964+00:00"
-  },
-  {
-    "title": "Heysham 1 Nuclear Plant Faces Outage and Notice",
-    "summary": "A boiler tube leak caused an unplanned outage at the Heysham 1 nuclear plant, and a CO2 leak led to an improvement notice from regulators.",
-    "category": "Energy",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/heysham-nuclear-plants-boiler-leak-led-to-outage-and-co2-leak-resulted-in-regulatory-action-15-12-2026/",
-    "published_at": "2026-12-15T12:38:37+00:00",
-    "fetched_at": "2026-12-16T00:08:01.412973+00:00"
-  },
-  {
-    "title": "Compact Smart Telescope Delivers High Value",
-    "summary": "The ZWO Seestar S30 Pro smart telescope offers great optics and an intuitive app for under US$700.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/consumer-tech/review-smart-telescope-seestar-s30-pro/",
-    "published_at": "2026-12-15T08:27:42+00:00",
-    "fetched_at": "2026-12-15T09:17:25.530791+00:00"
-  },
-  {
-    "title": "Exploring What Comes After AXI Bridges",
-    "summary": "Researchers are investigating new ways to simplify and speed up data movement in multi-die assemblies.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/what-comes-after-axi-bridges/",
-    "published_at": "2026-12-15T08:15:33+00:00",
-    "fetched_at": "2026-12-15T09:17:25.530805+00:00"
-  },
-  {
-    "title": "AI Moves Into Live Transport Systems",
-    "summary": "The transition of artificial intelligence from pilot programs into live transport systems raises questions over regulation and human oversight.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/interview-wsp-transport-expert-on-challenges-as-ai-moves-from-pilots-into-live-operations-15-12-2026/",
-    "published_at": "2026-12-15T06:30:37+00:00",
-    "fetched_at": "2026-12-15T09:17:25.530809+00:00"
-  },
-  {
-    "title": "Smartphone Shipments Forecast to Drop",
-    "summary": "Smartphone shipments are forecast to decline to 982.5 million units in 2027, falling below 1 billion for the first time since 2013.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/phone-units-to-fall-below-1bn-next-year-2026-12/",
-    "published_at": "2026-12-15T06:07:50+00:00",
-    "fetched_at": "2026-12-15T09:17:25.530813+00:00"
-  },
-  {
-    "title": "Survey Investigates HVAC Industry Readiness Among Trainees in India",
-    "summary": "A survey of early-career HVAC professionals in Chennai identifies technical competence, professional skills, and industry adaptability as significant predictors of workplace readiness.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/b56eb31e787db5e7da7ffa0bd92e5c07b0e6c7f3",
-    "published_at": "2026-12-15T00:00:00+00:00",
-    "fetched_at": "2026-12-16T00:08:03.860272+00:00"
-  },
-  {
-    "title": "Double-Decker Solar Cells Aim to Extend EV Range",
-    "summary": "Researchers are exploring double-decker solar cells to help power electric vehicles using energy from the sun.",
-    "category": "Energy",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/technology/double-decker-solar-cells-extend-ev-range/",
-    "published_at": "2026-12-14T23:32:00+00:00",
-    "fetched_at": "2026-12-15T09:17:25.530817+00:00"
-  },
-  {
-    "title": "Busy Launch Week Features Ten Orbital Missions",
-    "summary": "Ten orbital launches and one suborbital launch are scheduled for missions involving SatNet, Starlink, and Amazon Leo.",
-    "category": "Aerospace",
-    "source_name": "NASASpaceflight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-    "published_at": "2026-12-14T22:58:33+00:00",
-    "fetched_at": "2026-12-15T09:17:25.530820+00:00"
   }
 ]
