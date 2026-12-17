@@ -1,5 +1,95 @@
 [
   {
+    "title": "Spirit Electronics and ForwardEdge ASIC Partner on Semiconductors",
+    "summary": "Spirit Electronics announced a strategic collaboration with ForwardEdge ASIC to expand the domestic semiconductor ecosystem.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "SpaceNews",
+    "source_url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+    "published_at": "2026-12-17T16:00:00+00:00",
+    "fetched_at": "2026-12-17T17:35:16.096817+00:00"
+  },
+  {
+    "title": "De-Risk Electronics Design Through Material Characterization",
+    "summary": "Material characterization helps inform electronics design decisions to ensure reliable performance, durability, and thermal stability.",
+    "category": "Materials",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
+    "published_at": "2026-12-17T15:00:00+00:00",
+    "fetched_at": "2026-12-17T17:35:16.096880+00:00"
+  },
+  {
+    "title": "Calibre Uses AI to Accelerate Semiconductor Verification",
+    "summary": "Calibre applies AI to speed up semiconductor verification and manufacturing while maintaining reliability.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/trust-makes-ai-acceleration-possible-in-semiconductor-engineering/",
+    "published_at": "2026-12-17T14:15:00+00:00",
+    "fetched_at": "2026-12-17T17:35:16.096886+00:00"
+  },
+  {
+    "title": "SOLV Energy Deploys AI Robots for Solar Installation",
+    "summary": "SOLV Energy has deployed 200 MW of solar modules using Gritt AI construction robots in the United States.",
+    "category": "Robotics",
+    "source_name": "Renewable Energy World",
+    "source_url": "https://www.renewableenergyworld.com/solar/utility-scale/another-epc-shares-details-of-its-dalliance-with-ai-powered-construction-robots/",
+    "published_at": "2026-12-17T13:43:11+00:00",
+    "fetched_at": "2026-12-17T17:35:16.096890+00:00"
+  },
+  {
+    "title": "ULA Prepares Atlas V Rocket for Starliner Mission",
+    "summary": "ULA has begun preparations on an Atlas V rocket for Boeing's next Starliner astronaut mission to the ISS.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
+    "published_at": "2026-12-17T13:00:00+00:00",
+    "fetched_at": "2026-12-17T17:35:16.096894+00:00"
+  },
+  {
+    "title": "Hexagon Updates QUINDOS Metrology Software",
+    "summary": "Hexagon released an update to QUINDOS featuring a CAD revision workflow, gear inspection, and safety visualization tools.",
+    "category": "Computing",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/hexagon-updates-quindos-with-cad-revision-workflow/",
+    "published_at": "2026-12-17T11:39:53+00:00",
+    "fetched_at": "2026-12-17T17:35:16.096898+00:00"
+  },
+  {
+    "title": "Offshore Wind Farms Reshaping the Ocean Floor",
+    "summary": "Offshore wind farms in the North Sea are redistributing up to 1.5 million tons of mud and carbon annually.",
+    "category": "Energy",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
+    "published_at": "2026-12-17T11:24:06+00:00",
+    "fetched_at": "2026-12-17T17:35:28.246665+00:00"
+  },
+  {
+    "title": "Thames Water Plan Promises New Jobs",
+    "summary": "A proposed consortium recapitalising Thames Water plans to create 1,600 direct jobs and 200 apprenticeships annually.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/thames-water-plan-promises-1600-jobs-and-200-apprenticeships-a-year-17-12-2026/",
+    "published_at": "2026-12-17T11:13:42+00:00",
+    "fetched_at": "2026-12-17T17:35:28.246673+00:00"
+  },
+  {
+    "title": "Güntner Introduces All-in-One Fluid Cooling System",
+    "summary": "Güntner previewed a fluid cooler featuring a built-in circulation skid to reduce on-site installation work.",
+    "category": "Mechanical",
+    "source_name": "Power Engineering",
+    "source_url": "https://www.power-eng.com/events/guntner-introduces-all-in-one-fluid-cooling-system-at-powergen-2027/",
+    "published_at": "2026-12-17T11:00:00+00:00",
+    "fetched_at": "2026-12-17T17:35:28.246680+00:00"
+  },
+  {
+    "title": "Micron to Produce LPDDR5X Chips for Apple",
+    "summary": "Micron will manufacture LPDDR5X memory chips for Apple's in-house cellular modems at its Virginia fabrication plant.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/",
+    "published_at": "2026-12-17T10:57:10+00:00",
+    "fetched_at": "2026-12-17T17:35:28.246684+00:00"
+  },
+  {
     "title": "Transforming Robot Courier Aims for Fee-Free Deliveries",
     "summary": "A mobility startup is introducing an unconventional delivery robot designed to make last-mile deliveries cheaper.",
     "category": "Robotics",
@@ -126,6 +216,15 @@
     "fetched_at": "2026-12-17T11:04:38.107062+00:00"
   },
   {
+    "title": "Physics Trick Captures Untapped Solar Energy",
+    "summary": "Researchers use magnetic fields and electrical voltages to turn graphene into a material that harvests infrared light.",
+    "category": "Energy",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
+    "published_at": "2026-12-17T04:21:43+00:00",
+    "fetched_at": "2026-12-17T17:35:28.246688+00:00"
+  },
+  {
     "title": "Norway’s Stad Ship Tunnel Prepares for Excavation",
     "summary": "Norway's record-breaking Stad Ship Tunnel scheme is moving ahead, with excavation scheduled to begin early in the new year.",
     "category": "Civil & Infrastructure",
@@ -169,104 +268,5 @@
     "source_url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
     "published_at": "2026-12-16T23:35:43+00:00",
     "fetched_at": "2026-12-17T11:04:41.092396+00:00"
-  },
-  {
-    "title": "Robotics Investment Reaches Record $60B in 2026",
-    "summary": "Robotics investment hit a record $60 billion in 2026 through mega-rounds, though scarce exits and weak public markets challenge investors.",
-    "category": "Robotics",
-    "source_name": "The Robot Report",
-    "source_url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
-    "published_at": "2026-12-16T20:37:46+00:00",
-    "fetched_at": "2026-12-17T11:04:41.092400+00:00"
-  },
-  {
-    "title": "TRAPPIST-1 Starlight Can Mimic Alien Life Signs",
-    "summary": "Starlight from TRAPPIST-1 can mimic gold-standard signs of alien life and trick astronomers, according to a new study.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life",
-    "published_at": "2026-12-16T19:00:00+00:00",
-    "fetched_at": "2026-12-16T20:43:27.067823+00:00"
-  },
-  {
-    "title": "MOSAIC Benchmark for Robotic Manipulation",
-    "summary": "Researchers introduced MOSAIC, a benchmark for late-bound robotic manipulation that pairs shared history and starting state with later instructions.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.27226v1",
-    "published_at": "2026-12-16T18:59:31+00:00",
-    "fetched_at": "2026-12-17T11:04:41.092403+00:00"
-  },
-  {
-    "title": "Co-Design Games Model Multi-Stakeholder Engineering Systems",
-    "summary": "Researchers introduce co-design games to model strategic interactions and equilibria among multiple stakeholders designing engineered systems.",
-    "category": "Other Engineering",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.27225v1",
-    "published_at": "2026-12-16T18:59:29+00:00",
-    "fetched_at": "2026-12-17T11:06:50.156326+00:00"
-  },
-  {
-    "title": "Underwater Acoustic Reconfigurable Intelligent Surfaces Tutorial",
-    "summary": "A new tutorial presents modeling, analysis, and optimization frameworks for underwater acoustic reconfigurable intelligent surfaces.",
-    "category": "Other Engineering",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.27137v1",
-    "published_at": "2026-12-16T18:29:59+00:00",
-    "fetched_at": "2026-12-17T11:06:50.156335+00:00"
-  },
-  {
-    "title": "Lore Space to Launch Commercial Mars Orbiter in 2028",
-    "summary": "Startup Lore Space plans to launch its Mars-1 orbiter in 2028 as the first fully commercial Red Planet mission.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028",
-    "published_at": "2026-12-16T18:25:37+00:00",
-    "fetched_at": "2026-12-16T20:43:27.067836+00:00"
-  },
-  {
-    "title": "LEGate Reduces Absent-Target Hallucination in Medical Segmentation",
-    "summary": "A newly proposed gate reduces absent-finding hallucination in text-prompted medical segmenters without requiring model weight access.",
-    "category": "Biomedical",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.27097v1",
-    "published_at": "2026-12-16T18:10:22+00:00",
-    "fetched_at": "2026-12-17T11:06:50.156340+00:00"
-  },
-  {
-    "title": "Act2See Framework for Vision-Language Robotic Manipulation",
-    "summary": "Act2See uses a vision-language framework to maintain explicit kinematic and geometric structured memory for single-arm robot manipulation.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.27082v1",
-    "published_at": "2026-12-16T18:03:34+00:00",
-    "fetched_at": "2026-12-17T11:06:50.156343+00:00"
-  },
-  {
-    "title": "Sensorless Adaptive Admittance Control for Dual-Arm Manipulators",
-    "summary": "A learning-based adaptive admittance framework utilizes neural networks and reinforcement learning for force sensorless dual-arm manipulation.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.27036v1",
-    "published_at": "2026-12-16T17:42:53+00:00",
-    "fetched_at": "2026-12-17T11:06:50.156347+00:00"
-  },
-  {
-    "title": "Generative Framework for Angles-Only Cislunar Orbit Determination",
-    "summary": "Conditional normalizing flows are applied to achieve angles-only orbit determination and generate statistically representative cislunar states.",
-    "category": "Aerospace",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.27035v1",
-    "published_at": "2026-12-16T17:40:35+00:00",
-    "fetched_at": "2026-12-17T11:06:50.156350+00:00"
-  },
-  {
-    "title": "Separation-Adaptive Minimax Calibration for Bernoulli-Gaussian Dictionaries",
-    "summary": "Researchers study minimax recovery rates and adaptive confidence regions for blind source separation with unknown atom separation.",
-    "category": "Other Engineering",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.26997v1",
-    "published_at": "2026-12-16T17:20:18+00:00",
-    "fetched_at": "2026-12-17T11:06:50.156354+00:00"
   }
 ]
