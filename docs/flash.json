@@ -1,5 +1,140 @@
 [
   {
+    "title": "Transforming Robot Courier Aims for Fee-Free Deliveries",
+    "summary": "A mobility startup is introducing an unconventional delivery robot designed to make last-mile deliveries cheaper.",
+    "category": "Robotics",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/robotics/transforming-robot-courier-hyprlabs-roobot/",
+    "published_at": "2026-12-17T10:04:34+00:00",
+    "fetched_at": "2026-12-17T11:04:18.344791+00:00"
+  },
+  {
+    "title": "Deloitte and AMD Partner for Enterprise AI Adoption",
+    "summary": "Deloitte and AMD have partnered to focus on compute modernization, hybrid cloud optimization, and AI solutions.",
+    "category": "Computing",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/deloitte-and-amd-partner-to-accelerate-enterprise-ai-adoption/",
+    "published_at": "2026-12-17T08:41:30+00:00",
+    "fetched_at": "2026-12-17T11:04:18.344804+00:00"
+  },
+  {
+    "title": "Tracking Semiconductor Genealogy via Unique 2D IDs",
+    "summary": "A 2D ID is used to connect a finished semiconductor device's test results directly to its manufacturing history.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/",
+    "published_at": "2026-12-17T08:06:08+00:00",
+    "fetched_at": "2026-12-17T11:04:18.344809+00:00"
+  },
+  {
+    "title": "Sentaurus II Launches AI-Driven Multi-Scale TCAD Simulation",
+    "summary": "Synopsys combined GPU-accelerated TCAD simulation, AI workflows, and multiscale multiphysics analysis for system design.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems/",
+    "published_at": "2026-12-17T08:01:54+00:00",
+    "fetched_at": "2026-12-17T11:04:18.344812+00:00"
+  },
+  {
+    "title": "Leading-Edge Semiconductor Processes Highlighted for AI Era",
+    "summary": "Articles review groundbreaking advances in sub-2nm devices, optical-electronic integration, and backside power delivery.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/leading-edge-processes-for-the-ai-era/",
+    "published_at": "2026-12-17T08:01:06+00:00",
+    "fetched_at": "2026-12-17T11:04:38.107004+00:00"
+  },
+  {
+    "title": "TCAD and Machine Learning Accelerate SPICE Model Extraction",
+    "summary": "TCAD-aware SPICE model extraction supports pre-silicon PDK development and circuit performance optimization.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/tcad-aware-spice-model-extraction-with-utmost-iv-from-manufacturing-to-surrogate-circuit-modeling/",
+    "published_at": "2026-12-17T08:01:04+00:00",
+    "fetched_at": "2026-12-17T11:04:38.107013+00:00"
+  },
+  {
+    "title": "Mouser and TI Release New AI Data Center eBook",
+    "summary": "The publication explores high-speed networking, 800V power distribution, GaN technology, and liquid cooling.",
+    "category": "Energy",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/mouser-and-ti-release-ai-data-center-ebook/",
+    "published_at": "2026-12-17T07:27:52+00:00",
+    "fetched_at": "2026-12-17T11:04:38.107017+00:00"
+  },
+  {
+    "title": "HS2 Delays Partnering Programme Start Date by Six Months",
+    "summary": "HS2 Ltd pushed back its partnering programme start from October 2027 to April 2028.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/hs2-pushes-partnering-programme-start-date-back-by-six-months-17-12-2026/",
+    "published_at": "2026-12-17T06:30:56+00:00",
+    "fetched_at": "2026-12-17T11:04:38.107021+00:00"
+  },
+  {
+    "title": "Irish VR Platform Launches Safety Inductions for UK Sites",
+    "summary": "A virtual reality platform enables construction workers to complete immersive, site-specific safety inductions in their own language.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/irish-vr-platform-brings-immersive-safety-inductions-to-uk-construction-sites-17-12-2026/",
+    "published_at": "2026-12-17T06:30:24+00:00",
+    "fetched_at": "2026-12-17T11:04:38.107025+00:00"
+  },
+  {
+    "title": "Rothen Group Emphasizes Preventative Maintenance for Canals",
+    "summary": "Recent canal incidents highlight network fragility and the need for increased investment and preventative maintenance.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/recent-canal-incidents-highlights-need-for-preventative-maintenance-says-rothen-group-17-12-2026/",
+    "published_at": "2026-12-17T06:30:13+00:00",
+    "fetched_at": "2026-12-17T11:04:38.107049+00:00"
+  },
+  {
+    "title": "Banks to Fund Two Globalfoundries Fabs in New York",
+    "summary": "Bank of America, JPMorgan, and JBIC are participating in a 21 billion dollar loan to fund two fabs in New York.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/j-p-morgan-bofa-and-jbic-to-fund-two-globalfoundries-fabs-in-new-york-2026-12/",
+    "published_at": "2026-12-17T06:14:20+00:00",
+    "fetched_at": "2026-12-17T11:04:38.107052+00:00"
+  },
+  {
+    "title": "TrendForce Outlines 2027 AI Chip and Server Trends",
+    "summary": "Industry projections cover GPU-ASIC competition, rising liquid cooling penetration, HBM4 deployment, and power architectures.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/trendforces-2027-trends-2026-12/",
+    "published_at": "2026-12-17T06:06:29+00:00",
+    "fetched_at": "2026-12-17T11:04:38.107056+00:00"
+  },
+  {
+    "title": "MIT Researchers Grow Building Membranes from Seaweed",
+    "summary": "MIT Media Lab researchers used robotic electrospinning to turn algae-derived nanofibers into ultralight building membranes.",
+    "category": "Materials",
+    "source_name": "MIT News",
+    "source_url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
+    "published_at": "2026-12-17T05:00:00+00:00",
+    "fetched_at": "2026-12-17T11:04:38.107059+00:00"
+  },
+  {
+    "title": "Maserati Reveals Gull-Winged GT Concept Car",
+    "summary": "Maserati introduced a striking concept car featuring a new powertrain.",
+    "category": "Mechanical",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/automotive/maserati-tridente-gullwing-gt-v8-concept/",
+    "published_at": "2026-12-17T04:46:00+00:00",
+    "fetched_at": "2026-12-17T11:04:38.107062+00:00"
+  },
+  {
+    "title": "Norway’s Stad Ship Tunnel Prepares for Excavation",
+    "summary": "Norway's record-breaking Stad Ship Tunnel scheme is moving ahead, with excavation scheduled to begin early in the new year.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/in-depth/after-decades-of-discussions-norways-record-breaking-stad-ship-tunnel-scheme-is-moving-ahead-17-12-2026/",
+    "published_at": "2026-12-17T04:00:54+00:00",
+    "fetched_at": "2026-12-17T11:04:41.092379+00:00"
+  },
+  {
     "title": "Machine Learning Applied to Crack Detection in Cantilever Beams",
     "summary": "Researchers demonstrated a machine learning approach using ANSYS finite element data and CNNs to detect and locate cracks in cantilever beams with high accuracy.",
     "category": "Civil & Infrastructure",
@@ -7,6 +142,42 @@
     "source_url": "https://www.semanticscholar.org/paper/93c3a0fe48260d5698c1708e202cea8d02f0532d",
     "published_at": "2026-12-17T00:00:00+00:00",
     "fetched_at": "2026-12-16T05:30:43.646288+00:00"
+  },
+  {
+    "title": "Global Inventory Weighs Earth's Buildings",
+    "summary": "A new global inventory calculates that humanity has piled 436 billion metric tons of material into buildings worldwide.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/engineering/weighed-worlds-buildings-one-country-stood-out/",
+    "published_at": "2026-12-16T23:47:00+00:00",
+    "fetched_at": "2026-12-17T11:04:41.092388+00:00"
+  },
+  {
+    "title": "ESA Seeks Independent Human Crew Transport",
+    "summary": "The European Space Agency has received a political mandate to begin developing independent human crew transport and find new uses for Gateway hardware.",
+    "category": "Aerospace",
+    "source_name": "NASASpaceflight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
+    "published_at": "2026-12-16T23:45:12+00:00",
+    "fetched_at": "2026-12-17T11:04:41.092392+00:00"
+  },
+  {
+    "title": "Agility Robotics Projects 2026 Expenses",
+    "summary": "Agility Robotics expects $183 million in expenses in 2026 alongside negligible revenue after signing eight new customer facility deployments.",
+    "category": "Robotics",
+    "source_name": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+    "published_at": "2026-12-16T23:35:43+00:00",
+    "fetched_at": "2026-12-17T11:04:41.092396+00:00"
+  },
+  {
+    "title": "Robotics Investment Reaches Record $60B in 2026",
+    "summary": "Robotics investment hit a record $60 billion in 2026 through mega-rounds, though scarce exits and weak public markets challenge investors.",
+    "category": "Robotics",
+    "source_name": "The Robot Report",
+    "source_url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+    "published_at": "2026-12-16T20:37:46+00:00",
+    "fetched_at": "2026-12-17T11:04:41.092400+00:00"
   },
   {
     "title": "TRAPPIST-1 Starlight Can Mimic Alien Life Signs",
@@ -18,6 +189,33 @@
     "fetched_at": "2026-12-16T20:43:27.067823+00:00"
   },
   {
+    "title": "MOSAIC Benchmark for Robotic Manipulation",
+    "summary": "Researchers introduced MOSAIC, a benchmark for late-bound robotic manipulation that pairs shared history and starting state with later instructions.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.27226v1",
+    "published_at": "2026-12-16T18:59:31+00:00",
+    "fetched_at": "2026-12-17T11:04:41.092403+00:00"
+  },
+  {
+    "title": "Co-Design Games Model Multi-Stakeholder Engineering Systems",
+    "summary": "Researchers introduce co-design games to model strategic interactions and equilibria among multiple stakeholders designing engineered systems.",
+    "category": "Other Engineering",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.27225v1",
+    "published_at": "2026-12-16T18:59:29+00:00",
+    "fetched_at": "2026-12-17T11:06:50.156326+00:00"
+  },
+  {
+    "title": "Underwater Acoustic Reconfigurable Intelligent Surfaces Tutorial",
+    "summary": "A new tutorial presents modeling, analysis, and optimization frameworks for underwater acoustic reconfigurable intelligent surfaces.",
+    "category": "Other Engineering",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.27137v1",
+    "published_at": "2026-12-16T18:29:59+00:00",
+    "fetched_at": "2026-12-17T11:06:50.156335+00:00"
+  },
+  {
     "title": "Lore Space to Launch Commercial Mars Orbiter in 2028",
     "summary": "Startup Lore Space plans to launch its Mars-1 orbiter in 2028 as the first fully commercial Red Planet mission.",
     "category": "Aerospace",
@@ -27,246 +225,48 @@
     "fetched_at": "2026-12-16T20:43:27.067836+00:00"
   },
   {
-    "title": "Siemens Tests Humanoid Robots with PIA and AGIBOT",
-    "summary": "Siemens, PIA Automation, and AGIBOT are conducting tests to reduce error sources and improve process stability for humanoid robots.",
-    "category": "Robotics",
-    "source_name": "The Robot Report",
-    "source_url": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
-    "published_at": "2026-12-16T16:00:13+00:00",
-    "fetched_at": "2026-12-16T20:43:27.067841+00:00"
-  },
-  {
-    "title": "Seagate Space and LEAP Partner on Offshore Launch",
-    "summary": "Seagate Space Corporation and LEAP signed a Memorandum of Understanding to advance offshore launch capabilities.",
-    "category": "Aerospace",
-    "source_name": "SpaceNews",
-    "source_url": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/",
-    "published_at": "2026-12-16T15:00:00+00:00",
-    "fetched_at": "2026-12-16T20:43:27.067845+00:00"
-  },
-  {
-    "title": "China Leads Global Humanoid Robot Production",
-    "summary": "The People’s Republic of China currently leads in global humanoid robot shipments and demand.",
-    "category": "Robotics",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/china-dominates-global-humanoid-robot-production/",
-    "published_at": "2026-12-16T14:50:00+00:00",
-    "fetched_at": "2026-12-16T15:50:05.543186+00:00"
-  },
-  {
-    "title": "UK Scales Back Hydrogen Infrastructure Plans",
-    "summary": "The government has abandoned plans to fund the UK's first regional hydrogen network, redirecting £500M into defence.",
-    "category": "Energy",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/hydrogen-infrastructure-plans-scaled-back-as-500m-network-funding-redirected-to-defence-16-12-2026/",
-    "published_at": "2026-12-16T13:47:13+00:00",
-    "fetched_at": "2026-12-16T15:50:05.543191+00:00"
-  },
-  {
-    "title": "Enterprise IT Leaders Shift Toward Hybrid Computing",
-    "summary": "IT leaders are reassessing cloud-first strategies, with Gartner naming hybrid computing the top trend reshaping enterprise infrastructure.",
-    "category": "Computing",
-    "source_name": "MIT Technology Review",
-    "source_url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-    "published_at": "2026-12-16T13:30:00+00:00",
-    "fetched_at": "2026-12-16T15:49:09.972795+00:00"
-  },
-  {
-    "title": "Balancing Data Accessibility and Security in the AI Era",
-    "summary": "Organizations face challenges in expanding AI data access while navigating sensitive information risks and looming post-quantum cryptography mandates.",
-    "category": "Computing",
-    "source_name": "MIT Technology Review",
-    "source_url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-    "published_at": "2026-12-16T13:00:00+00:00",
-    "fetched_at": "2026-12-16T15:49:09.972808+00:00"
-  },
-  {
-    "title": "Building Blocks of Life Found in Asteroid Samples",
-    "summary": "New studies of asteroid samples returned by NASA's OSIRIS-REx mission reveal crucial phosphorus compounds formed naturally in space.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission",
-    "published_at": "2026-12-16T13:00:00+00:00",
-    "fetched_at": "2026-12-16T15:49:09.972813+00:00"
-  },
-  {
-    "title": "Red Dragon Fruit Peel Used to Make Healthier Bread",
-    "summary": "Researchers incorporated extracted compounds from red dragon fruit peel into bread to increase antioxidant activity and slow starch digestion.",
-    "category": "Other Engineering",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
-    "published_at": "2026-12-16T12:50:50+00:00",
-    "fetched_at": "2026-12-16T15:49:09.972817+00:00"
-  },
-  {
-    "title": "AMD Expands Hyperloom Support to Radeon GPUs and Ryzen AI",
-    "summary": "The open-source tool uses AI agents to automate inference profiling, optimization, and validation while maintaining model accuracy.",
-    "category": "Computing",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/amd-expands-hyperloom-support-to-radeon-gpus-and-ryzen-ai/",
-    "published_at": "2026-12-16T11:41:03+00:00",
-    "fetched_at": "2026-12-16T15:49:09.972821+00:00"
-  },
-  {
-    "title": "Keysight Named a Leader in Gartner's Agentic QA Report",
-    "summary": "Keysight's Eggplant uses AI to validate complex business workflows and assess system upgrade impacts across environments.",
-    "category": "Computing",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/keysight-named-a-leader-in-gartners-agentic-qa-report/",
-    "published_at": "2026-12-16T11:33:49+00:00",
-    "fetched_at": "2026-12-16T15:49:09.972824+00:00"
-  },
-  {
-    "title": "Honeywell Partners with Binghamton University on Data Centers",
-    "summary": "The collaboration will develop and test sensing technologies to address data center cooling, energy, and operational challenges.",
-    "category": "Energy",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/honeywell-partners-with-binghamton-university-on-data-centers/",
-    "published_at": "2026-12-16T11:28:22+00:00",
-    "fetched_at": "2026-12-16T15:49:09.972828+00:00"
-  },
-  {
-    "title": "Dutch Photonic Memory Startup Secures Pre-Seed Funding",
-    "summary": "A Dutch startup has raised pre-seed funding to develop photonic memory for combination with photonic compute platforms for AI.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/dutch-photonic-memory-startup-raises-pre-seed/",
-    "published_at": "2026-12-16T09:00:00+00:00",
-    "fetched_at": "2026-12-16T15:49:09.972831+00:00"
-  },
-  {
-    "title": "UK Firms Join Antarctic Station Upgrade",
-    "summary": "Hugh Broughton Architects and Mott MacDonald are part of an alliance delivering critical infrastructure upgrades at Australia's Davis station.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/british-architecture-and-engineering-firms-involved-in-antarctic-station-upgrade-16-12-2026/",
-    "published_at": "2026-12-16T06:30:53+00:00",
-    "fetched_at": "2026-12-16T15:50:05.543163+00:00"
-  },
-  {
-    "title": "MIPI Alliance Forms Die-To-Die BoF Group",
-    "summary": "The MIPI Alliance announced the formation of a Die-to-Die Birds of a Feather Group to standardize wired interfaces.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/die-to-die-birds-of-a-feather-group-formed-2026-12/",
-    "published_at": "2026-12-16T06:11:48+00:00",
-    "fetched_at": "2026-12-16T15:50:05.543176+00:00"
-  },
-  {
-    "title": "Q3 Datacentre Component Costs Surge 202%",
-    "summary": "Q3 datacentre semiconductor and component revenue rose significantly year-over-year, driven by sharply higher memory and storage prices.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/q3-datacentre-component-cost-up-202-yoy-2026-12/",
-    "published_at": "2026-12-16T06:08:50+00:00",
-    "fetched_at": "2026-12-16T15:50:05.543180+00:00"
-  },
-  {
-    "title": "Managing Complexity in Mass Rapid Transit Construction",
-    "summary": "A new systems-based framework addresses the complex engineering, logistical, and governance challenges of urban Mass Rapid Transit construction.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/70d919123b6d19560763101573efd93df6b6ba64",
-    "published_at": "2026-12-16T00:00:00+00:00",
-    "fetched_at": "2026-12-16T00:07:55.808147+00:00"
-  },
-  {
-    "title": "Edwards Lifesciences Recalls Ecliptis LAA Exclusion System",
-    "summary": "Edwards Lifesciences has recalled its Ecliptis LAA Exclusion System six months after FDA approval due to implant clip detachment during procedures.",
+    "title": "LEGate Reduces Absent-Target Hallucination in Medical Segmentation",
+    "summary": "A newly proposed gate reduces absent-finding hallucination in text-prompted medical segmenters without requiring model weight access.",
     "category": "Biomedical",
-    "source_name": "MD+DI",
-    "source_url": "https://www.mddionline.com/cardiovascular/six-months-after-fda-nod-edwards-recalls-ecliptis-laa-exclusion-system",
-    "published_at": "2026-12-15T22:20:36+00:00",
-    "fetched_at": "2026-12-16T05:30:43.646301+00:00"
-  },
-  {
-    "title": "Stainless Steel Flarex Turns Backpacking Stove Into Heater",
-    "summary": "The compact stainless steel Flarex sleeve converts a basic backpacking burner into a windproof cooking and 360-degree infrared heating system.",
-    "category": "Mechanical",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/outdoor-cooking/flarex-infrared-camp-heater-stove/",
-    "published_at": "2026-12-15T22:03:00+00:00",
-    "fetched_at": "2026-12-16T00:07:55.808160+00:00"
-  },
-  {
-    "title": "Boston Dynamics Partners with Veho for Spot Deliveries",
-    "summary": "Boston Dynamics and Veho are collaborating to tackle the challenges of last-mile delivery using the Spot robot.",
-    "category": "Robotics",
-    "source_name": "The Robot Report",
-    "source_url": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/",
-    "published_at": "2026-12-15T21:08:36+00:00",
-    "fetched_at": "2026-12-16T20:43:27.067848+00:00"
-  },
-  {
-    "title": "RoboRSIBench Evaluates Recursive Self-Improvement in Embodied Agents",
-    "summary": "Researchers introduced RoboRSIBench, a benchmark designed to evaluate recursive self-improvement and skill transfer in embodied artificial intelligence agents.",
-    "category": "Computing",
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.25122v1",
-    "published_at": "2026-12-15T18:54:04+00:00",
-    "fetched_at": "2026-12-16T05:30:43.646306+00:00"
+    "source_url": "https://arxiv.org/abs/2612.27097v1",
+    "published_at": "2026-12-16T18:10:22+00:00",
+    "fetched_at": "2026-12-17T11:06:50.156340+00:00"
   },
   {
-    "title": "Medtronic Unveils Unified AiBLE Surgical Ecosystem",
-    "summary": "Medtronic is merging its Hugo and Sentire surgical robotics platforms into a single ecosystem while pursuing future endoluminal robotics regulatory submissions.",
-    "category": "Robotics",
-    "source_name": "MD+DI",
-    "source_url": "https://www.mddionline.com/robotics/one-ecosystem-to-rule-them-all-medtronic-s-plan-for-hugo-sentire-and-beyond",
-    "published_at": "2026-12-15T18:33:34+00:00",
-    "fetched_at": "2026-12-16T05:30:43.646310+00:00"
-  },
-  {
-    "title": "Graph-Based Multi-Agent RL Models Complex Driving Behavior",
-    "summary": "A combination of graph-based environment representations and multi-agent reinforcement learning was used to model interactive driving behavior in dense traffic roundabouts.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.25046v1",
-    "published_at": "2026-12-15T18:25:18+00:00",
-    "fetched_at": "2026-12-16T05:30:43.646313+00:00"
-  },
-  {
-    "title": "Parameter Sharing RL for Multi-Agent Driving in Roundabouts",
-    "summary": "Researchers utilized a parameter-sharing reinforcement learning approach with the SAC algorithm to model safe multi-agent driving behavior in roundabout scenarios.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.25028v1",
-    "published_at": "2026-12-15T18:16:01+00:00",
-    "fetched_at": "2026-12-16T05:30:43.646317+00:00"
-  },
-  {
-    "title": "Hierarchical Policy Learning Survey for Dexterous Manipulation",
-    "summary": "This survey divides dexterous manipulation systems into System 2, System 1, and System 0, and reviews representative methods and training data for each layer.",
+    "title": "Act2See Framework for Vision-Language Robotic Manipulation",
+    "summary": "Act2See uses a vision-language framework to maintain explicit kinematic and geometric structured memory for single-arm robot manipulation.",
     "category": "Robotics",
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.24999v1",
-    "published_at": "2026-12-15T18:01:01+00:00",
-    "fetched_at": "2026-12-16T05:30:50.158644+00:00"
+    "source_url": "https://arxiv.org/abs/2612.27082v1",
+    "published_at": "2026-12-16T18:03:34+00:00",
+    "fetched_at": "2026-12-17T11:06:50.156343+00:00"
   },
   {
-    "title": "Safe Best-Mode Identification in Switched LQR Systems",
-    "summary": "We introduce best-mode identification for switched linear-quadratic regulator systems and develop the Safe Best-Mode Identification algorithm to jointly address control and selection.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.24989v1",
-    "published_at": "2026-12-15T17:54:52+00:00",
-    "fetched_at": "2026-12-16T05:30:50.158654+00:00"
-  },
-  {
-    "title": "ABB Releases OmniCore RobotDriver for AI Developers",
-    "summary": "OmniCore RobotDriver allows developers to use C++, Python, and ROS 2 to control ABB robots and collect motion data.",
-    "category": "Robotics",
-    "source_name": "The Robot Report",
-    "source_url": "https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/",
-    "published_at": "2026-12-15T17:51:13+00:00",
-    "fetched_at": "2026-12-16T20:43:34.223925+00:00"
-  },
-  {
-    "title": "Mixed-Dimensional Graph Coordination for Agricultural Robot Teams",
-    "summary": "A mixed-dimensional graph-based framework coordinates heterogeneous ground and aerial robot teams during energy- and payload-constrained agricultural field operations.",
+    "title": "Sensorless Adaptive Admittance Control for Dual-Arm Manipulators",
+    "summary": "A learning-based adaptive admittance framework utilizes neural networks and reinforcement learning for force sensorless dual-arm manipulation.",
     "category": "Robotics",
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.24982v1",
-    "published_at": "2026-12-15T17:50:48+00:00",
-    "fetched_at": "2026-12-16T05:30:50.158658+00:00"
+    "source_url": "https://arxiv.org/abs/2612.27036v1",
+    "published_at": "2026-12-16T17:42:53+00:00",
+    "fetched_at": "2026-12-17T11:06:50.156347+00:00"
+  },
+  {
+    "title": "Generative Framework for Angles-Only Cislunar Orbit Determination",
+    "summary": "Conditional normalizing flows are applied to achieve angles-only orbit determination and generate statistically representative cislunar states.",
+    "category": "Aerospace",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.27035v1",
+    "published_at": "2026-12-16T17:40:35+00:00",
+    "fetched_at": "2026-12-17T11:06:50.156350+00:00"
+  },
+  {
+    "title": "Separation-Adaptive Minimax Calibration for Bernoulli-Gaussian Dictionaries",
+    "summary": "Researchers study minimax recovery rates and adaptive confidence regions for blind source separation with unknown atom separation.",
+    "category": "Other Engineering",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.26997v1",
+    "published_at": "2026-12-16T17:20:18+00:00",
+    "fetched_at": "2026-12-17T11:06:50.156354+00:00"
   }
 ]
