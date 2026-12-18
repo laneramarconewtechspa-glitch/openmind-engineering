@@ -1,5 +1,257 @@
 [
   {
+    "title": "Data Center Boom Risks Methane Emissions",
+    "summary": "Tech companies racing for AI computing power are relying on engines that could increase methane emissions.",
+    "category": "Energy",
+    "source_name": "MIT Technology Review",
+    "source_url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+    "published_at": "2026-12-18T10:00:00+00:00",
+    "fetched_at": "2026-12-18T10:29:37.422435+00:00"
+  },
+  {
+    "title": "Emerson and SOCAR Partner in Energy Sector",
+    "summary": "Emerson and SOCAR signed an agreement to explore automation, digital twins, and emissions reduction in Azerbaijan.",
+    "category": "Energy",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/emerson-and-socar-sign-strategic-cooperation-agreement/",
+    "published_at": "2026-12-18T09:42:56+00:00",
+    "fetched_at": "2026-12-18T10:29:37.422448+00:00"
+  },
+  {
+    "title": "Warwick Council Awards £12M Civils Contract",
+    "summary": "Warwick District Council awarded a £12M minor civil engineering contract to Allworks Construction.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/warwick-district-council-awards-12m-minor-civils-engineering-contract-18-12-2026/",
+    "published_at": "2026-12-18T08:59:09+00:00",
+    "fetched_at": "2026-12-18T10:29:37.422457+00:00"
+  },
+  {
+    "title": "DRAM Spot Prices Continue to Decline",
+    "summary": "DRAM spot prices continue to fall as overall market demand shows no improvement and buying support remains absent.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
+    "published_at": "2026-12-18T06:15:55+00:00",
+    "fetched_at": "2026-12-18T10:29:37.422461+00:00"
+  },
+  {
+    "title": "Datacentre Building Boom Projected Through 2027",
+    "summary": "Manufacturer revenues for datacentre physical infrastructure grew 39% year-over-year driven by high demand for AI capacity.",
+    "category": "Computing",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
+    "published_at": "2026-12-18T06:12:09+00:00",
+    "fetched_at": "2026-12-18T10:29:37.422466+00:00"
+  },
+  {
+    "title": "New Artificial Muscles Give Robots Human Touch",
+    "summary": "Scientists developed artificial muscles that can sense and regulate contractions to enable delicate robot movements.",
+    "category": "Robotics",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
+    "published_at": "2026-12-18T04:18:00+00:00",
+    "fetched_at": "2026-12-18T10:29:37.422470+00:00"
+  },
+  {
+    "title": "NASA Targets Jan. 19 for Starliner Launch",
+    "summary": "NASA announced it is targeting Jan. 19 for the uncrewed flight of Boeing's Starliner spacecraft to the International Space Station.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
+    "published_at": "2026-12-18T00:04:09+00:00",
+    "fetched_at": "2026-12-18T10:29:40.927895+00:00"
+  },
+  {
+    "title": "GIS Software Developed for Spatial Planning in Lampung",
+    "summary": "Researchers engineered an integrated web and mobile GIS platform to foster citizen participation in regional spatial planning and governance.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/16f9489ede5388c9bbb272aa2061cd1bda7639f8",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "fetched_at": "2026-12-18T10:29:40.927905+00:00"
+  },
+  {
+    "title": "Ariane 6 Launch Scrubbed for Weather Satellite",
+    "summary": "Arianespace scrubbed the planned launch of the Ariane 6 rocket carrying the MetOp-SGB1 weather satellite.",
+    "category": "Aerospace",
+    "source_name": "NASASpaceflight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+    "published_at": "2026-12-17T22:29:45+00:00",
+    "fetched_at": "2026-12-18T10:29:40.927910+00:00"
+  },
+  {
+    "title": "MIT Gene Therapy Shows Promise for Phelan-McDermid Syndrome",
+    "summary": "New preclinical findings pave the way for clinical testing of a potential gene therapy treatment for Phelan-McDermid syndrome.",
+    "category": "Biomedical",
+    "source_name": "MIT News",
+    "source_url": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
+    "published_at": "2026-12-17T21:55:00+00:00",
+    "fetched_at": "2026-12-18T10:29:40.927915+00:00"
+  },
+  {
+    "title": "Gang Chen Delivers Dresselhaus Lecture on Thermal Materials",
+    "summary": "MIT mechanical engineering professor Gang Chen delivered the 2026 Dresselhaus Lecture focusing on thermal materials research.",
+    "category": "Materials",
+    "source_name": "MIT News",
+    "source_url": "https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217",
+    "published_at": "2026-12-17T21:40:00+00:00",
+    "fetched_at": "2026-12-18T10:29:40.927919+00:00"
+  },
+  {
+    "title": "Concise Training Notes Help Adapt AI Models to Small Devices",
+    "summary": "A new method helps AI models summarize their calculation notes during training, saving memory on hardware with limited computing power.",
+    "category": "Computing",
+    "source_name": "MIT News",
+    "source_url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+    "published_at": "2026-12-17T21:00:00+00:00",
+    "fetched_at": "2026-12-18T10:29:40.927923+00:00"
+  },
+  {
+    "title": "Hybrid Analytic Differentiability Introduced for Physics Simulation",
+    "summary": "Researchers developed a method combining implicit differentiation and custom analytic derivatives to compute gradients for MuJoCo physics simulations.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29429v1",
+    "published_at": "2026-12-17T18:58:36+00:00",
+    "fetched_at": "2026-12-18T10:29:40.927927+00:00"
+  },
+  {
+    "title": "FOCUS Framework Improves Robot Imitation Learning via Observability",
+    "summary": "An information-theoretic framework called FOCUS curates robot demonstration data by quantifying observability, improving policy success rates.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29411v1",
+    "published_at": "2026-12-17T18:56:28+00:00",
+    "fetched_at": "2026-12-18T10:29:40.927931+00:00"
+  },
+  {
+    "title": "Directional Forgetting Control Improves Robot Manipulator Adaptation",
+    "summary": "A nonlinear adaptive controller with directional forgetting improves parameter estimation and tracking performance in robot manipulators with time-varying parameters.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29392v1",
+    "published_at": "2026-12-17T18:50:52+00:00",
+    "fetched_at": "2026-12-18T10:29:40.927935+00:00"
+  },
+  {
+    "title": "DangerWorld Model Generates Unsafe Driving Scenarios for Policy Safety",
+    "summary": "DangerWorld is a controllable safety-critical world model that generates both safe and unsafe driving futures to evaluate and improve autonomous driving policies.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29367v1",
+    "published_at": "2026-12-17T18:44:06+00:00",
+    "fetched_at": "2026-12-18T10:29:44.638259+00:00"
+  },
+  {
+    "title": "Verifying Neural Network Control Systems via Constrained Zonotopes",
+    "summary": "Researchers developed an optimization-based approach for verifying forward invariance of discrete-time linear plants controlled by ReLU feedforward neural networks.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29361v1",
+    "published_at": "2026-12-17T18:41:34+00:00",
+    "fetched_at": "2026-12-18T10:29:44.638269+00:00"
+  },
+  {
+    "title": "3D Printing Materials and Processes Shift Additive Manufacturing to Footwear",
+    "summary": "Step changes in 3D printing materials and processes are driving a significant industry shift toward footwear manufacturing.",
+    "category": "Materials",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/the-future-of-additive-manufacturing-is-footwear/",
+    "published_at": "2026-12-17T18:40:31+00:00",
+    "fetched_at": "2026-12-18T10:29:44.638274+00:00"
+  },
+  {
+    "title": "Blind Identification of Systematic Linear Block Codes for Cognitive Radio",
+    "summary": "A rank-based framework enables blind identification of systematic linear block codes over finite fields without prior knowledge of transmitter parameters.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29347v1",
+    "published_at": "2026-12-17T18:37:18+00:00",
+    "fetched_at": "2026-12-18T10:29:44.638278+00:00"
+  },
+  {
+    "title": "Calculus for Gaussian Mixtures Yields Global Bounds for Witsenhausen's Counterexample",
+    "summary": "A new variational framework based on Gaussian mixtures derives strict lower bounds and evaluates optimal policies for Witsenhausen's counterexample.",
+    "category": "Other Engineering",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29310v1",
+    "published_at": "2026-12-17T18:17:18+00:00",
+    "fetched_at": "2026-12-18T10:29:44.638283+00:00"
+  },
+  {
+    "title": "Executable Contracts and Version Selection Govern AI Agent Capability",
+    "summary": "The TENET framework uses executable contracts and cryptographic hashes to prevent capability loss during artificial intelligence agent handovers.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29296v1",
+    "published_at": "2026-12-17T18:11:38+00:00",
+    "fetched_at": "2026-12-18T10:29:44.638286+00:00"
+  },
+  {
+    "title": "Imitative Autonomous Play Improves Robotic World Model Data Collection",
+    "summary": "Researchers demonstrate that learning an autonomous play policy from limited human teleoperation efficiently generates robot training data with reduced labor.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29261v1",
+    "published_at": "2026-12-17T17:55:10+00:00",
+    "fetched_at": "2026-12-18T10:29:44.638290+00:00"
+  },
+  {
+    "title": "Closed-Loop Post-Training Enhances Flow-Matching Autonomous Driving Policies",
+    "summary": "A scalable closed-loop training infrastructure and new self-distillation methods significantly improve the safety and incident distance of end-to-end driving policies.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29249v1",
+    "published_at": "2026-12-17T17:50:37+00:00",
+    "fetched_at": "2026-12-18T10:29:44.638295+00:00"
+  },
+  {
+    "title": "Phase-Specific Evaluation of Virtual Preparation and Commissioning at Volvo",
+    "summary": "Two industrial case studies at Volvo Cars examine how early integration of virtual preparation and commissioning affects production start and model reuse.",
+    "category": "Mechanical",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29230v1",
+    "published_at": "2026-12-17T17:40:45+00:00",
+    "fetched_at": "2026-12-18T10:29:44.638298+00:00"
+  },
+  {
+    "title": "Ariane 6 Rocket Launching Weather Satellite Today",
+    "summary": "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
+    "published_at": "2026-12-17T17:29:07+00:00",
+    "fetched_at": "2026-12-18T10:30:07.776951+00:00"
+  },
+  {
+    "title": "Tail2Drive Benchmark Targets Long-Tail Driving Scenarios",
+    "summary": "Researchers introduced Tail2Drive, a collaborative closed-loop benchmark designed to test autonomous driving policies on rare, safety-critical situations.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29206v1",
+    "published_at": "2026-12-17T17:27:37+00:00",
+    "fetched_at": "2026-12-18T10:30:07.776961+00:00"
+  },
+  {
+    "title": "DualWM Combines Feature-Space Planning and Video Generation",
+    "summary": "DualWM uses a single diffusion network for both rapid feature-space planning and high-quality video generation in robotics applications.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29191v1",
+    "published_at": "2026-12-17T17:21:22+00:00",
+    "fetched_at": "2026-12-18T10:30:07.776967+00:00"
+  },
+  {
+    "title": "Task-Specific Dynamic Control Improves Rydberg RF Receivers",
+    "summary": "Researchers demonstrated that switch-and-hold dynamic optical control reduces the delay Cramer-Rao bound in Rydberg radio-frequency receivers.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29171v1",
+    "published_at": "2026-12-17T17:14:46+00:00",
+    "fetched_at": "2026-12-18T10:30:07.776972+00:00"
+  },
+  {
     "title": "Spirit Electronics and ForwardEdge ASIC Partner on Semiconductors",
     "summary": "Spirit Electronics announced a strategic collaboration with ForwardEdge ASIC to expand the domestic semiconductor ecosystem.",
     "category": "Electronics & Semiconductors",
@@ -16,257 +268,5 @@
     "source_url": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
     "published_at": "2026-12-17T15:00:00+00:00",
     "fetched_at": "2026-12-17T17:35:16.096880+00:00"
-  },
-  {
-    "title": "Calibre Uses AI to Accelerate Semiconductor Verification",
-    "summary": "Calibre applies AI to speed up semiconductor verification and manufacturing while maintaining reliability.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/trust-makes-ai-acceleration-possible-in-semiconductor-engineering/",
-    "published_at": "2026-12-17T14:15:00+00:00",
-    "fetched_at": "2026-12-17T17:35:16.096886+00:00"
-  },
-  {
-    "title": "SOLV Energy Deploys AI Robots for Solar Installation",
-    "summary": "SOLV Energy has deployed 200 MW of solar modules using Gritt AI construction robots in the United States.",
-    "category": "Robotics",
-    "source_name": "Renewable Energy World",
-    "source_url": "https://www.renewableenergyworld.com/solar/utility-scale/another-epc-shares-details-of-its-dalliance-with-ai-powered-construction-robots/",
-    "published_at": "2026-12-17T13:43:11+00:00",
-    "fetched_at": "2026-12-17T17:35:16.096890+00:00"
-  },
-  {
-    "title": "ULA Prepares Atlas V Rocket for Starliner Mission",
-    "summary": "ULA has begun preparations on an Atlas V rocket for Boeing's next Starliner astronaut mission to the ISS.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss",
-    "published_at": "2026-12-17T13:00:00+00:00",
-    "fetched_at": "2026-12-17T17:35:16.096894+00:00"
-  },
-  {
-    "title": "Hexagon Updates QUINDOS Metrology Software",
-    "summary": "Hexagon released an update to QUINDOS featuring a CAD revision workflow, gear inspection, and safety visualization tools.",
-    "category": "Computing",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/hexagon-updates-quindos-with-cad-revision-workflow/",
-    "published_at": "2026-12-17T11:39:53+00:00",
-    "fetched_at": "2026-12-17T17:35:16.096898+00:00"
-  },
-  {
-    "title": "Offshore Wind Farms Reshaping the Ocean Floor",
-    "summary": "Offshore wind farms in the North Sea are redistributing up to 1.5 million tons of mud and carbon annually.",
-    "category": "Energy",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
-    "published_at": "2026-12-17T11:24:06+00:00",
-    "fetched_at": "2026-12-17T17:35:28.246665+00:00"
-  },
-  {
-    "title": "Thames Water Plan Promises New Jobs",
-    "summary": "A proposed consortium recapitalising Thames Water plans to create 1,600 direct jobs and 200 apprenticeships annually.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/thames-water-plan-promises-1600-jobs-and-200-apprenticeships-a-year-17-12-2026/",
-    "published_at": "2026-12-17T11:13:42+00:00",
-    "fetched_at": "2026-12-17T17:35:28.246673+00:00"
-  },
-  {
-    "title": "Güntner Introduces All-in-One Fluid Cooling System",
-    "summary": "Güntner previewed a fluid cooler featuring a built-in circulation skid to reduce on-site installation work.",
-    "category": "Mechanical",
-    "source_name": "Power Engineering",
-    "source_url": "https://www.power-eng.com/events/guntner-introduces-all-in-one-fluid-cooling-system-at-powergen-2027/",
-    "published_at": "2026-12-17T11:00:00+00:00",
-    "fetched_at": "2026-12-17T17:35:28.246680+00:00"
-  },
-  {
-    "title": "Micron to Produce LPDDR5X Chips for Apple",
-    "summary": "Micron will manufacture LPDDR5X memory chips for Apple's in-house cellular modems at its Virginia fabrication plant.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/",
-    "published_at": "2026-12-17T10:57:10+00:00",
-    "fetched_at": "2026-12-17T17:35:28.246684+00:00"
-  },
-  {
-    "title": "Transforming Robot Courier Aims for Fee-Free Deliveries",
-    "summary": "A mobility startup is introducing an unconventional delivery robot designed to make last-mile deliveries cheaper.",
-    "category": "Robotics",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/robotics/transforming-robot-courier-hyprlabs-roobot/",
-    "published_at": "2026-12-17T10:04:34+00:00",
-    "fetched_at": "2026-12-17T11:04:18.344791+00:00"
-  },
-  {
-    "title": "Deloitte and AMD Partner for Enterprise AI Adoption",
-    "summary": "Deloitte and AMD have partnered to focus on compute modernization, hybrid cloud optimization, and AI solutions.",
-    "category": "Computing",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/deloitte-and-amd-partner-to-accelerate-enterprise-ai-adoption/",
-    "published_at": "2026-12-17T08:41:30+00:00",
-    "fetched_at": "2026-12-17T11:04:18.344804+00:00"
-  },
-  {
-    "title": "Tracking Semiconductor Genealogy via Unique 2D IDs",
-    "summary": "A 2D ID is used to connect a finished semiconductor device's test results directly to its manufacturing history.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/",
-    "published_at": "2026-12-17T08:06:08+00:00",
-    "fetched_at": "2026-12-17T11:04:18.344809+00:00"
-  },
-  {
-    "title": "Sentaurus II Launches AI-Driven Multi-Scale TCAD Simulation",
-    "summary": "Synopsys combined GPU-accelerated TCAD simulation, AI workflows, and multiscale multiphysics analysis for system design.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems/",
-    "published_at": "2026-12-17T08:01:54+00:00",
-    "fetched_at": "2026-12-17T11:04:18.344812+00:00"
-  },
-  {
-    "title": "Leading-Edge Semiconductor Processes Highlighted for AI Era",
-    "summary": "Articles review groundbreaking advances in sub-2nm devices, optical-electronic integration, and backside power delivery.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/leading-edge-processes-for-the-ai-era/",
-    "published_at": "2026-12-17T08:01:06+00:00",
-    "fetched_at": "2026-12-17T11:04:38.107004+00:00"
-  },
-  {
-    "title": "TCAD and Machine Learning Accelerate SPICE Model Extraction",
-    "summary": "TCAD-aware SPICE model extraction supports pre-silicon PDK development and circuit performance optimization.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/tcad-aware-spice-model-extraction-with-utmost-iv-from-manufacturing-to-surrogate-circuit-modeling/",
-    "published_at": "2026-12-17T08:01:04+00:00",
-    "fetched_at": "2026-12-17T11:04:38.107013+00:00"
-  },
-  {
-    "title": "Mouser and TI Release New AI Data Center eBook",
-    "summary": "The publication explores high-speed networking, 800V power distribution, GaN technology, and liquid cooling.",
-    "category": "Energy",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/mouser-and-ti-release-ai-data-center-ebook/",
-    "published_at": "2026-12-17T07:27:52+00:00",
-    "fetched_at": "2026-12-17T11:04:38.107017+00:00"
-  },
-  {
-    "title": "HS2 Delays Partnering Programme Start Date by Six Months",
-    "summary": "HS2 Ltd pushed back its partnering programme start from October 2027 to April 2028.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/hs2-pushes-partnering-programme-start-date-back-by-six-months-17-12-2026/",
-    "published_at": "2026-12-17T06:30:56+00:00",
-    "fetched_at": "2026-12-17T11:04:38.107021+00:00"
-  },
-  {
-    "title": "Irish VR Platform Launches Safety Inductions for UK Sites",
-    "summary": "A virtual reality platform enables construction workers to complete immersive, site-specific safety inductions in their own language.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/irish-vr-platform-brings-immersive-safety-inductions-to-uk-construction-sites-17-12-2026/",
-    "published_at": "2026-12-17T06:30:24+00:00",
-    "fetched_at": "2026-12-17T11:04:38.107025+00:00"
-  },
-  {
-    "title": "Rothen Group Emphasizes Preventative Maintenance for Canals",
-    "summary": "Recent canal incidents highlight network fragility and the need for increased investment and preventative maintenance.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/recent-canal-incidents-highlights-need-for-preventative-maintenance-says-rothen-group-17-12-2026/",
-    "published_at": "2026-12-17T06:30:13+00:00",
-    "fetched_at": "2026-12-17T11:04:38.107049+00:00"
-  },
-  {
-    "title": "Banks to Fund Two Globalfoundries Fabs in New York",
-    "summary": "Bank of America, JPMorgan, and JBIC are participating in a 21 billion dollar loan to fund two fabs in New York.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/j-p-morgan-bofa-and-jbic-to-fund-two-globalfoundries-fabs-in-new-york-2026-12/",
-    "published_at": "2026-12-17T06:14:20+00:00",
-    "fetched_at": "2026-12-17T11:04:38.107052+00:00"
-  },
-  {
-    "title": "TrendForce Outlines 2027 AI Chip and Server Trends",
-    "summary": "Industry projections cover GPU-ASIC competition, rising liquid cooling penetration, HBM4 deployment, and power architectures.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/trendforces-2027-trends-2026-12/",
-    "published_at": "2026-12-17T06:06:29+00:00",
-    "fetched_at": "2026-12-17T11:04:38.107056+00:00"
-  },
-  {
-    "title": "MIT Researchers Grow Building Membranes from Seaweed",
-    "summary": "MIT Media Lab researchers used robotic electrospinning to turn algae-derived nanofibers into ultralight building membranes.",
-    "category": "Materials",
-    "source_name": "MIT News",
-    "source_url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
-    "published_at": "2026-12-17T05:00:00+00:00",
-    "fetched_at": "2026-12-17T11:04:38.107059+00:00"
-  },
-  {
-    "title": "Maserati Reveals Gull-Winged GT Concept Car",
-    "summary": "Maserati introduced a striking concept car featuring a new powertrain.",
-    "category": "Mechanical",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/automotive/maserati-tridente-gullwing-gt-v8-concept/",
-    "published_at": "2026-12-17T04:46:00+00:00",
-    "fetched_at": "2026-12-17T11:04:38.107062+00:00"
-  },
-  {
-    "title": "Physics Trick Captures Untapped Solar Energy",
-    "summary": "Researchers use magnetic fields and electrical voltages to turn graphene into a material that harvests infrared light.",
-    "category": "Energy",
-    "source_name": "ScienceDaily",
-    "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
-    "published_at": "2026-12-17T04:21:43+00:00",
-    "fetched_at": "2026-12-17T17:35:28.246688+00:00"
-  },
-  {
-    "title": "Norway’s Stad Ship Tunnel Prepares for Excavation",
-    "summary": "Norway's record-breaking Stad Ship Tunnel scheme is moving ahead, with excavation scheduled to begin early in the new year.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/in-depth/after-decades-of-discussions-norways-record-breaking-stad-ship-tunnel-scheme-is-moving-ahead-17-12-2026/",
-    "published_at": "2026-12-17T04:00:54+00:00",
-    "fetched_at": "2026-12-17T11:04:41.092379+00:00"
-  },
-  {
-    "title": "Machine Learning Applied to Crack Detection in Cantilever Beams",
-    "summary": "Researchers demonstrated a machine learning approach using ANSYS finite element data and CNNs to detect and locate cracks in cantilever beams with high accuracy.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/93c3a0fe48260d5698c1708e202cea8d02f0532d",
-    "published_at": "2026-12-17T00:00:00+00:00",
-    "fetched_at": "2026-12-16T05:30:43.646288+00:00"
-  },
-  {
-    "title": "Global Inventory Weighs Earth's Buildings",
-    "summary": "A new global inventory calculates that humanity has piled 436 billion metric tons of material into buildings worldwide.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/engineering/weighed-worlds-buildings-one-country-stood-out/",
-    "published_at": "2026-12-16T23:47:00+00:00",
-    "fetched_at": "2026-12-17T11:04:41.092388+00:00"
-  },
-  {
-    "title": "ESA Seeks Independent Human Crew Transport",
-    "summary": "The European Space Agency has received a political mandate to begin developing independent human crew transport and find new uses for Gateway hardware.",
-    "category": "Aerospace",
-    "source_name": "NASASpaceflight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/esa-imm26/",
-    "published_at": "2026-12-16T23:45:12+00:00",
-    "fetched_at": "2026-12-17T11:04:41.092392+00:00"
-  },
-  {
-    "title": "Agility Robotics Projects 2026 Expenses",
-    "summary": "Agility Robotics expects $183 million in expenses in 2026 alongside negligible revenue after signing eight new customer facility deployments.",
-    "category": "Robotics",
-    "source_name": "The Robot Report",
-    "source_url": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
-    "published_at": "2026-12-16T23:35:43+00:00",
-    "fetched_at": "2026-12-17T11:04:41.092396+00:00"
   }
 ]
