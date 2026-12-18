@@ -1,5 +1,86 @@
 [
   {
+    "title": "Design Quantum Hardware Around Full Error-Correction Cycles",
+    "summary": "Idle qubit errors and slow measurement can erase gate-fidelity gains in quantum systems.",
+    "category": "Computing",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits/",
+    "published_at": "2026-12-18T16:44:45+00:00",
+    "fetched_at": "2026-12-18T17:18:23.962034+00:00"
+  },
+  {
+    "title": "Compact Tiny House Offers Rustic Living on Wheels",
+    "summary": "The Hummingbird tiny house features a ground-floor bedroom, a loft, and rustic cottage-like styling.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/tiny-houses/hummingbird-summit-building-co/",
+    "published_at": "2026-12-18T16:16:51+00:00",
+    "fetched_at": "2026-12-18T17:18:23.962046+00:00"
+  },
+  {
+    "title": "Super Heavy Booster Rolls to Launch Site in Florida",
+    "summary": "SpaceX has moved the megarocket's Super Heavy booster to the launch site ahead of its first Starship liftoff from Florida.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
+    "published_at": "2026-12-18T15:00:00+00:00",
+    "fetched_at": "2026-12-18T17:18:23.962053+00:00"
+  },
+  {
+    "title": "Saturne Expands LPBF Production with Farsoon System",
+    "summary": "The new Farsoon system features a 1.7 m build height to support larger parts development and machining.",
+    "category": "Mechanical",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/saturne-expands-lpbf-production-with-larger-build-volume/",
+    "published_at": "2026-12-18T13:49:12+00:00",
+    "fetched_at": "2026-12-18T17:18:23.962057+00:00"
+  },
+  {
+    "title": "Infrastructure Systems Review Publishes Evidence Base",
+    "summary": "Fifteen case studies on systems thinking for infrastructure have been published on the ICE website.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/ice/infrastructure-systems-review-publishes-evidence-base-ahead-of-final-recommendations-18-12-2026/",
+    "published_at": "2026-12-18T13:13:44+00:00",
+    "fetched_at": "2026-12-18T17:18:23.962061+00:00"
+  },
+  {
+    "title": "Welsh Government Announces New Welsh Flood Forum",
+    "summary": "The Welsh Flood Forum was announced during the 23rd Annual Flooding Conference in Wales.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/ice/new-welsh-flood-forum-announced-at-annual-flooding-conference-18-12-2026/",
+    "published_at": "2026-12-18T13:10:16+00:00",
+    "fetched_at": "2026-12-18T17:18:23.962065+00:00"
+  },
+  {
+    "title": "Mystery Radio Signal Detected Near Nearby Star",
+    "summary": "Astronomers detected a mysterious radio signal from a nearby star system that may indicate a hidden exoplanet.",
+    "category": "Other Engineering",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet",
+    "published_at": "2026-12-18T13:00:00+00:00",
+    "fetched_at": "2026-12-18T17:18:26.549154+00:00"
+  },
+  {
+    "title": "New Speaker Technology Generates Sound Without Moving Parts",
+    "summary": "Researchers developed a speaker technology that manipulates sound waves to produce audio effects without using moving parts.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+    "published_at": "2026-12-18T11:53:27+00:00",
+    "fetched_at": "2026-12-18T17:18:26.549165+00:00"
+  },
+  {
+    "title": "Vinci Construction to Acquire Ohla's Czech Subsidiary",
+    "summary": "France's Vinci Construction is acquiring the Czech Republic subsidiary of Spanish group Ohla to target rail and civil engineering.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Global Construction Review",
+    "source_url": "https://www.globalconstructionreview.com/vinci-acquires-ohlas-czech-arm-targets-rail-and-civil-engineering/",
+    "published_at": "2026-12-18T11:12:00+00:00",
+    "fetched_at": "2026-12-18T17:18:26.549169+00:00"
+  },
+  {
     "title": "Data Center Boom Risks Methane Emissions",
     "summary": "Tech companies racing for AI computing power are relying on engines that could increase methane emissions.",
     "category": "Energy",
@@ -187,86 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.29296v1",
     "published_at": "2026-12-17T18:11:38+00:00",
     "fetched_at": "2026-12-18T10:29:44.638286+00:00"
-  },
-  {
-    "title": "Imitative Autonomous Play Improves Robotic World Model Data Collection",
-    "summary": "Researchers demonstrate that learning an autonomous play policy from limited human teleoperation efficiently generates robot training data with reduced labor.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29261v1",
-    "published_at": "2026-12-17T17:55:10+00:00",
-    "fetched_at": "2026-12-18T10:29:44.638290+00:00"
-  },
-  {
-    "title": "Closed-Loop Post-Training Enhances Flow-Matching Autonomous Driving Policies",
-    "summary": "A scalable closed-loop training infrastructure and new self-distillation methods significantly improve the safety and incident distance of end-to-end driving policies.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29249v1",
-    "published_at": "2026-12-17T17:50:37+00:00",
-    "fetched_at": "2026-12-18T10:29:44.638295+00:00"
-  },
-  {
-    "title": "Phase-Specific Evaluation of Virtual Preparation and Commissioning at Volvo",
-    "summary": "Two industrial case studies at Volvo Cars examine how early integration of virtual preparation and commissioning affects production start and model reuse.",
-    "category": "Mechanical",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29230v1",
-    "published_at": "2026-12-17T17:40:45+00:00",
-    "fetched_at": "2026-12-18T10:29:44.638298+00:00"
-  },
-  {
-    "title": "Ariane 6 Rocket Launching Weather Satellite Today",
-    "summary": "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
-    "published_at": "2026-12-17T17:29:07+00:00",
-    "fetched_at": "2026-12-18T10:30:07.776951+00:00"
-  },
-  {
-    "title": "Tail2Drive Benchmark Targets Long-Tail Driving Scenarios",
-    "summary": "Researchers introduced Tail2Drive, a collaborative closed-loop benchmark designed to test autonomous driving policies on rare, safety-critical situations.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29206v1",
-    "published_at": "2026-12-17T17:27:37+00:00",
-    "fetched_at": "2026-12-18T10:30:07.776961+00:00"
-  },
-  {
-    "title": "DualWM Combines Feature-Space Planning and Video Generation",
-    "summary": "DualWM uses a single diffusion network for both rapid feature-space planning and high-quality video generation in robotics applications.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29191v1",
-    "published_at": "2026-12-17T17:21:22+00:00",
-    "fetched_at": "2026-12-18T10:30:07.776967+00:00"
-  },
-  {
-    "title": "Task-Specific Dynamic Control Improves Rydberg RF Receivers",
-    "summary": "Researchers demonstrated that switch-and-hold dynamic optical control reduces the delay Cramer-Rao bound in Rydberg radio-frequency receivers.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29171v1",
-    "published_at": "2026-12-17T17:14:46+00:00",
-    "fetched_at": "2026-12-18T10:30:07.776972+00:00"
-  },
-  {
-    "title": "Spirit Electronics and ForwardEdge ASIC Partner on Semiconductors",
-    "summary": "Spirit Electronics announced a strategic collaboration with ForwardEdge ASIC to expand the domestic semiconductor ecosystem.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "SpaceNews",
-    "source_url": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
-    "published_at": "2026-12-17T16:00:00+00:00",
-    "fetched_at": "2026-12-17T17:35:16.096817+00:00"
-  },
-  {
-    "title": "De-Risk Electronics Design Through Material Characterization",
-    "summary": "Material characterization helps inform electronics design decisions to ensure reliable performance, durability, and thermal stability.",
-    "category": "Materials",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/de-risk-electronics-design-with-material-characterization/",
-    "published_at": "2026-12-17T15:00:00+00:00",
-    "fetched_at": "2026-12-17T17:35:16.096880+00:00"
   }
 ]
