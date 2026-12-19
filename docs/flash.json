@@ -1,5 +1,14 @@
 [
   {
+    "title": "Agentic AI Framework for Semiconductor Root Cause Analysis",
+    "summary": "Researchers from Google and Micron published a paper on using a multi-agent prover-verifier framework for root cause analysis in semiconductor manufacturing.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
+    "published_at": "2026-12-18T23:20:02+00:00",
+    "fetched_at": "2026-12-19T09:51:14.526052+00:00"
+  },
+  {
     "title": "Design Quantum Hardware Around Full Error-Correction Cycles",
     "summary": "Idle qubit errors and slow measurement can erase gate-fidelity gains in quantum systems.",
     "category": "Computing",
@@ -259,14 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.29310v1",
     "published_at": "2026-12-17T18:17:18+00:00",
     "fetched_at": "2026-12-18T10:29:44.638283+00:00"
-  },
-  {
-    "title": "Executable Contracts and Version Selection Govern AI Agent Capability",
-    "summary": "The TENET framework uses executable contracts and cryptographic hashes to prevent capability loss during artificial intelligence agent handovers.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29296v1",
-    "published_at": "2026-12-17T18:11:38+00:00",
-    "fetched_at": "2026-12-18T10:29:44.638286+00:00"
   }
 ]
