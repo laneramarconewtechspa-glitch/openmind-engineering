@@ -1,5 +1,14 @@
 [
   {
+    "title": "SpaceX Prepares for Starship Flight 16 Test",
+    "summary": "SpaceX is monitoring the weather to launch its Starship Flight 16 test flight featuring double landings.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
+    "published_at": "2026-12-19T15:41:30+00:00",
+    "fetched_at": "2026-12-20T16:34:28.577530+00:00"
+  },
+  {
     "title": "Agentic AI Framework for Semiconductor Root Cause Analysis",
     "summary": "Researchers from Google and Micron published a paper on using a multi-agent prover-verifier framework for root cause analysis in semiconductor manufacturing.",
     "category": "Electronics & Semiconductors",
@@ -259,14 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.29347v1",
     "published_at": "2026-12-17T18:37:18+00:00",
     "fetched_at": "2026-12-18T10:29:44.638278+00:00"
-  },
-  {
-    "title": "Calculus for Gaussian Mixtures Yields Global Bounds for Witsenhausen's Counterexample",
-    "summary": "A new variational framework based on Gaussian mixtures derives strict lower bounds and evaluates optimal policies for Witsenhausen's counterexample.",
-    "category": "Other Engineering",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29310v1",
-    "published_at": "2026-12-17T18:17:18+00:00",
-    "fetched_at": "2026-12-18T10:29:44.638283+00:00"
   }
 ]
