@@ -1,5 +1,14 @@
 [
   {
+    "title": "Five Levels of Agentic AI Autonomy",
+    "summary": "An eBook examines the requirements for advancing engineering AI past Level 3 autonomy.",
+    "category": "Computing",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/five-levels-of-agentic-ai-autonomy/",
+    "published_at": "2026-12-21T08:04:59+00:00",
+    "fetched_at": "2026-12-21T11:27:06.028704+00:00"
+  },
+  {
     "title": "SpaceX Prepares for Starship Flight 16 Test",
     "summary": "SpaceX is monitoring the weather to launch its Starship Flight 16 test flight featuring double landings.",
     "category": "Aerospace",
@@ -88,185 +97,5 @@
     "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
     "published_at": "2026-12-18T11:53:27+00:00",
     "fetched_at": "2026-12-18T17:18:26.549165+00:00"
-  },
-  {
-    "title": "Vinci Construction to Acquire Ohla's Czech Subsidiary",
-    "summary": "France's Vinci Construction is acquiring the Czech Republic subsidiary of Spanish group Ohla to target rail and civil engineering.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Global Construction Review",
-    "source_url": "https://www.globalconstructionreview.com/vinci-acquires-ohlas-czech-arm-targets-rail-and-civil-engineering/",
-    "published_at": "2026-12-18T11:12:00+00:00",
-    "fetched_at": "2026-12-18T17:18:26.549169+00:00"
-  },
-  {
-    "title": "Data Center Boom Risks Methane Emissions",
-    "summary": "Tech companies racing for AI computing power are relying on engines that could increase methane emissions.",
-    "category": "Energy",
-    "source_name": "MIT Technology Review",
-    "source_url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
-    "published_at": "2026-12-18T10:00:00+00:00",
-    "fetched_at": "2026-12-18T10:29:37.422435+00:00"
-  },
-  {
-    "title": "Emerson and SOCAR Partner in Energy Sector",
-    "summary": "Emerson and SOCAR signed an agreement to explore automation, digital twins, and emissions reduction in Azerbaijan.",
-    "category": "Energy",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/emerson-and-socar-sign-strategic-cooperation-agreement/",
-    "published_at": "2026-12-18T09:42:56+00:00",
-    "fetched_at": "2026-12-18T10:29:37.422448+00:00"
-  },
-  {
-    "title": "Warwick Council Awards £12M Civils Contract",
-    "summary": "Warwick District Council awarded a £12M minor civil engineering contract to Allworks Construction.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/warwick-district-council-awards-12m-minor-civils-engineering-contract-18-12-2026/",
-    "published_at": "2026-12-18T08:59:09+00:00",
-    "fetched_at": "2026-12-18T10:29:37.422457+00:00"
-  },
-  {
-    "title": "DRAM Spot Prices Continue to Decline",
-    "summary": "DRAM spot prices continue to fall as overall market demand shows no improvement and buying support remains absent.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/dram-spot-price-falling-2026-12/",
-    "published_at": "2026-12-18T06:15:55+00:00",
-    "fetched_at": "2026-12-18T10:29:37.422461+00:00"
-  },
-  {
-    "title": "Datacentre Building Boom Projected Through 2027",
-    "summary": "Manufacturer revenues for datacentre physical infrastructure grew 39% year-over-year driven by high demand for AI capacity.",
-    "category": "Computing",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/",
-    "published_at": "2026-12-18T06:12:09+00:00",
-    "fetched_at": "2026-12-18T10:29:37.422466+00:00"
-  },
-  {
-    "title": "New Artificial Muscles Give Robots Human Touch",
-    "summary": "Scientists developed artificial muscles that can sense and regulate contractions to enable delicate robot movements.",
-    "category": "Robotics",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
-    "published_at": "2026-12-18T04:18:00+00:00",
-    "fetched_at": "2026-12-18T10:29:37.422470+00:00"
-  },
-  {
-    "title": "NASA Targets Jan. 19 for Starliner Launch",
-    "summary": "NASA announced it is targeting Jan. 19 for the uncrewed flight of Boeing's Starliner spacecraft to the International Space Station.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
-    "published_at": "2026-12-18T00:04:09+00:00",
-    "fetched_at": "2026-12-18T10:29:40.927895+00:00"
-  },
-  {
-    "title": "GIS Software Developed for Spatial Planning in Lampung",
-    "summary": "Researchers engineered an integrated web and mobile GIS platform to foster citizen participation in regional spatial planning and governance.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/16f9489ede5388c9bbb272aa2061cd1bda7639f8",
-    "published_at": "2026-12-18T00:00:00+00:00",
-    "fetched_at": "2026-12-18T10:29:40.927905+00:00"
-  },
-  {
-    "title": "Ariane 6 Launch Scrubbed for Weather Satellite",
-    "summary": "Arianespace scrubbed the planned launch of the Ariane 6 rocket carrying the MetOp-SGB1 weather satellite.",
-    "category": "Aerospace",
-    "source_name": "NASASpaceflight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
-    "published_at": "2026-12-17T22:29:45+00:00",
-    "fetched_at": "2026-12-18T10:29:40.927910+00:00"
-  },
-  {
-    "title": "MIT Gene Therapy Shows Promise for Phelan-McDermid Syndrome",
-    "summary": "New preclinical findings pave the way for clinical testing of a potential gene therapy treatment for Phelan-McDermid syndrome.",
-    "category": "Biomedical",
-    "source_name": "MIT News",
-    "source_url": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
-    "published_at": "2026-12-17T21:55:00+00:00",
-    "fetched_at": "2026-12-18T10:29:40.927915+00:00"
-  },
-  {
-    "title": "Gang Chen Delivers Dresselhaus Lecture on Thermal Materials",
-    "summary": "MIT mechanical engineering professor Gang Chen delivered the 2026 Dresselhaus Lecture focusing on thermal materials research.",
-    "category": "Materials",
-    "source_name": "MIT News",
-    "source_url": "https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217",
-    "published_at": "2026-12-17T21:40:00+00:00",
-    "fetched_at": "2026-12-18T10:29:40.927919+00:00"
-  },
-  {
-    "title": "Concise Training Notes Help Adapt AI Models to Small Devices",
-    "summary": "A new method helps AI models summarize their calculation notes during training, saving memory on hardware with limited computing power.",
-    "category": "Computing",
-    "source_name": "MIT News",
-    "source_url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-    "published_at": "2026-12-17T21:00:00+00:00",
-    "fetched_at": "2026-12-18T10:29:40.927923+00:00"
-  },
-  {
-    "title": "Hybrid Analytic Differentiability Introduced for Physics Simulation",
-    "summary": "Researchers developed a method combining implicit differentiation and custom analytic derivatives to compute gradients for MuJoCo physics simulations.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29429v1",
-    "published_at": "2026-12-17T18:58:36+00:00",
-    "fetched_at": "2026-12-18T10:29:40.927927+00:00"
-  },
-  {
-    "title": "FOCUS Framework Improves Robot Imitation Learning via Observability",
-    "summary": "An information-theoretic framework called FOCUS curates robot demonstration data by quantifying observability, improving policy success rates.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29411v1",
-    "published_at": "2026-12-17T18:56:28+00:00",
-    "fetched_at": "2026-12-18T10:29:40.927931+00:00"
-  },
-  {
-    "title": "Directional Forgetting Control Improves Robot Manipulator Adaptation",
-    "summary": "A nonlinear adaptive controller with directional forgetting improves parameter estimation and tracking performance in robot manipulators with time-varying parameters.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29392v1",
-    "published_at": "2026-12-17T18:50:52+00:00",
-    "fetched_at": "2026-12-18T10:29:40.927935+00:00"
-  },
-  {
-    "title": "DangerWorld Model Generates Unsafe Driving Scenarios for Policy Safety",
-    "summary": "DangerWorld is a controllable safety-critical world model that generates both safe and unsafe driving futures to evaluate and improve autonomous driving policies.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29367v1",
-    "published_at": "2026-12-17T18:44:06+00:00",
-    "fetched_at": "2026-12-18T10:29:44.638259+00:00"
-  },
-  {
-    "title": "Verifying Neural Network Control Systems via Constrained Zonotopes",
-    "summary": "Researchers developed an optimization-based approach for verifying forward invariance of discrete-time linear plants controlled by ReLU feedforward neural networks.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29361v1",
-    "published_at": "2026-12-17T18:41:34+00:00",
-    "fetched_at": "2026-12-18T10:29:44.638269+00:00"
-  },
-  {
-    "title": "3D Printing Materials and Processes Shift Additive Manufacturing to Footwear",
-    "summary": "Step changes in 3D printing materials and processes are driving a significant industry shift toward footwear manufacturing.",
-    "category": "Materials",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/the-future-of-additive-manufacturing-is-footwear/",
-    "published_at": "2026-12-17T18:40:31+00:00",
-    "fetched_at": "2026-12-18T10:29:44.638274+00:00"
-  },
-  {
-    "title": "Blind Identification of Systematic Linear Block Codes for Cognitive Radio",
-    "summary": "A rank-based framework enables blind identification of systematic linear block codes over finite fields without prior knowledge of transmitter parameters.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29347v1",
-    "published_at": "2026-12-17T18:37:18+00:00",
-    "fetched_at": "2026-12-18T10:29:44.638278+00:00"
   }
 ]
