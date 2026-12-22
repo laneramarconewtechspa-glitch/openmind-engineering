@@ -1,5 +1,14 @@
 [
   {
+    "title": "Quantum Computing Needs Software Engineering for Business Value",
+    "summary": "Quantum computing is progressing toward enterprise value, but it requires quantum software engineering to successfully bridge the gap.",
+    "category": "Computing",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/the-missing-layer-between-quantum-computers-and-real-business-value/",
+    "published_at": "2026-12-22T14:00:00+00:00",
+    "fetched_at": "2026-12-22T18:38:59.734708+00:00"
+  },
+  {
     "title": "Construction Law Committee Urges Clarity on Retention Ban",
     "summary": "The City of London Law Society warned that the proposed retention ban could increase costs and financial risks.",
     "category": "Civil & Infrastructure",
@@ -259,14 +268,5 @@
     "source_url": "https://semiengineering.com/five-levels-of-agentic-ai-autonomy/",
     "published_at": "2026-12-21T08:04:59+00:00",
     "fetched_at": "2026-12-21T11:27:06.028704+00:00"
-  },
-  {
-    "title": "SpaceX Prepares for Starship Flight 16 Test",
-    "summary": "SpaceX is monitoring the weather to launch its Starship Flight 16 test flight featuring double landings.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
-    "published_at": "2026-12-19T15:41:30+00:00",
-    "fetched_at": "2026-12-20T16:34:28.577530+00:00"
   }
 ]
