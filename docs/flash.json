@@ -1,5 +1,113 @@
 [
   {
+    "title": "Construction Law Committee Urges Clarity on Retention Ban",
+    "summary": "The City of London Law Society warned that the proposed retention ban could increase costs and financial risks.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/law-society-urges-government-to-clarify-construction-retention-ban-ahead-of-commons-debate-22-12-2026/",
+    "published_at": "2026-12-22T09:31:32+00:00",
+    "fetched_at": "2026-12-22T11:05:25.922915+00:00"
+  },
+  {
+    "title": "Rochester Extends Lifecycle Support for Select TI DSPs",
+    "summary": "The TLS360 program provides authorized supply and traceability to reduce obsolescence risks for Texas Instruments processors.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/rochester-extends-support-for-select-ti-tms320-dsps/",
+    "published_at": "2026-12-22T09:23:00+00:00",
+    "fetched_at": "2026-12-22T11:05:25.922928+00:00"
+  },
+  {
+    "title": "UK Government Seeks Suppliers for £2bn Heat Network Framework",
+    "summary": "The Government Commercial Agency published a notice to enable public sector buildings to connect to existing heat networks.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/government-seeks-suppliers-for-2bn-heat-network-framework-22-12-2026/",
+    "published_at": "2026-12-22T08:48:20+00:00",
+    "fetched_at": "2026-12-22T11:05:25.922935+00:00"
+  },
+  {
+    "title": "TSMC Unveils 1.4nm A14 Process Targeted for 2028",
+    "summary": "TSMC announced its 1.4nm A14 semiconductor process featuring a sub-0.017 square micrometer SRAM cell and targeted for 2028 production.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/tsmc-unveils-1-4nm-a14-process-2026-12/",
+    "published_at": "2026-12-22T06:15:47+00:00",
+    "fetched_at": "2026-12-22T11:05:25.922940+00:00"
+  },
+  {
+    "title": "MIT Researchers Develop Stretchable Electronic Medical Devices",
+    "summary": "Professor Canan Dagdeviren designs stretchable electronics that conform to the body to deliver treatments and diagnose diseases.",
+    "category": "Biomedical",
+    "source_name": "MIT News",
+    "source_url": "https://news.mit.edu/2026/canan-dagdeviren-creates-flexible-electronic-devices-to-save-lives-1222",
+    "published_at": "2026-12-22T05:00:00+00:00",
+    "fetched_at": "2026-12-22T11:05:25.922944+00:00"
+  },
+  {
+    "title": "NASA Working to Fix Faulty External ISS Cooling Unit",
+    "summary": "An external cooling system on the International Space Station shut down unexpectedly, but astronauts remain safe.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
+    "published_at": "2026-12-22T02:49:33+00:00",
+    "fetched_at": "2026-12-22T11:05:25.922949+00:00"
+  },
+  {
+    "title": "Table Salt and Metals Proposed for Greener Power Grid",
+    "summary": "Researchers suggest table salt combined with iron, zinc, and heat could aid in developing a greener power grid.",
+    "category": "Energy",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/technology/table-salt-greener-grid/",
+    "published_at": "2026-12-22T02:03:00+00:00",
+    "fetched_at": "2026-12-22T11:05:29.528827+00:00"
+  },
+  {
+    "title": "U.S.-Canada Semiconductor Corridor Expands Despite Trade Friction",
+    "summary": "Thirteen new signatories have joined the Northeast Semiconductor Manufacturing Corridor, bringing its total to 27 organizations.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/",
+    "published_at": "2026-12-21T23:00:00+00:00",
+    "fetched_at": "2026-12-22T11:05:29.528838+00:00"
+  },
+  {
+    "title": "Driving-LRM Converts Video into 3D Representations for Driving Simulation",
+    "summary": "A new 4D large reconstruction model uses a Spatio-Temporal BEV decoder to turn real-world video into consistent 3D representations.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35513v1",
+    "published_at": "2026-12-21T18:59:01+00:00",
+    "fetched_at": "2026-12-22T11:05:29.528842+00:00"
+  },
+  {
+    "title": "Adaptability-Aware TAMP Improves Execution Under Uncertainty",
+    "summary": "A new task and motion planning formulation uses parallel Monte Carlo rollouts to improve reliable execution under uncertainty.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35510v1",
+    "published_at": "2026-12-21T18:58:46+00:00",
+    "fetched_at": "2026-12-22T11:05:29.528846+00:00"
+  },
+  {
+    "title": "Study Compares Carrier-Frequency Tuning and Antenna Placement",
+    "summary": "Researchers investigated whether carrier-frequency tuning can replace optimal antenna placement in single-user pinching-antenna systems.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35503v1",
+    "published_at": "2026-12-21T18:57:34+00:00",
+    "fetched_at": "2026-12-22T11:05:29.528850+00:00"
+  },
+  {
+    "title": "Learning H-Matrix Operators for Spatially-Varying Deconvolution",
+    "summary": "A compressed hierarchical matrix representation allows efficient modeling of spatially-varying imaging operators directly from data.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35469v1",
+    "published_at": "2026-12-21T18:48:15+00:00",
+    "fetched_at": "2026-12-22T11:05:29.528854+00:00"
+  },
+  {
     "title": "MIT Study Explores Energy-Reliability Tradeoffs in Ultra-Low-Voltage CMOS",
     "summary": "MIT researchers published a paper developing a physical theory of energy-reliability tradeoffs for ultra-low-voltage CMOS processors handling AI inference.",
     "category": "Electronics & Semiconductors",
@@ -7,6 +115,132 @@
     "source_url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/",
     "published_at": "2026-12-21T18:37:33+00:00",
     "fetched_at": "2026-12-21T20:43:28.224579+00:00"
+  },
+  {
+    "title": "Variational Inference Framework Quantifies Uncertainty in Physics-Constrained ML",
+    "summary": "A new variational inference framework simultaneously estimates parameters and quantifies uncertainty in physics-constrained machine learning models.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35431v1",
+    "published_at": "2026-12-21T18:33:52+00:00",
+    "fetched_at": "2026-12-22T11:05:29.528857+00:00"
+  },
+  {
+    "title": "Few-Shot Calibration Framework Uses Shared Response Models for Tactile Sensors",
+    "summary": "A new calibration approach separates shared response modeling from local output calibration to improve soft tactile sensor force estimation.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35391v1",
+    "published_at": "2026-12-21T18:14:35+00:00",
+    "fetched_at": "2026-12-22T11:05:29.528861+00:00"
+  },
+  {
+    "title": "Study Examines Universal Design Principles for Delivery Robots",
+    "summary": "Researchers conducted focus groups with participants of diverse abilities to explore universal design principles for last-mile delivery robots.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35364v1",
+    "published_at": "2026-12-21T18:00:37+00:00",
+    "fetched_at": "2026-12-22T11:05:29.528864+00:00"
+  },
+  {
+    "title": "Trilemma Identified in Learned Hamilton-Jacobi Safety Values",
+    "summary": "A new analysis reveals that learned safety values face a trilemma between soundness, depth, and a stationary contractive backup.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35355v1",
+    "published_at": "2026-12-21T17:58:38+00:00",
+    "fetched_at": "2026-12-22T11:05:29.528868+00:00"
+  },
+  {
+    "title": "RoboVIF Benchmark for Visual Instruction Following",
+    "summary": "Researchers introduced RoboVIF, a benchmark covering 22 robotic manipulation task families with over 10 million distinct missions to evaluate visual instruction following.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35352v1",
+    "published_at": "2026-12-21T17:58:04+00:00",
+    "fetched_at": "2026-12-22T11:05:38.646867+00:00"
+  },
+  {
+    "title": "MoMaInf Simulation Platform for Embodied Agents",
+    "summary": "MoMaInf is a new platform for building and running standardized simulation sandboxes, generating interactive scenes, and transferring demonstrated skills across layouts for embodied agents.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35350v1",
+    "published_at": "2026-12-21T17:56:03+00:00",
+    "fetched_at": "2026-12-22T11:05:38.646877+00:00"
+  },
+  {
+    "title": "Agentic AI System Identification Benchmark Study",
+    "summary": "A study evaluated the Autonomous System Identification Agent across ten benchmark problems, showing its ability to propose heterogeneous nonlinear models with competitive performance.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35346v1",
+    "published_at": "2026-12-21T17:55:06+00:00",
+    "fetched_at": "2026-12-22T11:05:38.646882+00:00"
+  },
+  {
+    "title": "Cognitive Agentic Digital Twins Architecture",
+    "summary": "This paper introduces the Cognitive Agentic Digital Twin to translate AI and machine learning capabilities into a governed microservice-based architecture for actionable autonomy.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35342v1",
+    "published_at": "2026-12-21T17:54:07+00:00",
+    "fetched_at": "2026-12-22T11:05:38.646885+00:00"
+  },
+  {
+    "title": "Inverse Simulation Calibration for mm-Wave MIMO-SAR",
+    "summary": "An inverse simulation framework jointly estimates calibration target poses, system phase offsets, and phase centers, improving focused signal on metallic objects by 3.4 dB.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35312v1",
+    "published_at": "2026-12-21T17:38:09+00:00",
+    "fetched_at": "2026-12-22T11:05:38.646889+00:00"
+  },
+  {
+    "title": "RoaDSaVe Robust Lane Detection Method",
+    "summary": "RoaDSaVe is a new lane detection method combining scene awareness, physical inference, and validity effectiveness to maintain performance in complex driving situations.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35290v1",
+    "published_at": "2026-12-21T17:29:15+00:00",
+    "fetched_at": "2026-12-22T11:05:38.646893+00:00"
+  },
+  {
+    "title": "Autonomous Agentic Learning from Demonstrations",
+    "summary": "Researchers proposed AALS-1T, enabling agentic manipulation policies to learn and refine missing skills from a single teleoperation demonstration using simulation practice and curriculum learning.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35284v1",
+    "published_at": "2026-12-21T17:25:56+00:00",
+    "fetched_at": "2026-12-22T11:05:38.646896+00:00"
+  },
+  {
+    "title": "RoboNemesis Active Testing System for Robotics",
+    "summary": "RoboNemesis is an active testing system that uses a coding agent and an independent solver to generate valid failing instances and expose hidden physical assumptions in robot programs.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35259v1",
+    "published_at": "2026-12-21T17:17:53+00:00",
+    "fetched_at": "2026-12-22T11:05:38.646899+00:00"
+  },
+  {
+    "title": "Motion-Driven Humanoid Goalkeeping System",
+    "summary": "A new goalkeeping system for the Booster K1 humanoid uses LiDAR tracking and reinforcement learning to execute dynamic diving saves and whole-body recoveries.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35238v1",
+    "published_at": "2026-12-21T17:10:37+00:00",
+    "fetched_at": "2026-12-22T11:05:38.646903+00:00"
+  },
+  {
+    "title": "AsyncRUA Asynchronous Framework for Vision-Language Models",
+    "summary": "AsyncRUA introduces an asynchronous framework for native robot-use agents utilizing speculative forecasting, command correction, and motion blending to improve motion continuity and smoothness.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35234v1",
+    "published_at": "2026-12-21T17:07:21+00:00",
+    "fetched_at": "2026-12-22T11:05:38.646906+00:00"
   },
   {
     "title": "U.S. Manufacturing Revenue Projected to Grow 4.7% in 2027",
@@ -34,14 +268,5 @@
     "source_url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
     "published_at": "2026-12-19T15:41:30+00:00",
     "fetched_at": "2026-12-20T16:34:28.577530+00:00"
-  },
-  {
-    "title": "Agentic AI Framework for Semiconductor Root Cause Analysis",
-    "summary": "Researchers from Google and Micron published a paper on using a multi-agent prover-verifier framework for root cause analysis in semiconductor manufacturing.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
-    "published_at": "2026-12-18T23:20:02+00:00",
-    "fetched_at": "2026-12-19T09:51:14.526052+00:00"
   }
 ]
