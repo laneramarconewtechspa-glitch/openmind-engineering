@@ -1,5 +1,32 @@
 [
   {
+    "title": "Telink TL753X and Bluetooth HDT Break 2Mbps Rate Ceiling",
+    "summary": "New Bluetooth technology and the Telink TL753X bypass the traditional 2 Mbps physical layer rate cap for demanding applications.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/",
+    "published_at": "2026-12-23T15:13:55+00:00",
+    "fetched_at": "2026-12-23T18:32:42.003828+00:00"
+  },
+  {
+    "title": "Canada's FABrIC Funding Drives Semiconductor Production",
+    "summary": "Canadian semiconductor companies are utilizing federal funding to reduce edge power consumption and advance nanoscale fabrication.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
+    "published_at": "2026-12-23T13:00:00+00:00",
+    "fetched_at": "2026-12-23T18:32:42.003841+00:00"
+  },
+  {
+    "title": "Mistos Uses AI to Accelerate Power Project Engineering",
+    "summary": "Mistos applies artificial intelligence to catch design errors prior to construction and maintain power project schedules.",
+    "category": "Energy",
+    "source_name": "Power Engineering",
+    "source_url": "https://www.power-eng.com/events/design-changes-in-days-not-months-mistos-talks-ai-assisted-engineering-ahead-of-powergen/",
+    "published_at": "2026-12-23T11:00:00+00:00",
+    "fetched_at": "2026-12-23T18:32:42.003846+00:00"
+  },
+  {
     "title": "Bluebeam Revu Adds Arabic Markup Support",
     "summary": "An update to Bluebeam Revu corrects disconnected letters and word order in PDF comments at no additional cost.",
     "category": "Computing",
@@ -241,32 +268,5 @@
     "source_url": "https://newatlas.com/technology/table-salt-greener-grid/",
     "published_at": "2026-12-22T02:03:00+00:00",
     "fetched_at": "2026-12-22T11:05:29.528827+00:00"
-  },
-  {
-    "title": "U.S.-Canada Semiconductor Corridor Expands Despite Trade Friction",
-    "summary": "Thirteen new signatories have joined the Northeast Semiconductor Manufacturing Corridor, bringing its total to 27 organizations.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/",
-    "published_at": "2026-12-21T23:00:00+00:00",
-    "fetched_at": "2026-12-22T11:05:29.528838+00:00"
-  },
-  {
-    "title": "Driving-LRM Converts Video into 3D Representations for Driving Simulation",
-    "summary": "A new 4D large reconstruction model uses a Spatio-Temporal BEV decoder to turn real-world video into consistent 3D representations.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35513v1",
-    "published_at": "2026-12-21T18:59:01+00:00",
-    "fetched_at": "2026-12-22T11:05:29.528842+00:00"
-  },
-  {
-    "title": "Adaptability-Aware TAMP Improves Execution Under Uncertainty",
-    "summary": "A new task and motion planning formulation uses parallel Monte Carlo rollouts to improve reliable execution under uncertainty.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35510v1",
-    "published_at": "2026-12-21T18:58:46+00:00",
-    "fetched_at": "2026-12-22T11:05:29.528846+00:00"
   }
 ]
