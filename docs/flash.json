@@ -1,5 +1,176 @@
 [
   {
+    "title": "Bluebeam Revu Adds Arabic Markup Support",
+    "summary": "An update to Bluebeam Revu corrects disconnected letters and word order in PDF comments at no additional cost.",
+    "category": "Computing",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/bluebeam-revu-adds-arabic-markup-support/",
+    "published_at": "2026-12-23T09:54:36+00:00",
+    "fetched_at": "2026-12-23T11:17:47.280338+00:00"
+  },
+  {
+    "title": "Mitsubishi Electric Warns of AI Cyber Attacks on UK Infrastructure",
+    "summary": "Mitsubishi Electric warns that artificial intelligence increases the risk of cyber attacks against UK critical infrastructure.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/ai-attacks-expected-to-heighten-risks-to-uk-infrastructure-mitsubishi-electric-warns-23-12-2026/",
+    "published_at": "2026-12-23T09:13:22+00:00",
+    "fetched_at": "2026-12-23T11:17:47.280350+00:00"
+  },
+  {
+    "title": "UK Government Halts Next Phase of Grid Connection Offers",
+    "summary": "Energy network operators have been told to stop issuing new electricity grid connection offers while the queue process is redesigned.",
+    "category": "Energy",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/government-halts-next-phase-of-grid-connection-offers-in-bid-to-overhaul-queue-23-12-2026/",
+    "published_at": "2026-12-23T09:05:58+00:00",
+    "fetched_at": "2026-12-23T11:17:47.280354+00:00"
+  },
+  {
+    "title": "Iron Age and Roman Water Wells Found in Hampshire",
+    "summary": "Archaeologists uncovered five wooden water wells during preparations for a £100M pipeline project in Hampshire.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/iron-age-and-roman-water-wells-uncovered-during-100m-hampshire-pipeline-project-23-12-2026/",
+    "published_at": "2026-12-23T06:30:29+00:00",
+    "fetched_at": "2026-12-23T11:17:47.280361+00:00"
+  },
+  {
+    "title": "Scientists Discover Time Crystals Can Communicate",
+    "summary": "Researchers discovered that time crystals can share their rhythm with neighboring crystals, potentially advancing clocks and signal generators.",
+    "category": "Materials",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/physics/time-crystals-can-talk-to-one-another-scientists-discover/",
+    "published_at": "2026-12-23T06:13:20+00:00",
+    "fetched_at": "2026-12-23T11:17:47.280365+00:00"
+  },
+  {
+    "title": "Japan to Launch Satellite to Monitor Killer Satellites",
+    "summary": "Japan plans to launch a space domain awareness satellite next February to conduct surveillance on other satellites.",
+    "category": "Aerospace",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/",
+    "published_at": "2026-12-23T06:08:35+00:00",
+    "fetched_at": "2026-12-23T11:17:47.280369+00:00"
+  },
+  {
+    "title": "NASA Consults Apollo Director Gene Kranz for Moon Base",
+    "summary": "NASA welcomed back legendary Apollo flight director Gene Kranz for a discussion about command and control with a focus on the moon.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control",
+    "published_at": "2026-12-22T19:00:00+00:00",
+    "fetched_at": "2026-12-23T11:17:50.876157+00:00"
+  },
+  {
+    "title": "Action-Transport RoPE Improves Generative Robot Policies",
+    "summary": "Researchers propose Action-Transport RoPE, a positional encoding method that improves success rates and zero-shot robustness for generative robot policies.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.37738v1",
+    "published_at": "2026-12-22T18:58:10+00:00",
+    "fetched_at": "2026-12-23T11:17:50.876167+00:00"
+  },
+  {
+    "title": "Decentralized Multi-Agent Policy Learning for Contact-Rich Tasks",
+    "summary": "A shared latent action space approach improves coordination and success rates for decentralized multi-agent reinforcement learning in contact-rich embodied interactions.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.37736v1",
+    "published_at": "2026-12-22T18:58:03+00:00",
+    "fetched_at": "2026-12-23T11:17:50.876171+00:00"
+  },
+  {
+    "title": "Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy",
+    "summary": "Researchers developed and evaluated an ex vivo porcine uterine model for hysteroscopic myomectomy, finding it useful for surgical training and device evaluation.",
+    "category": "Biomedical",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.37721v1",
+    "published_at": "2026-12-22T18:55:08+00:00",
+    "fetched_at": "2026-12-23T11:17:50.876175+00:00"
+  },
+  {
+    "title": "Learning Joint Transmitter Placement Directly from City Maps",
+    "summary": "Neural networks can place interacting transmitters near-optimally directly from city maps with minimal propagation model evaluations.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.37681v1",
+    "published_at": "2026-12-22T18:38:49+00:00",
+    "fetched_at": "2026-12-23T11:17:50.876179+00:00"
+  },
+  {
+    "title": "Body-of-Thought Framework for Humanoid Coding Agents",
+    "summary": "Body-of-Thought integrates a benchmark and deployment framework to examine how coding agents handle whole-body physical reasoning and robotic manipulation.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.37604v1",
+    "published_at": "2026-12-22T18:00:12+00:00",
+    "fetched_at": "2026-12-23T11:17:50.876183+00:00"
+  },
+  {
+    "title": "Disturbance Intelligence Framework for Fixed-Wing Aircraft",
+    "summary": "A new disturbance intelligence framework allows fixed-wing aircraft controllers to compensate only for harmful disturbances while exploiting beneficial winds.",
+    "category": "Aerospace",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.37564v1",
+    "published_at": "2026-12-22T17:39:35+00:00",
+    "fetched_at": "2026-12-23T11:17:50.876186+00:00"
+  },
+  {
+    "title": "Long Horizon Goal Reaching Using Diffusion and World Models",
+    "summary": "Combining a diffusion planner with a frozen world model enables robotic agents to successfully reach distant goals and recover from perturbations.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.37544v1",
+    "published_at": "2026-12-22T17:32:13+00:00",
+    "fetched_at": "2026-12-23T11:17:50.876189+00:00"
+  },
+  {
+    "title": "Survey on Whole-Body Coordination in Mobile Manipulation",
+    "summary": "A new survey analyzes whole-body coordination in mobile manipulation across wheeled, legged, and hybrid robots.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.37522v1",
+    "published_at": "2026-12-22T17:21:49+00:00",
+    "fetched_at": "2026-12-23T11:17:50.876192+00:00"
+  },
+  {
+    "title": "LoGiC Improves Overfitted Image Compression",
+    "summary": "Researchers proposed LoGiC, a long-range gradient context method that reduces the rate of Cool-Chic 5.0 in overfitted image codecs.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.37518v1",
+    "published_at": "2026-12-22T17:19:29+00:00",
+    "fetched_at": "2026-12-23T11:17:53.533312+00:00"
+  },
+  {
+    "title": "One-Bit Modulo Architecture for Signal Reconstruction",
+    "summary": "A new one-bit modulo fold-flag architecture enables band-limited signal reconstruction with a single forward pass.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.37491v1",
+    "published_at": "2026-12-22T17:08:08+00:00",
+    "fetched_at": "2026-12-23T11:17:53.533322+00:00"
+  },
+  {
+    "title": "MUDrive Dataset for Off-Road Autonomy",
+    "summary": "MUDrive is a large-scale synthetic multimodal dataset generated in Unity3D for off-road autonomous driving research.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.37446v1",
+    "published_at": "2026-12-22T16:43:53+00:00",
+    "fetched_at": "2026-12-23T11:17:53.533326+00:00"
+  },
+  {
+    "title": "Handover-Aware KV Auction for Vehicular Edge LLMs",
+    "summary": "A proposed handover-aware KV auction learns allocation and payment rules for key-value cache trading in vehicular edge LLM services.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.37445v1",
+    "published_at": "2026-12-22T16:43:14+00:00",
+    "fetched_at": "2026-12-23T11:17:53.533330+00:00"
+  },
+  {
     "title": "Quantum Computing Needs Software Engineering for Business Value",
     "summary": "Quantum computing is progressing toward enterprise value, but it requires quantum software engineering to successfully bridge the gap.",
     "category": "Computing",
@@ -97,176 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.35510v1",
     "published_at": "2026-12-21T18:58:46+00:00",
     "fetched_at": "2026-12-22T11:05:29.528846+00:00"
-  },
-  {
-    "title": "Study Compares Carrier-Frequency Tuning and Antenna Placement",
-    "summary": "Researchers investigated whether carrier-frequency tuning can replace optimal antenna placement in single-user pinching-antenna systems.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35503v1",
-    "published_at": "2026-12-21T18:57:34+00:00",
-    "fetched_at": "2026-12-22T11:05:29.528850+00:00"
-  },
-  {
-    "title": "Learning H-Matrix Operators for Spatially-Varying Deconvolution",
-    "summary": "A compressed hierarchical matrix representation allows efficient modeling of spatially-varying imaging operators directly from data.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35469v1",
-    "published_at": "2026-12-21T18:48:15+00:00",
-    "fetched_at": "2026-12-22T11:05:29.528854+00:00"
-  },
-  {
-    "title": "MIT Study Explores Energy-Reliability Tradeoffs in Ultra-Low-Voltage CMOS",
-    "summary": "MIT researchers published a paper developing a physical theory of energy-reliability tradeoffs for ultra-low-voltage CMOS processors handling AI inference.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/",
-    "published_at": "2026-12-21T18:37:33+00:00",
-    "fetched_at": "2026-12-21T20:43:28.224579+00:00"
-  },
-  {
-    "title": "Variational Inference Framework Quantifies Uncertainty in Physics-Constrained ML",
-    "summary": "A new variational inference framework simultaneously estimates parameters and quantifies uncertainty in physics-constrained machine learning models.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35431v1",
-    "published_at": "2026-12-21T18:33:52+00:00",
-    "fetched_at": "2026-12-22T11:05:29.528857+00:00"
-  },
-  {
-    "title": "Few-Shot Calibration Framework Uses Shared Response Models for Tactile Sensors",
-    "summary": "A new calibration approach separates shared response modeling from local output calibration to improve soft tactile sensor force estimation.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35391v1",
-    "published_at": "2026-12-21T18:14:35+00:00",
-    "fetched_at": "2026-12-22T11:05:29.528861+00:00"
-  },
-  {
-    "title": "Study Examines Universal Design Principles for Delivery Robots",
-    "summary": "Researchers conducted focus groups with participants of diverse abilities to explore universal design principles for last-mile delivery robots.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35364v1",
-    "published_at": "2026-12-21T18:00:37+00:00",
-    "fetched_at": "2026-12-22T11:05:29.528864+00:00"
-  },
-  {
-    "title": "Trilemma Identified in Learned Hamilton-Jacobi Safety Values",
-    "summary": "A new analysis reveals that learned safety values face a trilemma between soundness, depth, and a stationary contractive backup.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35355v1",
-    "published_at": "2026-12-21T17:58:38+00:00",
-    "fetched_at": "2026-12-22T11:05:29.528868+00:00"
-  },
-  {
-    "title": "RoboVIF Benchmark for Visual Instruction Following",
-    "summary": "Researchers introduced RoboVIF, a benchmark covering 22 robotic manipulation task families with over 10 million distinct missions to evaluate visual instruction following.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35352v1",
-    "published_at": "2026-12-21T17:58:04+00:00",
-    "fetched_at": "2026-12-22T11:05:38.646867+00:00"
-  },
-  {
-    "title": "MoMaInf Simulation Platform for Embodied Agents",
-    "summary": "MoMaInf is a new platform for building and running standardized simulation sandboxes, generating interactive scenes, and transferring demonstrated skills across layouts for embodied agents.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35350v1",
-    "published_at": "2026-12-21T17:56:03+00:00",
-    "fetched_at": "2026-12-22T11:05:38.646877+00:00"
-  },
-  {
-    "title": "Agentic AI System Identification Benchmark Study",
-    "summary": "A study evaluated the Autonomous System Identification Agent across ten benchmark problems, showing its ability to propose heterogeneous nonlinear models with competitive performance.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35346v1",
-    "published_at": "2026-12-21T17:55:06+00:00",
-    "fetched_at": "2026-12-22T11:05:38.646882+00:00"
-  },
-  {
-    "title": "Cognitive Agentic Digital Twins Architecture",
-    "summary": "This paper introduces the Cognitive Agentic Digital Twin to translate AI and machine learning capabilities into a governed microservice-based architecture for actionable autonomy.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35342v1",
-    "published_at": "2026-12-21T17:54:07+00:00",
-    "fetched_at": "2026-12-22T11:05:38.646885+00:00"
-  },
-  {
-    "title": "Inverse Simulation Calibration for mm-Wave MIMO-SAR",
-    "summary": "An inverse simulation framework jointly estimates calibration target poses, system phase offsets, and phase centers, improving focused signal on metallic objects by 3.4 dB.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35312v1",
-    "published_at": "2026-12-21T17:38:09+00:00",
-    "fetched_at": "2026-12-22T11:05:38.646889+00:00"
-  },
-  {
-    "title": "RoaDSaVe Robust Lane Detection Method",
-    "summary": "RoaDSaVe is a new lane detection method combining scene awareness, physical inference, and validity effectiveness to maintain performance in complex driving situations.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35290v1",
-    "published_at": "2026-12-21T17:29:15+00:00",
-    "fetched_at": "2026-12-22T11:05:38.646893+00:00"
-  },
-  {
-    "title": "Autonomous Agentic Learning from Demonstrations",
-    "summary": "Researchers proposed AALS-1T, enabling agentic manipulation policies to learn and refine missing skills from a single teleoperation demonstration using simulation practice and curriculum learning.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35284v1",
-    "published_at": "2026-12-21T17:25:56+00:00",
-    "fetched_at": "2026-12-22T11:05:38.646896+00:00"
-  },
-  {
-    "title": "RoboNemesis Active Testing System for Robotics",
-    "summary": "RoboNemesis is an active testing system that uses a coding agent and an independent solver to generate valid failing instances and expose hidden physical assumptions in robot programs.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35259v1",
-    "published_at": "2026-12-21T17:17:53+00:00",
-    "fetched_at": "2026-12-22T11:05:38.646899+00:00"
-  },
-  {
-    "title": "Motion-Driven Humanoid Goalkeeping System",
-    "summary": "A new goalkeeping system for the Booster K1 humanoid uses LiDAR tracking and reinforcement learning to execute dynamic diving saves and whole-body recoveries.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35238v1",
-    "published_at": "2026-12-21T17:10:37+00:00",
-    "fetched_at": "2026-12-22T11:05:38.646903+00:00"
-  },
-  {
-    "title": "AsyncRUA Asynchronous Framework for Vision-Language Models",
-    "summary": "AsyncRUA introduces an asynchronous framework for native robot-use agents utilizing speculative forecasting, command correction, and motion blending to improve motion continuity and smoothness.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35234v1",
-    "published_at": "2026-12-21T17:07:21+00:00",
-    "fetched_at": "2026-12-22T11:05:38.646906+00:00"
-  },
-  {
-    "title": "U.S. Manufacturing Revenue Projected to Grow 4.7% in 2027",
-    "summary": "ISM's annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure for 2027, led by electronics and industrial sectors.",
-    "category": "Other Engineering",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/",
-    "published_at": "2026-12-21T16:19:49+00:00",
-    "fetched_at": "2026-12-21T20:43:28.224594+00:00"
-  },
-  {
-    "title": "Five Levels of Agentic AI Autonomy",
-    "summary": "An eBook examines the requirements for advancing engineering AI past Level 3 autonomy.",
-    "category": "Computing",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/five-levels-of-agentic-ai-autonomy/",
-    "published_at": "2026-12-21T08:04:59+00:00",
-    "fetched_at": "2026-12-21T11:27:06.028704+00:00"
   }
 ]
