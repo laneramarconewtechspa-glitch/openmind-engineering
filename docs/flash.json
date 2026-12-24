@@ -1,5 +1,14 @@
 [
   {
+    "title": "Spain Outlines Photonics and Semiconductor Strategy",
+    "summary": "SETT general director Javier Ponce detailed Spain's plan to integrate photonics with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+    "published_at": "2026-12-24T12:05:53+00:00",
+    "fetched_at": "2026-12-24T18:08:12.871619+00:00"
+  },
+  {
     "title": "MIT Engineers Convert Plastic Waste into Food Ingredients",
     "summary": "Researchers engineered bacteria that can convert compounds derived from plastic waste into riboflavin, beta-carotene, and bovine protein.",
     "category": "Biomedical",
@@ -259,14 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.37681v1",
     "published_at": "2026-12-22T18:38:49+00:00",
     "fetched_at": "2026-12-23T11:17:50.876179+00:00"
-  },
-  {
-    "title": "Body-of-Thought Framework for Humanoid Coding Agents",
-    "summary": "Body-of-Thought integrates a benchmark and deployment framework to examine how coding agents handle whole-body physical reasoning and robotic manipulation.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37604v1",
-    "published_at": "2026-12-22T18:00:12+00:00",
-    "fetched_at": "2026-12-23T11:17:50.876183+00:00"
   }
 ]
