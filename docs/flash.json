@@ -1,5 +1,140 @@
 [
   {
+    "title": "MIT Engineers Convert Plastic Waste into Food Ingredients",
+    "summary": "Researchers engineered bacteria that can convert compounds derived from plastic waste into riboflavin, beta-carotene, and bovine protein.",
+    "category": "Biomedical",
+    "source_name": "MIT News",
+    "source_url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+    "published_at": "2026-12-24T10:00:00+00:00",
+    "fetched_at": "2026-12-24T11:09:00.131694+00:00"
+  },
+  {
+    "title": "Renesas and Atom Partner for Humanoid Robot Chips",
+    "summary": "Renesas and Japanese robotics startup Atom are co-developing integrated circuits specifically designed for humanoid robots.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/renesas-and-atom-hook-up-for-humanoid-robot-ics-2026-12/",
+    "published_at": "2026-12-24T08:56:55+00:00",
+    "fetched_at": "2026-12-24T11:09:00.131708+00:00"
+  },
+  {
+    "title": "SP Electricity North West Invests £240M in Network",
+    "summary": "The energy provider invested close to £240M over the past year to upgrade its electricity network and improve outage response times.",
+    "category": "Energy",
+    "source_name": "New Civil Engineer",
+    "source_url": "https://www.newcivilengineer.com/latest/sp-electricity-north-west-invests-close-to-240m-in-network-resilience-24-12-2026/",
+    "published_at": "2026-12-24T06:30:39+00:00",
+    "fetched_at": "2026-12-24T11:09:00.131716+00:00"
+  },
+  {
+    "title": "Siemens Acquires Breker to Ease Chip Verification",
+    "summary": "Siemens has acquired Breker to help chipmakers address the growing burden of SoC interactions and internal test verification.",
+    "category": "Computing",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
+    "published_at": "2026-12-23T23:00:00+00:00",
+    "fetched_at": "2026-12-24T11:09:00.131720+00:00"
+  },
+  {
+    "title": "Differentiable Evolution of Agile Legged Robots",
+    "summary": "Researchers demonstrated end-to-end differentiable evolution for discovering and optimizing articulated agents capable of agile legged locomotion.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.39717v1",
+    "published_at": "2026-12-23T18:43:16+00:00",
+    "fetched_at": "2026-12-24T11:10:03.696110+00:00"
+  },
+  {
+    "title": "Deriving UAV Communication and Navigation Requirements",
+    "summary": "A new framework uses mixed-variable level-set estimation to derive communication, navigation, and surveillance requirements for uncrewed aerial vehicles.",
+    "category": "Aerospace",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.39707v1",
+    "published_at": "2026-12-23T18:37:43+00:00",
+    "fetched_at": "2026-12-24T11:10:03.696121+00:00"
+  },
+  {
+    "title": "Lean Verification for Model Predictive Control",
+    "summary": "A new family of horizon conditions for model predictive control was defined and proven using the Lean 4 proof assistant.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.39465v1",
+    "published_at": "2026-12-23T16:32:38+00:00",
+    "fetched_at": "2026-12-24T11:10:03.696126+00:00"
+  },
+  {
+    "title": "Optimal Coded Exposures for Physical Measurements",
+    "summary": "Researchers showed that binary mask codes retain significantly more physical parameter information than standard image-optimal camera measurements.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.39460v1",
+    "published_at": "2026-12-23T16:31:22+00:00",
+    "fetched_at": "2026-12-24T11:10:03.696130+00:00"
+  },
+  {
+    "title": "Terminating Greedy Pursuits for FDR Control",
+    "summary": "Integrating terminating greedy pursuits with a stagnation detection mechanism improves computational efficiency and robustness in high-dimensional variable selection.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.39431v1",
+    "published_at": "2026-12-23T16:12:47+00:00",
+    "fetched_at": "2026-12-24T11:10:03.696135+00:00"
+  },
+  {
+    "title": "Patch-wise Sensor Network Localization via EDM Restoration",
+    "summary": "A new sensor network localization method named LAPUTA performs patch-wise completion and denoising of Euclidean distance matrices to estimate coordinates.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.39398v1",
+    "published_at": "2026-12-23T15:55:50+00:00",
+    "fetched_at": "2026-12-24T11:10:03.696138+00:00"
+  },
+  {
+    "title": "Traffic Impacts of Human-Referenced Lane-Changing Policies",
+    "summary": "A factorized mixture-of-experts framework evaluated how gain sensitivity and risk tolerance in automated vehicle lane-changing affect traffic performance.",
+    "category": "Civil & Infrastructure",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.39391v1",
+    "published_at": "2026-12-23T15:53:33+00:00",
+    "fetched_at": "2026-12-24T11:10:03.696143+00:00"
+  },
+  {
+    "title": "Nonlinear Predictive Control for Autonomous Sailboats",
+    "summary": "The SAIL-JEPA architecture combines joint-embedding predictive models with physical constraints to improve nonlinear predictive control for autonomous sailboats.",
+    "category": "Aerospace",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.39384v1",
+    "published_at": "2026-12-23T15:49:11+00:00",
+    "fetched_at": "2026-12-24T11:10:03.696147+00:00"
+  },
+  {
+    "title": "Physics-Guided Wind Power Forecasting Under Outages",
+    "summary": "A physics-guided framework uses a differentiable wake operator and Kalman filter to forecast wind power during structured SCADA outages.",
+    "category": "Energy",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.39377v1",
+    "published_at": "2026-12-23T15:46:33+00:00",
+    "fetched_at": "2026-12-24T11:10:03.696150+00:00"
+  },
+  {
+    "title": "AFDM-AirComp for Accurate Wireless Aggregation",
+    "summary": "An affine frequency division multiplexing AirComp transmitter improves wireless aggregation accuracy by jointly selecting chirp parameters and active-column layouts.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.39347v1",
+    "published_at": "2026-12-23T15:28:43+00:00",
+    "fetched_at": "2026-12-24T11:10:03.696154+00:00"
+  },
+  {
+    "title": "Ground Steering Approach for BIOMASS Interferometric Data",
+    "summary": "Researchers validated a ground steering approach using BIOMASS P-band tomographic data to retrieve terrain topography and establish a reliable vertical reference.",
+    "category": "Aerospace",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.39339v1",
+    "published_at": "2026-12-23T15:23:25+00:00",
+    "fetched_at": "2026-12-24T11:10:06.039271+00:00"
+  },
+  {
     "title": "Telink TL753X and Bluetooth HDT Break 2Mbps Rate Ceiling",
     "summary": "New Bluetooth technology and the Telink TL753X bypass the traditional 2 Mbps physical layer rate cap for demanding applications.",
     "category": "Electronics & Semiconductors",
@@ -133,140 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.37604v1",
     "published_at": "2026-12-22T18:00:12+00:00",
     "fetched_at": "2026-12-23T11:17:50.876183+00:00"
-  },
-  {
-    "title": "Disturbance Intelligence Framework for Fixed-Wing Aircraft",
-    "summary": "A new disturbance intelligence framework allows fixed-wing aircraft controllers to compensate only for harmful disturbances while exploiting beneficial winds.",
-    "category": "Aerospace",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37564v1",
-    "published_at": "2026-12-22T17:39:35+00:00",
-    "fetched_at": "2026-12-23T11:17:50.876186+00:00"
-  },
-  {
-    "title": "Long Horizon Goal Reaching Using Diffusion and World Models",
-    "summary": "Combining a diffusion planner with a frozen world model enables robotic agents to successfully reach distant goals and recover from perturbations.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37544v1",
-    "published_at": "2026-12-22T17:32:13+00:00",
-    "fetched_at": "2026-12-23T11:17:50.876189+00:00"
-  },
-  {
-    "title": "Survey on Whole-Body Coordination in Mobile Manipulation",
-    "summary": "A new survey analyzes whole-body coordination in mobile manipulation across wheeled, legged, and hybrid robots.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37522v1",
-    "published_at": "2026-12-22T17:21:49+00:00",
-    "fetched_at": "2026-12-23T11:17:50.876192+00:00"
-  },
-  {
-    "title": "LoGiC Improves Overfitted Image Compression",
-    "summary": "Researchers proposed LoGiC, a long-range gradient context method that reduces the rate of Cool-Chic 5.0 in overfitted image codecs.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37518v1",
-    "published_at": "2026-12-22T17:19:29+00:00",
-    "fetched_at": "2026-12-23T11:17:53.533312+00:00"
-  },
-  {
-    "title": "One-Bit Modulo Architecture for Signal Reconstruction",
-    "summary": "A new one-bit modulo fold-flag architecture enables band-limited signal reconstruction with a single forward pass.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37491v1",
-    "published_at": "2026-12-22T17:08:08+00:00",
-    "fetched_at": "2026-12-23T11:17:53.533322+00:00"
-  },
-  {
-    "title": "MUDrive Dataset for Off-Road Autonomy",
-    "summary": "MUDrive is a large-scale synthetic multimodal dataset generated in Unity3D for off-road autonomous driving research.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37446v1",
-    "published_at": "2026-12-22T16:43:53+00:00",
-    "fetched_at": "2026-12-23T11:17:53.533326+00:00"
-  },
-  {
-    "title": "Handover-Aware KV Auction for Vehicular Edge LLMs",
-    "summary": "A proposed handover-aware KV auction learns allocation and payment rules for key-value cache trading in vehicular edge LLM services.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37445v1",
-    "published_at": "2026-12-22T16:43:14+00:00",
-    "fetched_at": "2026-12-23T11:17:53.533330+00:00"
-  },
-  {
-    "title": "Quantum Computing Needs Software Engineering for Business Value",
-    "summary": "Quantum computing is progressing toward enterprise value, but it requires quantum software engineering to successfully bridge the gap.",
-    "category": "Computing",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/the-missing-layer-between-quantum-computers-and-real-business-value/",
-    "published_at": "2026-12-22T14:00:00+00:00",
-    "fetched_at": "2026-12-22T18:38:59.734708+00:00"
-  },
-  {
-    "title": "Construction Law Committee Urges Clarity on Retention Ban",
-    "summary": "The City of London Law Society warned that the proposed retention ban could increase costs and financial risks.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/law-society-urges-government-to-clarify-construction-retention-ban-ahead-of-commons-debate-22-12-2026/",
-    "published_at": "2026-12-22T09:31:32+00:00",
-    "fetched_at": "2026-12-22T11:05:25.922915+00:00"
-  },
-  {
-    "title": "Rochester Extends Lifecycle Support for Select TI DSPs",
-    "summary": "The TLS360 program provides authorized supply and traceability to reduce obsolescence risks for Texas Instruments processors.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/rochester-extends-support-for-select-ti-tms320-dsps/",
-    "published_at": "2026-12-22T09:23:00+00:00",
-    "fetched_at": "2026-12-22T11:05:25.922928+00:00"
-  },
-  {
-    "title": "UK Government Seeks Suppliers for £2bn Heat Network Framework",
-    "summary": "The Government Commercial Agency published a notice to enable public sector buildings to connect to existing heat networks.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/government-seeks-suppliers-for-2bn-heat-network-framework-22-12-2026/",
-    "published_at": "2026-12-22T08:48:20+00:00",
-    "fetched_at": "2026-12-22T11:05:25.922935+00:00"
-  },
-  {
-    "title": "TSMC Unveils 1.4nm A14 Process Targeted for 2028",
-    "summary": "TSMC announced its 1.4nm A14 semiconductor process featuring a sub-0.017 square micrometer SRAM cell and targeted for 2028 production.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/tsmc-unveils-1-4nm-a14-process-2026-12/",
-    "published_at": "2026-12-22T06:15:47+00:00",
-    "fetched_at": "2026-12-22T11:05:25.922940+00:00"
-  },
-  {
-    "title": "MIT Researchers Develop Stretchable Electronic Medical Devices",
-    "summary": "Professor Canan Dagdeviren designs stretchable electronics that conform to the body to deliver treatments and diagnose diseases.",
-    "category": "Biomedical",
-    "source_name": "MIT News",
-    "source_url": "https://news.mit.edu/2026/canan-dagdeviren-creates-flexible-electronic-devices-to-save-lives-1222",
-    "published_at": "2026-12-22T05:00:00+00:00",
-    "fetched_at": "2026-12-22T11:05:25.922944+00:00"
-  },
-  {
-    "title": "NASA Working to Fix Faulty External ISS Cooling Unit",
-    "summary": "An external cooling system on the International Space Station shut down unexpectedly, but astronauts remain safe.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station",
-    "published_at": "2026-12-22T02:49:33+00:00",
-    "fetched_at": "2026-12-22T11:05:25.922949+00:00"
-  },
-  {
-    "title": "Table Salt and Metals Proposed for Greener Power Grid",
-    "summary": "Researchers suggest table salt combined with iron, zinc, and heat could aid in developing a greener power grid.",
-    "category": "Energy",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/technology/table-salt-greener-grid/",
-    "published_at": "2026-12-22T02:03:00+00:00",
-    "fetched_at": "2026-12-22T11:05:29.528827+00:00"
   }
 ]
