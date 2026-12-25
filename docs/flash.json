@@ -1,5 +1,95 @@
 [
   {
+    "title": "World's Tiniest Christmas Tree Created Using 39 Atoms",
+    "summary": "Researchers built a 39-atom Christmas tree using graphene and quantum mechanics techniques.",
+    "category": "Materials",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/physics/worlds-smallest-christmas-tree-quantum-fairy-lights/",
+    "published_at": "2026-12-25T08:03:00+00:00",
+    "fetched_at": "2026-12-25T11:19:23.364308+00:00"
+  },
+  {
+    "title": "Europe Pushes for Greater Autonomy in Space",
+    "summary": "Growing geopolitical tensions and shifting reliability concerns have prompted Europe to seek less reliance on the US in space.",
+    "category": "Aerospace",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
+    "published_at": "2026-12-24T19:00:00+00:00",
+    "fetched_at": "2026-12-25T11:19:23.364322+00:00"
+  },
+  {
+    "title": "Post-Training Robustness Certification for Neural Network Controllers",
+    "summary": "A new framework certifies multivariable robustness inheritance in neural network controllers without modifying their training.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41403v1",
+    "published_at": "2026-12-24T18:40:09+00:00",
+    "fetched_at": "2026-12-25T11:19:23.364328+00:00"
+  },
+  {
+    "title": "Optimizing Multiple BD-RISs Under Electromagnetic Interference",
+    "summary": "A deep unfolding approach addresses the joint impact of electromagnetic interference and inter-RIS reflections in multi-BD-RIS downlink systems.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41382v1",
+    "published_at": "2026-12-24T18:29:50+00:00",
+    "fetched_at": "2026-12-25T11:19:23.364333+00:00"
+  },
+  {
+    "title": "Joint Detection and Localization for Scalable Cell-Free MIMO",
+    "summary": "Researchers developed maximum a posteriori and generalized likelihood ratio test formulations for joint target detection and localization in CF-mMIMO systems.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41337v1",
+    "published_at": "2026-12-24T17:58:36+00:00",
+    "fetched_at": "2026-12-25T11:19:23.364338+00:00"
+  },
+  {
+    "title": "Belt-Driven Fruit Harvesting End-Effector Developed",
+    "summary": "A new two-finger end-effector with active belt surfaces combines grasping, in-hand reorientation, and continuous fruit transfer.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41306v1",
+    "published_at": "2026-12-24T17:36:45+00:00",
+    "fetched_at": "2026-12-25T11:19:23.364343+00:00"
+  },
+  {
+    "title": "YanLing Enables Contact-Centric Humanoid Skill Learning",
+    "summary": "A new framework turns language requests and human demonstrations into whole-body humanoid skills using surface contacts.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41243v1",
+    "published_at": "2026-12-24T16:47:01+00:00",
+    "fetched_at": "2026-12-25T11:19:23.364347+00:00"
+  },
+  {
+    "title": "One-Shot Contact-Rich Manipulation via Keypoint-Anchored Retargeting",
+    "summary": "A new zero-training retargeting method uses vision-language models and keypoints to perform one-shot robot programming.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41192v1",
+    "published_at": "2026-12-24T16:08:16+00:00",
+    "fetched_at": "2026-12-25T11:19:23.364351+00:00"
+  },
+  {
+    "title": "Decentralized Strategic UAV Traffic Management Framework",
+    "summary": "A new two-tier decentralized traffic management framework allows multiple UAV operators to plan routes privately while arbitrating cross-operator conflicts.",
+    "category": "Aerospace",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41175v1",
+    "published_at": "2026-12-24T16:00:10+00:00",
+    "fetched_at": "2026-12-25T11:19:23.364357+00:00"
+  },
+  {
+    "title": "Radio-over-Fiber Framework for Generalized Pinching Antennas",
+    "summary": "A new radio-over-fiber framework utilizes polymer microwave fibers to implement pinching antenna systems in high-frequency bands like the D-band.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41050v1",
+    "published_at": "2026-12-24T14:27:29+00:00",
+    "fetched_at": "2026-12-25T11:19:23.364361+00:00"
+  },
+  {
     "title": "Spain Outlines Photonics and Semiconductor Strategy",
     "summary": "SETT general director Javier Ponce detailed Spain's plan to integrate photonics with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0.",
     "category": "Electronics & Semiconductors",
@@ -34,6 +124,60 @@
     "source_url": "https://www.newcivilengineer.com/latest/sp-electricity-north-west-invests-close-to-240m-in-network-resilience-24-12-2026/",
     "published_at": "2026-12-24T06:30:39+00:00",
     "fetched_at": "2026-12-24T11:09:00.131716+00:00"
+  },
+  {
+    "title": "Polymer Nanoplatform Enables Photothermal and Photodynamic Therapy for Breast Cancer",
+    "summary": "Researchers synthesized a diketopyrrolopyrole-based semiconducting polymer formulated into organic nanoparticles for 808 nm-triggered photothermal and photodynamic therapy of triple-negative breast cancer.",
+    "category": "Biomedical",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/fc4428b52a08ab0eeeedb13847cfd6fe848398d2",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "fetched_at": "2026-12-25T11:19:29.199654+00:00"
+  },
+  {
+    "title": "Electrostatic Gating and Contact Effects in 1D-2D Heterostructures",
+    "summary": "Hyperspectral photoluminescence and gating measurements reveal how electrostatic gating and interfacial doping control exciton and trion transfer across carbon nanotube and WSe2 interfaces.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/78172c70e7622920a2c8c4a7d79cd9766a2fb6ed",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "fetched_at": "2026-12-25T11:19:29.199666+00:00"
+  },
+  {
+    "title": "Recursive Self-Improvement Framework for Spacecraft Trajectory Design AI",
+    "summary": "A new recursive self-improvement framework translates evaluated spacecraft rendezvous design experiences into reusable rules, solving more complex mission requests.",
+    "category": "Aerospace",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/6b77a1932c1a9553b957e72683694145625d65bd",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "fetched_at": "2026-12-25T11:19:29.199671+00:00"
+  },
+  {
+    "title": "Laser Spot Geometry Tuning for Stoichiometry in Pulsed Laser Deposition",
+    "summary": "Laser spot geometry acts as a continuously tunable stoichiometry parameter in pulsed laser deposition, enabling real-time composition control during complex oxide growth.",
+    "category": "Materials",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/59d284560a69b4b68728d57d35b1a53692b85227",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "fetched_at": "2026-12-25T11:19:29.199676+00:00"
+  },
+  {
+    "title": "Pairwise Neural Energy Operator for Scalable Collision Dynamics",
+    "summary": "The Pairwise Neural Energy Operator learns collision dynamics from two-object interactions and composes them across multi-object scenes without retraining.",
+    "category": "Robotics",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/535bf31a6608e53ca3ada67e3a18ecc1ded58ef9",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "fetched_at": "2026-12-25T11:19:29.199680+00:00"
+  },
+  {
+    "title": "Evolution of Aircraft Bleed Air Overheat Detection Technology",
+    "summary": "A review of aircraft bleed-air duct monitoring traces the technological evolution from traditional heat-sensitive cables to distributed optical fiber sensing systems.",
+    "category": "Aerospace",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/3997c1a19dcb6fcd269cf4bbb64fb28f423f9a0e",
+    "published_at": "2026-12-24T00:00:00+00:00",
+    "fetched_at": "2026-12-25T11:19:29.199684+00:00"
   },
   {
     "title": "Siemens Acquires Breker to Ease Chip Verification",
@@ -124,149 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.39377v1",
     "published_at": "2026-12-23T15:46:33+00:00",
     "fetched_at": "2026-12-24T11:10:03.696150+00:00"
-  },
-  {
-    "title": "AFDM-AirComp for Accurate Wireless Aggregation",
-    "summary": "An affine frequency division multiplexing AirComp transmitter improves wireless aggregation accuracy by jointly selecting chirp parameters and active-column layouts.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39347v1",
-    "published_at": "2026-12-23T15:28:43+00:00",
-    "fetched_at": "2026-12-24T11:10:03.696154+00:00"
-  },
-  {
-    "title": "Ground Steering Approach for BIOMASS Interferometric Data",
-    "summary": "Researchers validated a ground steering approach using BIOMASS P-band tomographic data to retrieve terrain topography and establish a reliable vertical reference.",
-    "category": "Aerospace",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39339v1",
-    "published_at": "2026-12-23T15:23:25+00:00",
-    "fetched_at": "2026-12-24T11:10:06.039271+00:00"
-  },
-  {
-    "title": "Telink TL753X and Bluetooth HDT Break 2Mbps Rate Ceiling",
-    "summary": "New Bluetooth technology and the Telink TL753X bypass the traditional 2 Mbps physical layer rate cap for demanding applications.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/",
-    "published_at": "2026-12-23T15:13:55+00:00",
-    "fetched_at": "2026-12-23T18:32:42.003828+00:00"
-  },
-  {
-    "title": "Canada's FABrIC Funding Drives Semiconductor Production",
-    "summary": "Canadian semiconductor companies are utilizing federal funding to reduce edge power consumption and advance nanoscale fabrication.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
-    "published_at": "2026-12-23T13:00:00+00:00",
-    "fetched_at": "2026-12-23T18:32:42.003841+00:00"
-  },
-  {
-    "title": "Mistos Uses AI to Accelerate Power Project Engineering",
-    "summary": "Mistos applies artificial intelligence to catch design errors prior to construction and maintain power project schedules.",
-    "category": "Energy",
-    "source_name": "Power Engineering",
-    "source_url": "https://www.power-eng.com/events/design-changes-in-days-not-months-mistos-talks-ai-assisted-engineering-ahead-of-powergen/",
-    "published_at": "2026-12-23T11:00:00+00:00",
-    "fetched_at": "2026-12-23T18:32:42.003846+00:00"
-  },
-  {
-    "title": "Bluebeam Revu Adds Arabic Markup Support",
-    "summary": "An update to Bluebeam Revu corrects disconnected letters and word order in PDF comments at no additional cost.",
-    "category": "Computing",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/bluebeam-revu-adds-arabic-markup-support/",
-    "published_at": "2026-12-23T09:54:36+00:00",
-    "fetched_at": "2026-12-23T11:17:47.280338+00:00"
-  },
-  {
-    "title": "Mitsubishi Electric Warns of AI Cyber Attacks on UK Infrastructure",
-    "summary": "Mitsubishi Electric warns that artificial intelligence increases the risk of cyber attacks against UK critical infrastructure.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/ai-attacks-expected-to-heighten-risks-to-uk-infrastructure-mitsubishi-electric-warns-23-12-2026/",
-    "published_at": "2026-12-23T09:13:22+00:00",
-    "fetched_at": "2026-12-23T11:17:47.280350+00:00"
-  },
-  {
-    "title": "UK Government Halts Next Phase of Grid Connection Offers",
-    "summary": "Energy network operators have been told to stop issuing new electricity grid connection offers while the queue process is redesigned.",
-    "category": "Energy",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/government-halts-next-phase-of-grid-connection-offers-in-bid-to-overhaul-queue-23-12-2026/",
-    "published_at": "2026-12-23T09:05:58+00:00",
-    "fetched_at": "2026-12-23T11:17:47.280354+00:00"
-  },
-  {
-    "title": "Iron Age and Roman Water Wells Found in Hampshire",
-    "summary": "Archaeologists uncovered five wooden water wells during preparations for a £100M pipeline project in Hampshire.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Civil Engineer",
-    "source_url": "https://www.newcivilengineer.com/latest/iron-age-and-roman-water-wells-uncovered-during-100m-hampshire-pipeline-project-23-12-2026/",
-    "published_at": "2026-12-23T06:30:29+00:00",
-    "fetched_at": "2026-12-23T11:17:47.280361+00:00"
-  },
-  {
-    "title": "Scientists Discover Time Crystals Can Communicate",
-    "summary": "Researchers discovered that time crystals can share their rhythm with neighboring crystals, potentially advancing clocks and signal generators.",
-    "category": "Materials",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/physics/time-crystals-can-talk-to-one-another-scientists-discover/",
-    "published_at": "2026-12-23T06:13:20+00:00",
-    "fetched_at": "2026-12-23T11:17:47.280365+00:00"
-  },
-  {
-    "title": "Japan to Launch Satellite to Monitor Killer Satellites",
-    "summary": "Japan plans to launch a space domain awareness satellite next February to conduct surveillance on other satellites.",
-    "category": "Aerospace",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/japan-to-monitor-killer-satellites-2026-12/",
-    "published_at": "2026-12-23T06:08:35+00:00",
-    "fetched_at": "2026-12-23T11:17:47.280369+00:00"
-  },
-  {
-    "title": "NASA Consults Apollo Director Gene Kranz for Moon Base",
-    "summary": "NASA welcomed back legendary Apollo flight director Gene Kranz for a discussion about command and control with a focus on the moon.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control",
-    "published_at": "2026-12-22T19:00:00+00:00",
-    "fetched_at": "2026-12-23T11:17:50.876157+00:00"
-  },
-  {
-    "title": "Action-Transport RoPE Improves Generative Robot Policies",
-    "summary": "Researchers propose Action-Transport RoPE, a positional encoding method that improves success rates and zero-shot robustness for generative robot policies.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37738v1",
-    "published_at": "2026-12-22T18:58:10+00:00",
-    "fetched_at": "2026-12-23T11:17:50.876167+00:00"
-  },
-  {
-    "title": "Decentralized Multi-Agent Policy Learning for Contact-Rich Tasks",
-    "summary": "A shared latent action space approach improves coordination and success rates for decentralized multi-agent reinforcement learning in contact-rich embodied interactions.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37736v1",
-    "published_at": "2026-12-22T18:58:03+00:00",
-    "fetched_at": "2026-12-23T11:17:50.876171+00:00"
-  },
-  {
-    "title": "Ex Vivo Porcine Uterine Model for Hysteroscopic Myomectomy",
-    "summary": "Researchers developed and evaluated an ex vivo porcine uterine model for hysteroscopic myomectomy, finding it useful for surgical training and device evaluation.",
-    "category": "Biomedical",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37721v1",
-    "published_at": "2026-12-22T18:55:08+00:00",
-    "fetched_at": "2026-12-23T11:17:50.876175+00:00"
-  },
-  {
-    "title": "Learning Joint Transmitter Placement Directly from City Maps",
-    "summary": "Neural networks can place interacting transmitters near-optimally directly from city maps with minimal propagation model evaluations.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37681v1",
-    "published_at": "2026-12-22T18:38:49+00:00",
-    "fetched_at": "2026-12-23T11:17:50.876179+00:00"
   }
 ]
