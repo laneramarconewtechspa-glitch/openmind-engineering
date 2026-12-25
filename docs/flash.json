@@ -1,5 +1,14 @@
 [
   {
+    "title": "Dune-Inspired Sandworm Probe for Subsurface Exploration",
+    "summary": "A self-burrowing probe inspired by Dune sandworms offers a new way to investigate beneath Earth's surface.",
+    "category": "Robotics",
+    "source_name": "Space.com",
+    "source_url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
+    "published_at": "2026-12-25T17:00:00+00:00",
+    "fetched_at": "2026-12-25T18:08:18.428854+00:00"
+  },
+  {
     "title": "World's Tiniest Christmas Tree Created Using 39 Atoms",
     "summary": "Researchers built a 39-atom Christmas tree using graphene and quantum mechanics techniques.",
     "category": "Materials",
@@ -259,14 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.39384v1",
     "published_at": "2026-12-23T15:49:11+00:00",
     "fetched_at": "2026-12-24T11:10:03.696147+00:00"
-  },
-  {
-    "title": "Physics-Guided Wind Power Forecasting Under Outages",
-    "summary": "A physics-guided framework uses a differentiable wake operator and Kalman filter to forecast wind power during structured SCADA outages.",
-    "category": "Energy",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39377v1",
-    "published_at": "2026-12-23T15:46:33+00:00",
-    "fetched_at": "2026-12-24T11:10:03.696150+00:00"
   }
 ]
