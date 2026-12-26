@@ -214,59 +214,5 @@
     "source_url": "https://arxiv.org/abs/2612.39707v1",
     "published_at": "2026-12-23T18:37:43+00:00",
     "fetched_at": "2026-12-24T11:10:03.696121+00:00"
-  },
-  {
-    "title": "Lean Verification for Model Predictive Control",
-    "summary": "A new family of horizon conditions for model predictive control was defined and proven using the Lean 4 proof assistant.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39465v1",
-    "published_at": "2026-12-23T16:32:38+00:00",
-    "fetched_at": "2026-12-24T11:10:03.696126+00:00"
-  },
-  {
-    "title": "Optimal Coded Exposures for Physical Measurements",
-    "summary": "Researchers showed that binary mask codes retain significantly more physical parameter information than standard image-optimal camera measurements.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39460v1",
-    "published_at": "2026-12-23T16:31:22+00:00",
-    "fetched_at": "2026-12-24T11:10:03.696130+00:00"
-  },
-  {
-    "title": "Terminating Greedy Pursuits for FDR Control",
-    "summary": "Integrating terminating greedy pursuits with a stagnation detection mechanism improves computational efficiency and robustness in high-dimensional variable selection.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39431v1",
-    "published_at": "2026-12-23T16:12:47+00:00",
-    "fetched_at": "2026-12-24T11:10:03.696135+00:00"
-  },
-  {
-    "title": "Patch-wise Sensor Network Localization via EDM Restoration",
-    "summary": "A new sensor network localization method named LAPUTA performs patch-wise completion and denoising of Euclidean distance matrices to estimate coordinates.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39398v1",
-    "published_at": "2026-12-23T15:55:50+00:00",
-    "fetched_at": "2026-12-24T11:10:03.696138+00:00"
-  },
-  {
-    "title": "Traffic Impacts of Human-Referenced Lane-Changing Policies",
-    "summary": "A factorized mixture-of-experts framework evaluated how gain sensitivity and risk tolerance in automated vehicle lane-changing affect traffic performance.",
-    "category": "Civil & Infrastructure",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39391v1",
-    "published_at": "2026-12-23T15:53:33+00:00",
-    "fetched_at": "2026-12-24T11:10:03.696143+00:00"
-  },
-  {
-    "title": "Nonlinear Predictive Control for Autonomous Sailboats",
-    "summary": "The SAIL-JEPA architecture combines joint-embedding predictive models with physical constraints to improve nonlinear predictive control for autonomous sailboats.",
-    "category": "Aerospace",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39384v1",
-    "published_at": "2026-12-23T15:49:11+00:00",
-    "fetched_at": "2026-12-24T11:10:03.696147+00:00"
   }
 ]
