@@ -52,59 +52,5 @@
     "source_url": "https://arxiv.org/abs/2612.41337v1",
     "published_at": "2026-12-24T17:58:36+00:00",
     "fetched_at": "2026-12-25T11:19:23.364338+00:00"
-  },
-  {
-    "title": "Belt-Driven Fruit Harvesting End-Effector Developed",
-    "summary": "A new two-finger end-effector with active belt surfaces combines grasping, in-hand reorientation, and continuous fruit transfer.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41306v1",
-    "published_at": "2026-12-24T17:36:45+00:00",
-    "fetched_at": "2026-12-25T11:19:23.364343+00:00"
-  },
-  {
-    "title": "YanLing Enables Contact-Centric Humanoid Skill Learning",
-    "summary": "A new framework turns language requests and human demonstrations into whole-body humanoid skills using surface contacts.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41243v1",
-    "published_at": "2026-12-24T16:47:01+00:00",
-    "fetched_at": "2026-12-25T11:19:23.364347+00:00"
-  },
-  {
-    "title": "One-Shot Contact-Rich Manipulation via Keypoint-Anchored Retargeting",
-    "summary": "A new zero-training retargeting method uses vision-language models and keypoints to perform one-shot robot programming.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41192v1",
-    "published_at": "2026-12-24T16:08:16+00:00",
-    "fetched_at": "2026-12-25T11:19:23.364351+00:00"
-  },
-  {
-    "title": "Decentralized Strategic UAV Traffic Management Framework",
-    "summary": "A new two-tier decentralized traffic management framework allows multiple UAV operators to plan routes privately while arbitrating cross-operator conflicts.",
-    "category": "Aerospace",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41175v1",
-    "published_at": "2026-12-24T16:00:10+00:00",
-    "fetched_at": "2026-12-25T11:19:23.364357+00:00"
-  },
-  {
-    "title": "Radio-over-Fiber Framework for Generalized Pinching Antennas",
-    "summary": "A new radio-over-fiber framework utilizes polymer microwave fibers to implement pinching antenna systems in high-frequency bands like the D-band.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41050v1",
-    "published_at": "2026-12-24T14:27:29+00:00",
-    "fetched_at": "2026-12-25T11:19:23.364361+00:00"
-  },
-  {
-    "title": "Spain Outlines Photonics and Semiconductor Strategy",
-    "summary": "SETT general director Javier Ponce detailed Spain's plan to integrate photonics with microelectronics, advanced packaging, and quantum markets ahead of European Chips Act 2.0.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
-    "published_at": "2026-12-24T12:05:53+00:00",
-    "fetched_at": "2026-12-24T18:08:12.871619+00:00"
   }
 ]
