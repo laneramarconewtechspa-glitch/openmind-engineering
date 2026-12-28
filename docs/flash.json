@@ -7,50 +7,5 @@
     "source_url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
     "published_at": "2026-12-25T17:00:00+00:00",
     "fetched_at": "2026-12-25T18:08:18.428854+00:00"
-  },
-  {
-    "title": "World's Tiniest Christmas Tree Created Using 39 Atoms",
-    "summary": "Researchers built a 39-atom Christmas tree using graphene and quantum mechanics techniques.",
-    "category": "Materials",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/physics/worlds-smallest-christmas-tree-quantum-fairy-lights/",
-    "published_at": "2026-12-25T08:03:00+00:00",
-    "fetched_at": "2026-12-25T11:19:23.364308+00:00"
-  },
-  {
-    "title": "Europe Pushes for Greater Autonomy in Space",
-    "summary": "Growing geopolitical tensions and shifting reliability concerns have prompted Europe to seek less reliance on the US in space.",
-    "category": "Aerospace",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us",
-    "published_at": "2026-12-24T19:00:00+00:00",
-    "fetched_at": "2026-12-25T11:19:23.364322+00:00"
-  },
-  {
-    "title": "Post-Training Robustness Certification for Neural Network Controllers",
-    "summary": "A new framework certifies multivariable robustness inheritance in neural network controllers without modifying their training.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41403v1",
-    "published_at": "2026-12-24T18:40:09+00:00",
-    "fetched_at": "2026-12-25T11:19:23.364328+00:00"
-  },
-  {
-    "title": "Optimizing Multiple BD-RISs Under Electromagnetic Interference",
-    "summary": "A deep unfolding approach addresses the joint impact of electromagnetic interference and inter-RIS reflections in multi-BD-RIS downlink systems.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41382v1",
-    "published_at": "2026-12-24T18:29:50+00:00",
-    "fetched_at": "2026-12-25T11:19:23.364333+00:00"
-  },
-  {
-    "title": "Joint Detection and Localization for Scalable Cell-Free MIMO",
-    "summary": "Researchers developed maximum a posteriori and generalized likelihood ratio test formulations for joint target detection and localization in CF-mMIMO systems.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41337v1",
-    "published_at": "2026-12-24T17:58:36+00:00",
-    "fetched_at": "2026-12-25T11:19:23.364338+00:00"
   }
 ]
