@@ -1,11 +1,20 @@
 [
   {
-    "title": "Dune-Inspired Sandworm Probe for Subsurface Exploration",
-    "summary": "A self-burrowing probe inspired by Dune sandworms offers a new way to investigate beneath Earth's surface.",
-    "category": "Robotics",
-    "source_name": "Space.com",
-    "source_url": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration",
-    "published_at": "2026-12-25T17:00:00+00:00",
-    "fetched_at": "2026-12-25T18:08:18.428854+00:00"
+    "title": "Variable-Granularity HBM Proposed for Efficient LLM Decoding",
+    "summary": "Researchers at Seoul National University published a paper on VG-HBM to address heterogeneous memory access patterns in large language models.",
+    "category": "Computing",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
+    "published_at": "2026-12-28T21:46:35+00:00",
+    "fetched_at": "2026-12-28T21:52:20.976258+00:00"
+  },
+  {
+    "title": "MacDermid Alpha Brings SiC and GaN Packaging to India",
+    "summary": "MacDermid Alpha has established a Bengaluru applications lab and localization plans to serve demand from electric vehicles, data centers, and renewable energy.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
+    "published_at": "2026-12-28T16:00:00+00:00",
+    "fetched_at": "2026-12-28T21:52:20.976272+00:00"
   }
 ]
