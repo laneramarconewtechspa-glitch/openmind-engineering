@@ -1,5 +1,77 @@
 [
   {
+    "title": "Supply Chain Challenges Facing the Energy Sector",
+    "summary": "Supply chain disruptions, equipment shortages and sustainability requirements increase demands on energy procurement teams.",
+    "category": "Energy",
+    "source_name": "Renewable Energy World",
+    "source_url": "https://www.renewableenergyworld.com/energy-business/the-hidden-supply-chain-challenges-facing-the-energy-sector/",
+    "published_at": "2026-12-29T11:00:00+00:00",
+    "fetched_at": "2026-12-29T12:02:22.254392+00:00"
+  },
+  {
+    "title": "IEEE and UNDP Partner for Responsible AI",
+    "summary": "IEEE and UNDP are partnering to help public-sector institutions deploy artificial intelligence responsibly.",
+    "category": "Computing",
+    "source_name": "Engineering.com",
+    "source_url": "https://www.engineering.com/ieee-and-undp-partner-to-help-communities-navigate-responsible-ai/",
+    "published_at": "2026-12-29T10:02:23+00:00",
+    "fetched_at": "2026-12-29T12:02:22.254405+00:00"
+  },
+  {
+    "title": "AI Demand Extends Motion Control Lead Times",
+    "summary": "Surging AI demand has pushed lead times for motion control components like encoders and bearings up to 12 months.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
+    "published_at": "2026-12-29T09:00:00+00:00",
+    "fetched_at": "2026-12-29T12:02:22.254411+00:00"
+  },
+  {
+    "title": "Greek Island Holiday Homes Blend Into Hillside",
+    "summary": "MOLD Architects completed five vacation residences featuring stone-clad structures and green rooftops integrated into a Greek hillside.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/architecture/mold-architects-perma-serifos/",
+    "published_at": "2026-12-29T00:03:00+00:00",
+    "fetched_at": "2026-12-29T12:02:22.254415+00:00"
+  },
+  {
+    "title": "AI-Enabled Digital Twin for Atomic Layer Deposition",
+    "summary": "Researchers published a paper detailing ALDTwin, a hybrid digital twin for atomic layer deposition process monitoring.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+    "published_at": "2026-12-28T22:41:38+00:00",
+    "fetched_at": "2026-12-29T12:02:22.254420+00:00"
+  },
+  {
+    "title": "Detecting Cache Side-Channel Leakage via Microarchitectural Modeling",
+    "summary": "UCLA researchers published a paper on CMACS, a framework for analyzing cache-based side-channel security risks.",
+    "category": "Computing",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
+    "published_at": "2026-12-28T22:16:42+00:00",
+    "fetched_at": "2026-12-29T12:02:22.254424+00:00"
+  },
+  {
+    "title": "Balancing Compute and Memory for Efficient LLM Decoding",
+    "summary": "Researchers from Duke University and Meta published a paper addressing compute and memory demands for LLM decoding.",
+    "category": "Computing",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
+    "published_at": "2026-12-28T22:08:54+00:00",
+    "fetched_at": "2026-12-29T12:02:22.254428+00:00"
+  },
+  {
+    "title": "USC Researchers Improve Coverage Closure With Reinforcement Learning",
+    "summary": "Researchers at the University of Southern California published a paper on using branched simulator-in-the-loop reinforcement learning to improve hardware verification coverage closure.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semiconductor Engineering",
+    "source_url": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc/",
+    "published_at": "2026-12-28T21:56:34+00:00",
+    "fetched_at": "2026-12-29T12:02:32.079965+00:00"
+  },
+  {
     "title": "Variable-Granularity HBM Proposed for Efficient LLM Decoding",
     "summary": "Researchers at Seoul National University published a paper on VG-HBM to address heterogeneous memory access patterns in large language models.",
     "category": "Computing",
@@ -9,6 +81,78 @@
     "fetched_at": "2026-12-28T21:52:20.976258+00:00"
   },
   {
+    "title": "Hybrid RL and Planning for Contact-Rich Robot Manipulation",
+    "summary": "Researchers propose combining reinforcement learning for contact phases with an online planner for contact-free motions, coordinated by a learned external critic.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.45315v1",
+    "published_at": "2026-12-28T18:27:09+00:00",
+    "fetched_at": "2026-12-29T12:02:32.079974+00:00"
+  },
+  {
+    "title": "Comparing Classical and AI Methods for Launch Adapter Ring Detection",
+    "summary": "A study compares classical edge extraction against a lightweight YOLOv8n network for detecting launch adapter rings during robotic on-orbit servicing missions.",
+    "category": "Aerospace",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.45295v1",
+    "published_at": "2026-12-28T18:17:19+00:00",
+    "fetched_at": "2026-12-29T12:02:32.079979+00:00"
+  },
+  {
+    "title": "Noise-OFDM Scheme for Noise-Based IoT Communication",
+    "summary": "Researchers propose a noise-OFDM scheme using a cyclic prefix and DFT to handle channel estimation and detection for noise-based communication over frequency-selective channels.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.45230v1",
+    "published_at": "2026-12-28T17:44:13+00:00",
+    "fetched_at": "2026-12-29T12:02:32.079984+00:00"
+  },
+  {
+    "title": "Adaptive Rejection of Multisinusoidal Disturbances in Nonlinear Systems",
+    "summary": "A new adaptive rejection framework addresses nonstationary multisinusoidal disturbances with unknown and time-varying amplitudes and frequencies in nonlinear systems.",
+    "category": "Mechanical",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.45177v1",
+    "published_at": "2026-12-28T17:17:56+00:00",
+    "fetched_at": "2026-12-29T12:02:32.079989+00:00"
+  },
+  {
+    "title": "Quantifying Data Informativity for Behavioral System Characterization",
+    "summary": "This work introduces computable internal and external Data Informativity Indices to quantitatively assess trajectory data capability in characterizing linear time-invariant systems.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.45151v1",
+    "published_at": "2026-12-28T17:00:01+00:00",
+    "fetched_at": "2026-12-29T12:02:32.079994+00:00"
+  },
+  {
+    "title": "Camera-Guided Feedback Controller for Industrial Robot Insertion Tasks",
+    "summary": "A camera-feedback correction loop and lag-lag controller are designed to handle calibration drift and ensure robust performance during precision insertion tasks on a UR5e robot.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.45141v1",
+    "published_at": "2026-12-28T16:54:47+00:00",
+    "fetched_at": "2026-12-29T12:02:32.079998+00:00"
+  },
+  {
+    "title": "Simulation Training and Ground Testing for In-Space Servicer RL",
+    "summary": "Researchers train reinforcement learning policies in simulation for spacecraft free-flying motion and robotic manipulation, evaluating them on a planar ground testbed.",
+    "category": "Aerospace",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.45080v1",
+    "published_at": "2026-12-28T16:07:02+00:00",
+    "fetched_at": "2026-12-29T12:02:32.080002+00:00"
+  },
+  {
+    "title": "Cloud Robotics Architecture Powered by a Persistent Multiplayer World",
+    "summary": "Researchers propose a cloud robotics architecture where human teachers and AI agents share a persistent multiplayer world acting as a digital twin for training and control.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.45075v1",
+    "published_at": "2026-12-28T16:04:28+00:00",
+    "fetched_at": "2026-12-29T12:02:32.080006+00:00"
+  },
+  {
     "title": "MacDermid Alpha Brings SiC and GaN Packaging to India",
     "summary": "MacDermid Alpha has established a Bengaluru applications lab and localization plans to serve demand from electric vehicles, data centers, and renewable energy.",
     "category": "Electronics & Semiconductors",
@@ -16,5 +160,14 @@
     "source_url": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
     "published_at": "2026-12-28T16:00:00+00:00",
     "fetched_at": "2026-12-28T21:52:20.976272+00:00"
+  },
+  {
+    "title": "New Paradigm Assesses Embodiment and Agency in Ankle Exoskeletons",
+    "summary": "Researchers describe an experimental paradigm combining implicit and subjective measures to evaluate embodiment, agency, and body ownership in lower-limb exoskeletons across different control modes.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.45039v1",
+    "published_at": "2026-12-28T15:47:12+00:00",
+    "fetched_at": "2026-12-29T12:02:34.251727+00:00"
   }
 ]
