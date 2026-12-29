@@ -1,5 +1,32 @@
 [
   {
+    "title": "Digital vs. Traditional Engineering Education Studied",
+    "summary": "A new study compares traditional and digital learning processes in engineering education using the Technology Acceptance Model.",
+    "category": "Other Engineering",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/f5b4b79d1d6da9261b1199d1ae6b23f87ee50bb0",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "fetched_at": "2026-12-29T19:29:30.703402+00:00"
+  },
+  {
+    "title": "Automotive Lever Arm Fatigue Life Prediction Workflow",
+    "summary": "This study outlines a CAD and finite element analysis workflow combined with machine learning surrogate models for an automotive suspension lever arm.",
+    "category": "Mechanical",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/c0cd94faef47bafe4dd7b2396cf00c9cf4a5188e",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "fetched_at": "2026-12-29T19:29:30.703414+00:00"
+  },
+  {
+    "title": "Composite Beam Deflection Metamodeling Framework",
+    "summary": "Researchers proposed a finite-element analysis-driven machine learning metamodeling framework to estimate the maximum transverse deflection of composite beams.",
+    "category": "Mechanical",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/177195aa580a5a20648ae23d3a8bc4f43d8be16f",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "fetched_at": "2026-12-29T19:29:30.703418+00:00"
+  },
+  {
     "title": "Supply Chain Challenges Facing the Energy Sector",
     "summary": "Supply chain disruptions, equipment shortages and sustainability requirements increase demands on energy procurement teams.",
     "category": "Energy",
