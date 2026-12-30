@@ -1,5 +1,50 @@
 [
   {
+    "title": "Barcelona Researchers Push for Sovereign RISC-V Supercomputers",
+    "summary": "Barcelona Supercomputing Center researchers unveiled the Sargantana 4.0 processor to push for sovereign European RISC-V supercomputers.",
+    "category": "Computing",
+    "source_name": "EE Times",
+    "source_url": "https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers/",
+    "published_at": "2026-12-30T11:03:30+00:00",
+    "fetched_at": "2026-12-30T11:34:06.338003+00:00"
+  },
+  {
+    "title": "Moore Threads Presents New AI Training and Inference ICs",
+    "summary": "Beijing fabless startup Moore Threads presented new AI ICs, including the MTT S6000 for AI model training, at MDC 2026 in Beijing.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/moore-threads-2026-12/",
+    "published_at": "2026-12-30T06:14:44+00:00",
+    "fetched_at": "2026-12-30T11:34:06.338016+00:00"
+  },
+  {
+    "title": "TrendForce Projects Q1 DRAM and Flash Price Shifts",
+    "summary": "Conventional DRAM contract prices are projected to rise by 3 to 8 percent while NAND Flash contract prices decline by 3 to 8 percent.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/dram-contract-price-2026-12/",
+    "published_at": "2026-12-30T06:08:09+00:00",
+    "fetched_at": "2026-12-30T11:34:06.338022+00:00"
+  },
+  {
+    "title": "SpaceX Files for 605-Satellite Lunarlink System",
+    "summary": "SpaceX applied to the US FCC to set up a 605-satellite constellation to provide a communications network for the Moon and spacecraft.",
+    "category": "Aerospace",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/",
+    "published_at": "2026-12-30T05:25:57+00:00",
+    "fetched_at": "2026-12-30T11:34:06.338027+00:00"
+  },
+  {
+    "title": "FDA Raises Safety Concerns Over At-Home LED Face Masks",
+    "summary": "At-home LED face masks face renewed FDA scrutiny following reports of potentially serious injuries including impaired vision and burns.",
+    "category": "Biomedical",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/medical-devices/fda-rsafety-concerns-home-led-face-masks/",
+    "published_at": "2026-12-30T03:03:00+00:00",
+    "fetched_at": "2026-12-30T11:34:06.338032+00:00"
+  },
+  {
     "title": "Digital vs. Traditional Engineering Education Studied",
     "summary": "A new study compares traditional and digital learning processes in engineering education using the Technology Acceptance Model.",
     "category": "Other Engineering",
@@ -25,6 +70,114 @@
     "source_url": "https://www.semanticscholar.org/paper/177195aa580a5a20648ae23d3a8bc4f43d8be16f",
     "published_at": "2026-12-30T00:00:00+00:00",
     "fetched_at": "2026-12-29T19:29:30.703418+00:00"
+  },
+  {
+    "title": "SpaceX Unveils 605-Satellite Lunarlink Network",
+    "summary": "SpaceX unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed networking to the Moon and cislunar space.",
+    "category": "Aerospace",
+    "source_name": "NASASpaceflight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+    "published_at": "2026-12-29T22:41:56+00:00",
+    "fetched_at": "2026-12-30T11:34:06.338036+00:00"
+  },
+  {
+    "title": "Ultra-Hydrodynamic Rebreather for Whale Swimming",
+    "summary": "Olivier Isler created the Hydrophilis, a specialized closed-loop scuba rebreather system designed for divers swimming alongside whales.",
+    "category": "Mechanical",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/marine/hydrophilis-rebreather-scuba-system/",
+    "published_at": "2026-12-29T20:04:54+00:00",
+    "fetched_at": "2026-12-30T11:34:15.709490+00:00"
+  },
+  {
+    "title": "ATLAS Agentic Controller Cuts Satellite IoT Uplink Energy",
+    "summary": "A proposed agentic dual-loop controller adapts uplink access for LEO direct-to-satellite IoT terminals, reducing energy per message by 6-9%.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.47128v1",
+    "published_at": "2026-12-29T18:31:11+00:00",
+    "fetched_at": "2026-12-30T11:34:15.709501+00:00"
+  },
+  {
+    "title": "Evaluating UAV Monocular Altitude Estimation Across Flights",
+    "summary": "Researchers evaluated a vision transformer for UAV altitude estimation from nadir images across multiple flight sessions using laser rangefinders.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.47123v1",
+    "published_at": "2026-12-29T18:28:28+00:00",
+    "fetched_at": "2026-12-30T11:34:15.709506+00:00"
+  },
+  {
+    "title": "Cooperative Task Computing Framework for Edge-AI",
+    "summary": "A proposed cooperative resource allocation framework for edge computing integrates model training with task offloading to improve efficiency.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.47113v1",
+    "published_at": "2026-12-29T18:25:06+00:00",
+    "fetched_at": "2026-12-30T11:34:15.709511+00:00"
+  },
+  {
+    "title": "Information Freshness with Multi-Channel Rateless Codes",
+    "summary": "Researchers studied a time-slotted status update system using parallel erasure channels and repetition-based rateless coding.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.47076v1",
+    "published_at": "2026-12-29T18:05:46+00:00",
+    "fetched_at": "2026-12-30T11:34:15.709516+00:00"
+  },
+  {
+    "title": "VoI-Guaranteed Task Computing for Massive IoT Networks",
+    "summary": "A new online probabilistic model handles uncertainties in IoT networks to minimize active serving devices while maintaining data utility.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.47058v1",
+    "published_at": "2026-12-29T17:56:36+00:00",
+    "fetched_at": "2026-12-30T11:34:15.709521+00:00"
+  },
+  {
+    "title": "Obstacle-Aware Quadruped Dribbling and Navigation",
+    "summary": "A single learned transformer planner enables quadruped robots to navigate obstacle courses and dribble soccer balls among moving objects.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.47032v1",
+    "published_at": "2026-12-29T17:47:13+00:00",
+    "fetched_at": "2026-12-30T11:34:15.709525+00:00"
+  },
+  {
+    "title": "Goal-Oriented Status Updating for Markov Source Tracking",
+    "summary": "Researchers modeled a pull-based real-time tracking and control system as a constrained partially observable Markov decision process.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.47017v1",
+    "published_at": "2026-12-29T17:41:41+00:00",
+    "fetched_at": "2026-12-30T11:34:15.709529+00:00"
+  },
+  {
+    "title": "Safe Policy Improvement Across Safety Filters",
+    "summary": "Researchers established separation and perturbation certificates for projection-based safety filters preventing policy improvements.",
+    "category": "Computing",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.46989v1",
+    "published_at": "2026-12-29T17:21:23+00:00",
+    "fetched_at": "2026-12-30T11:34:15.709532+00:00"
+  },
+  {
+    "title": "Reducing False Alarms in Prostate Biopsy Artifact Detectors",
+    "summary": "Modifications to a diffusion-based artifact detector successfully reduced false alarms caused by glass inside prostate biopsy patches.",
+    "category": "Biomedical",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.46827v1",
+    "published_at": "2026-12-29T15:43:54+00:00",
+    "fetched_at": "2026-12-30T11:34:15.709536+00:00"
+  },
+  {
+    "title": "DuoRUA Enables Full-Duplex Human-Robot Interaction",
+    "summary": "Researchers developed DuoRUA, a full-duplex robot agent that announces its next steps to enable timely human feedback while moving and talking.",
+    "category": "Robotics",
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.46803v1",
+    "published_at": "2026-12-29T15:32:43+00:00",
+    "fetched_at": "2026-12-30T11:34:18.141294+00:00"
   },
   {
     "title": "Supply Chain Challenges Facing the Energy Sector",
@@ -115,86 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.45315v1",
     "published_at": "2026-12-28T18:27:09+00:00",
     "fetched_at": "2026-12-29T12:02:32.079974+00:00"
-  },
-  {
-    "title": "Comparing Classical and AI Methods for Launch Adapter Ring Detection",
-    "summary": "A study compares classical edge extraction against a lightweight YOLOv8n network for detecting launch adapter rings during robotic on-orbit servicing missions.",
-    "category": "Aerospace",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45295v1",
-    "published_at": "2026-12-28T18:17:19+00:00",
-    "fetched_at": "2026-12-29T12:02:32.079979+00:00"
-  },
-  {
-    "title": "Noise-OFDM Scheme for Noise-Based IoT Communication",
-    "summary": "Researchers propose a noise-OFDM scheme using a cyclic prefix and DFT to handle channel estimation and detection for noise-based communication over frequency-selective channels.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45230v1",
-    "published_at": "2026-12-28T17:44:13+00:00",
-    "fetched_at": "2026-12-29T12:02:32.079984+00:00"
-  },
-  {
-    "title": "Adaptive Rejection of Multisinusoidal Disturbances in Nonlinear Systems",
-    "summary": "A new adaptive rejection framework addresses nonstationary multisinusoidal disturbances with unknown and time-varying amplitudes and frequencies in nonlinear systems.",
-    "category": "Mechanical",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45177v1",
-    "published_at": "2026-12-28T17:17:56+00:00",
-    "fetched_at": "2026-12-29T12:02:32.079989+00:00"
-  },
-  {
-    "title": "Quantifying Data Informativity for Behavioral System Characterization",
-    "summary": "This work introduces computable internal and external Data Informativity Indices to quantitatively assess trajectory data capability in characterizing linear time-invariant systems.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45151v1",
-    "published_at": "2026-12-28T17:00:01+00:00",
-    "fetched_at": "2026-12-29T12:02:32.079994+00:00"
-  },
-  {
-    "title": "Camera-Guided Feedback Controller for Industrial Robot Insertion Tasks",
-    "summary": "A camera-feedback correction loop and lag-lag controller are designed to handle calibration drift and ensure robust performance during precision insertion tasks on a UR5e robot.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45141v1",
-    "published_at": "2026-12-28T16:54:47+00:00",
-    "fetched_at": "2026-12-29T12:02:32.079998+00:00"
-  },
-  {
-    "title": "Simulation Training and Ground Testing for In-Space Servicer RL",
-    "summary": "Researchers train reinforcement learning policies in simulation for spacecraft free-flying motion and robotic manipulation, evaluating them on a planar ground testbed.",
-    "category": "Aerospace",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45080v1",
-    "published_at": "2026-12-28T16:07:02+00:00",
-    "fetched_at": "2026-12-29T12:02:32.080002+00:00"
-  },
-  {
-    "title": "Cloud Robotics Architecture Powered by a Persistent Multiplayer World",
-    "summary": "Researchers propose a cloud robotics architecture where human teachers and AI agents share a persistent multiplayer world acting as a digital twin for training and control.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45075v1",
-    "published_at": "2026-12-28T16:04:28+00:00",
-    "fetched_at": "2026-12-29T12:02:32.080006+00:00"
-  },
-  {
-    "title": "MacDermid Alpha Brings SiC and GaN Packaging to India",
-    "summary": "MacDermid Alpha has established a Bengaluru applications lab and localization plans to serve demand from electric vehicles, data centers, and renewable energy.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
-    "published_at": "2026-12-28T16:00:00+00:00",
-    "fetched_at": "2026-12-28T21:52:20.976272+00:00"
-  },
-  {
-    "title": "New Paradigm Assesses Embodiment and Agency in Ankle Exoskeletons",
-    "summary": "Researchers describe an experimental paradigm combining implicit and subjective measures to evaluate embodiment, agency, and body ownership in lower-limb exoskeletons across different control modes.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45039v1",
-    "published_at": "2026-12-28T15:47:12+00:00",
-    "fetched_at": "2026-12-29T12:02:34.251727+00:00"
   }
 ]
