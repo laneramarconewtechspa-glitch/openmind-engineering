@@ -1,5 +1,122 @@
 [
   {
+    "title": "Derivative-Free Optimization for RF Design",
+    "summary": "Derivative-free optimization enables systematic exploration of high-dimensional design spaces and robust transistor sizing in RF engineering.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/efb801486a765cb2bb3a8eaba94560c7fc1387d4",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T11:57:16.703065+00:00"
+  },
+  {
+    "title": "AI Monitoring Triggers Construction Deviations",
+    "summary": "A survey of construction workers reveals that AI monitoring is positively correlated with production and political deviance.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/ed2538c6201e6b85ef7641db05a7fba26367d9c5",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T11:57:16.703079+00:00"
+  },
+  {
+    "title": "Green Financing Boosts Sustainable Performance",
+    "summary": "Green financing shows a positive and significant relationship with sustainable financial performance in heavy construction and civil engineering companies.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/e75154a66927138e8f5a2cc9b3c12e9d18635349",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T11:57:16.703085+00:00"
+  },
+  {
+    "title": "Radical-Based Technologies for Algal Bloom Control",
+    "summary": "Artificial free-radical generation processes offer rapid approaches for suppressing algal growth and inactivating cyanobacteria.",
+    "category": "Energy",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/e4fe20effb79ca5f6bdc144ca58855bdbc446ff7",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T11:57:16.703090+00:00"
+  },
+  {
+    "title": "COFs for Copper Adsorption and Sensing",
+    "summary": "Covalent organic frameworks exhibit high specific surface areas and tunable pore structures for heavy metal adsorption and multimodal detection.",
+    "category": "Materials",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/e2a23681eebf83d97e0c85bfd2ea1585aaa1ab01",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T11:57:16.703095+00:00"
+  },
+  {
+    "title": "Engineered Peptide Targets Cancer Metabolism",
+    "summary": "A reverse-engineering strategy uses tandem repeat peptides delivered by attenuated Salmonella to disrupt lactate dehydrogenase A and reduce tumor growth.",
+    "category": "Biomedical",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/d0bf1f0113a1e74a70f61cb3c9c19801d06237dc",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T11:57:16.703101+00:00"
+  },
+  {
+    "title": "Digital Technologies in Civil Engineering Education",
+    "summary": "A student survey highlights favorable attitudes toward digital tools alongside applied-skill gaps in hydrologic modeling and simulation transfer.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/c86390e3694909778ffdc4519e55a133d3bd21d1",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T11:57:16.703105+00:00"
+  },
+  {
+    "title": "Single-Ended Fault Location for Distribution Networks",
+    "summary": "A new method utilizes wideband impedance characteristics and inverter excitation to locate inter-phase short-circuit faults in distribution networks.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/c78eb4e81971e1d34b09017032675a4049cd7936",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T11:57:16.703109+00:00"
+  },
+  {
+    "title": "Augmented Reality Sandbox for Hydrology Education",
+    "summary": "A pilot study implements an augmented reality sandbox in a civil engineering hydrology course to help students visualize watershed concepts.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/be638d1fd01722d9f4b5b14dcedaabbf9bb1df3d",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T11:57:16.703113+00:00"
+  },
+  {
+    "title": "Webinar-Based STEM Capacity Building",
+    "summary": "A webinar series prepares pre-service science teachers to develop engineering design process lessons for cell and molecular biology.",
+    "category": "Other Engineering",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/b5e712d601ccb8de948af93bd847901379a8d8d6",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T11:57:16.703118+00:00"
+  },
+  {
+    "title": "Review on Nanotechnology-Enabled Surface Engineering of Biomedical Implants",
+    "summary": "A comprehensive review analyzes nanotechnology-enabled surface modifications for biomedical implants, highlighting trade-offs between osseointegration, corrosion resistance, and antibacterial efficacy.",
+    "category": "Biomedical",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/b26139804098946b5422c43f22dff838c57fc2dd",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T11:57:19.218724+00:00"
+  },
+  {
+    "title": "Long-Short Inclined Blasthole Configurations Control Rock Overbreak",
+    "summary": "Laboratory experiments and numerical simulations demonstrate that long-short inclined blasthole configurations significantly reduce overbreak and remaining rock mass damage during contour blasting.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/ae9a162afb7bf1a6c5516fa7b67d886e20926b69",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T11:57:19.218736+00:00"
+  },
+  {
+    "title": "Atomic-Scale Structural Engineering for High-Entropy EM Ceramics",
+    "summary": "This review examines atomic-scale structural design strategies and interface features to enhance high-temperature electromagnetic absorption in high-entropy ceramics.",
+    "category": "Materials",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/ad80ecf63bb7807e2ed597a4f91d4e45fcf854e5",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T11:57:19.218741+00:00"
+  },
+  {
     "title": "Barcelona Researchers Push for Sovereign RISC-V Supercomputers",
     "summary": "Barcelona Supercomputing Center researchers unveiled the Sargantana 4.0 processor to push for sovereign European RISC-V supercomputers.",
     "category": "Computing",
@@ -151,122 +268,5 @@
     "source_url": "https://arxiv.org/abs/2612.47017v1",
     "published_at": "2026-12-29T17:41:41+00:00",
     "fetched_at": "2026-12-30T11:34:15.709529+00:00"
-  },
-  {
-    "title": "Safe Policy Improvement Across Safety Filters",
-    "summary": "Researchers established separation and perturbation certificates for projection-based safety filters preventing policy improvements.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.46989v1",
-    "published_at": "2026-12-29T17:21:23+00:00",
-    "fetched_at": "2026-12-30T11:34:15.709532+00:00"
-  },
-  {
-    "title": "Reducing False Alarms in Prostate Biopsy Artifact Detectors",
-    "summary": "Modifications to a diffusion-based artifact detector successfully reduced false alarms caused by glass inside prostate biopsy patches.",
-    "category": "Biomedical",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.46827v1",
-    "published_at": "2026-12-29T15:43:54+00:00",
-    "fetched_at": "2026-12-30T11:34:15.709536+00:00"
-  },
-  {
-    "title": "DuoRUA Enables Full-Duplex Human-Robot Interaction",
-    "summary": "Researchers developed DuoRUA, a full-duplex robot agent that announces its next steps to enable timely human feedback while moving and talking.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.46803v1",
-    "published_at": "2026-12-29T15:32:43+00:00",
-    "fetched_at": "2026-12-30T11:34:18.141294+00:00"
-  },
-  {
-    "title": "Supply Chain Challenges Facing the Energy Sector",
-    "summary": "Supply chain disruptions, equipment shortages and sustainability requirements increase demands on energy procurement teams.",
-    "category": "Energy",
-    "source_name": "Renewable Energy World",
-    "source_url": "https://www.renewableenergyworld.com/energy-business/the-hidden-supply-chain-challenges-facing-the-energy-sector/",
-    "published_at": "2026-12-29T11:00:00+00:00",
-    "fetched_at": "2026-12-29T12:02:22.254392+00:00"
-  },
-  {
-    "title": "IEEE and UNDP Partner for Responsible AI",
-    "summary": "IEEE and UNDP are partnering to help public-sector institutions deploy artificial intelligence responsibly.",
-    "category": "Computing",
-    "source_name": "Engineering.com",
-    "source_url": "https://www.engineering.com/ieee-and-undp-partner-to-help-communities-navigate-responsible-ai/",
-    "published_at": "2026-12-29T10:02:23+00:00",
-    "fetched_at": "2026-12-29T12:02:22.254405+00:00"
-  },
-  {
-    "title": "AI Demand Extends Motion Control Lead Times",
-    "summary": "Surging AI demand has pushed lead times for motion control components like encoders and bearings up to 12 months.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
-    "published_at": "2026-12-29T09:00:00+00:00",
-    "fetched_at": "2026-12-29T12:02:22.254411+00:00"
-  },
-  {
-    "title": "Greek Island Holiday Homes Blend Into Hillside",
-    "summary": "MOLD Architects completed five vacation residences featuring stone-clad structures and green rooftops integrated into a Greek hillside.",
-    "category": "Civil & Infrastructure",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/architecture/mold-architects-perma-serifos/",
-    "published_at": "2026-12-29T00:03:00+00:00",
-    "fetched_at": "2026-12-29T12:02:22.254415+00:00"
-  },
-  {
-    "title": "AI-Enabled Digital Twin for Atomic Layer Deposition",
-    "summary": "Researchers published a paper detailing ALDTwin, a hybrid digital twin for atomic layer deposition process monitoring.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
-    "published_at": "2026-12-28T22:41:38+00:00",
-    "fetched_at": "2026-12-29T12:02:22.254420+00:00"
-  },
-  {
-    "title": "Detecting Cache Side-Channel Leakage via Microarchitectural Modeling",
-    "summary": "UCLA researchers published a paper on CMACS, a framework for analyzing cache-based side-channel security risks.",
-    "category": "Computing",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
-    "published_at": "2026-12-28T22:16:42+00:00",
-    "fetched_at": "2026-12-29T12:02:22.254424+00:00"
-  },
-  {
-    "title": "Balancing Compute and Memory for Efficient LLM Decoding",
-    "summary": "Researchers from Duke University and Meta published a paper addressing compute and memory demands for LLM decoding.",
-    "category": "Computing",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
-    "published_at": "2026-12-28T22:08:54+00:00",
-    "fetched_at": "2026-12-29T12:02:22.254428+00:00"
-  },
-  {
-    "title": "USC Researchers Improve Coverage Closure With Reinforcement Learning",
-    "summary": "Researchers at the University of Southern California published a paper on using branched simulator-in-the-loop reinforcement learning to improve hardware verification coverage closure.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc/",
-    "published_at": "2026-12-28T21:56:34+00:00",
-    "fetched_at": "2026-12-29T12:02:32.079965+00:00"
-  },
-  {
-    "title": "Variable-Granularity HBM Proposed for Efficient LLM Decoding",
-    "summary": "Researchers at Seoul National University published a paper on VG-HBM to address heterogeneous memory access patterns in large language models.",
-    "category": "Computing",
-    "source_name": "Semiconductor Engineering",
-    "source_url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
-    "published_at": "2026-12-28T21:46:35+00:00",
-    "fetched_at": "2026-12-28T21:52:20.976258+00:00"
-  },
-  {
-    "title": "Hybrid RL and Planning for Contact-Rich Robot Manipulation",
-    "summary": "Researchers propose combining reinforcement learning for contact phases with an online planner for contact-free motions, coordinated by a learned external critic.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45315v1",
-    "published_at": "2026-12-28T18:27:09+00:00",
-    "fetched_at": "2026-12-29T12:02:32.079974+00:00"
   }
 ]
