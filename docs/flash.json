@@ -117,156 +117,156 @@
     "fetched_at": "2026-12-31T11:57:19.218741+00:00"
   },
   {
-    "title": "Barcelona Researchers Push for Sovereign RISC-V Supercomputers",
-    "summary": "Barcelona Supercomputing Center researchers unveiled the Sargantana 4.0 processor to push for sovereign European RISC-V supercomputers.",
-    "category": "Computing",
-    "source_name": "EE Times",
-    "source_url": "https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers/",
-    "published_at": "2026-12-30T11:03:30+00:00",
-    "fetched_at": "2026-12-30T11:34:06.338003+00:00"
-  },
-  {
-    "title": "Moore Threads Presents New AI Training and Inference ICs",
-    "summary": "Beijing fabless startup Moore Threads presented new AI ICs, including the MTT S6000 for AI model training, at MDC 2026 in Beijing.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/moore-threads-2026-12/",
-    "published_at": "2026-12-30T06:14:44+00:00",
-    "fetched_at": "2026-12-30T11:34:06.338016+00:00"
-  },
-  {
-    "title": "TrendForce Projects Q1 DRAM and Flash Price Shifts",
-    "summary": "Conventional DRAM contract prices are projected to rise by 3 to 8 percent while NAND Flash contract prices decline by 3 to 8 percent.",
-    "category": "Electronics & Semiconductors",
-    "source_name": "Electronics Weekly",
-    "source_url": "https://www.electronicsweekly.com/news/business/dram-contract-price-2026-12/",
-    "published_at": "2026-12-30T06:08:09+00:00",
-    "fetched_at": "2026-12-30T11:34:06.338022+00:00"
-  },
-  {
-    "title": "SpaceX Files for 605-Satellite Lunarlink System",
-    "summary": "SpaceX applied to the US FCC to set up a 605-satellite constellation to provide a communications network for the Moon and spacecraft.",
+    "title": "Fuel Type Affects Onboard Inert Gas Generation System Performance",
+    "summary": "An experimental study shows that aviation fuel type and light-component content significantly influence the inerting rate and reactor temperature of onboard inert gas generation systems.",
     "category": "Aerospace",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/",
-    "published_at": "2026-12-30T05:25:57+00:00",
-    "fetched_at": "2026-12-30T11:34:06.338027+00:00"
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/a7915c3ed01fb02d64a2e94956d9784e31d1ef07",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:36.894188+00:00"
   },
   {
-    "title": "FDA Raises Safety Concerns Over At-Home LED Face Masks",
-    "summary": "At-home LED face masks face renewed FDA scrutiny following reports of potentially serious injuries including impaired vision and burns.",
+    "title": "High-Loading Pt Nanocage Labels Enhance Immunoassay Sensitivity",
+    "summary": "Researchers developed high-loading Pt nanocage nanozyme labels assembled on silica nanoparticles, achieving sub-femtomolar sensitivity in colorimetric immunoassays for tumor necrosis factor-alpha.",
     "category": "Biomedical",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/medical-devices/fda-rsafety-concerns-home-led-face-masks/",
-    "published_at": "2026-12-30T03:03:00+00:00",
-    "fetched_at": "2026-12-30T11:34:06.338032+00:00"
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/a66a6cd341cc62b2a868dcbf031cebea31019ed5",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:36.894229+00:00"
   },
   {
-    "title": "Digital vs. Traditional Engineering Education Studied",
-    "summary": "A new study compares traditional and digital learning processes in engineering education using the Technology Acceptance Model.",
+    "title": "Neuro-Fuzzy Model Improves Off-Site Construction Risk Management",
+    "summary": "A novel neuro-fuzzy system dynamics model combines neural networks and fuzzy logic to provide real-time risk assessment and mitigation in off-site construction supply chains.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/a0d903f116fa805d5f9098e73af799441733049a",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:36.894238+00:00"
+  },
+  {
+    "title": "Simulation Framework Predicts Nanocomposite Thermo-Electromechanical Behavior",
+    "summary": "A two-stage resistor network model simulates how filler morphology, alignment, and tunneling phenomena affect the electrical and piezoresistive properties of polymer nanocomposites.",
+    "category": "Materials",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/9b26c5258d1f1dd0177ad532857ce141f77fd0be",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:36.894244+00:00"
+  },
+  {
+    "title": "Physics-Guided Multi-Task Learning Predicts Spontaneous Coal Combustion",
+    "summary": "A multi-task learning framework incorporating hierarchical engineering-rule priors successfully estimates temperature, carbon monoxide concentration, and risk classes for spontaneous coal combustion.",
+    "category": "Energy",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/965cf55d62a20a76a992cd4c4d3e20955fd0d341",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:36.894250+00:00"
+  },
+  {
+    "title": "Molecular Dynamics Reveal Hydration Mechanisms in Red Clay Aggregates",
+    "summary": "Molecular dynamics simulations demonstrate that optimal hydration at forty percent water content minimizes porosity and maximizes the tensile and shear strength of red clay aggregates.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/9113ada7f6701e422bffb05117a325471709dbcb",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:36.894254+00:00"
+  },
+  {
+    "title": "Bibliometric Review of Digital Twins in Sustainable Manufacturing",
+    "summary": "A bibliometric analysis of 5,359 documents reveals rapid growth in digital twin research applied to manufacturing between 2017 and 2024.",
     "category": "Other Engineering",
     "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/f5b4b79d1d6da9261b1199d1ae6b23f87ee50bb0",
-    "published_at": "2026-12-30T00:00:00+00:00",
-    "fetched_at": "2026-12-29T19:29:30.703402+00:00"
+    "source_url": "https://www.semanticscholar.org/paper/9096663f70c58ede435142af9c34723efe4ae809",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:45.666024+00:00"
   },
   {
-    "title": "Automotive Lever Arm Fatigue Life Prediction Workflow",
-    "summary": "This study outlines a CAD and finite element analysis workflow combined with machine learning surrogate models for an automotive suspension lever arm.",
+    "title": "Waste Marine Clay as Bentonite Alternative for Cutoff Walls",
+    "summary": "Experiments demonstrate that waste marine clay maintains high stability in seawater, offering a sustainable alternative to bentonite for coastal seepage cutoff walls.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/8fb876ac9aca7e6b0528b793ab8530f9c0c53335",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:45.666033+00:00"
+  },
+  {
+    "title": "Simulated Selection of Aluminum and PVC for Pico-Turbines",
+    "summary": "A CFD-FEA framework evaluates the efficiency and safety of A1060 aluminium and PVC as low-cost materials for crossflow Pico-turbine design.",
     "category": "Mechanical",
     "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/c0cd94faef47bafe4dd7b2396cf00c9cf4a5188e",
-    "published_at": "2026-12-30T00:00:00+00:00",
-    "fetched_at": "2026-12-29T19:29:30.703414+00:00"
+    "source_url": "https://www.semanticscholar.org/paper/8aed0a92c4a3e5b9de15fccb5eb4b048f490057b",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:45.666037+00:00"
   },
   {
-    "title": "Composite Beam Deflection Metamodeling Framework",
-    "summary": "Researchers proposed a finite-element analysis-driven machine learning metamodeling framework to estimate the maximum transverse deflection of composite beams.",
-    "category": "Mechanical",
+    "title": "Z-Scheme Heterojunction Sonozymes for Tumor Immunotherapy",
+    "summary": "Researchers designed a CD@FeV2S4 heterojunction sonozyme to alleviate tumor hypoxia and trigger ferroptosis-driven sono-immunotherapy.",
+    "category": "Biomedical",
     "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/177195aa580a5a20648ae23d3a8bc4f43d8be16f",
-    "published_at": "2026-12-30T00:00:00+00:00",
-    "fetched_at": "2026-12-29T19:29:30.703418+00:00"
+    "source_url": "https://www.semanticscholar.org/paper/89d00591e94c77691aa2d694b2d1a034b7eb6db8",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:45.666041+00:00"
   },
   {
-    "title": "SpaceX Unveils 605-Satellite Lunarlink Network",
-    "summary": "SpaceX unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed networking to the Moon and cislunar space.",
-    "category": "Aerospace",
-    "source_name": "NASASpaceflight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-    "published_at": "2026-12-29T22:41:56+00:00",
-    "fetched_at": "2026-12-30T11:34:06.338036+00:00"
-  },
-  {
-    "title": "Ultra-Hydrodynamic Rebreather for Whale Swimming",
-    "summary": "Olivier Isler created the Hydrophilis, a specialized closed-loop scuba rebreather system designed for divers swimming alongside whales.",
-    "category": "Mechanical",
-    "source_name": "New Atlas",
-    "source_url": "https://newatlas.com/marine/hydrophilis-rebreather-scuba-system/",
-    "published_at": "2026-12-29T20:04:54+00:00",
-    "fetched_at": "2026-12-30T11:34:15.709490+00:00"
-  },
-  {
-    "title": "ATLAS Agentic Controller Cuts Satellite IoT Uplink Energy",
-    "summary": "A proposed agentic dual-loop controller adapts uplink access for LEO direct-to-satellite IoT terminals, reducing energy per message by 6-9%.",
+    "title": "Privacy by Design Guidance for Shared Autonomous Vehicles",
+    "summary": "An interdisciplinary study provides GDPR-compliant data processing guidance for engineers designing shared autonomous vehicle mobility services.",
     "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.47128v1",
-    "published_at": "2026-12-29T18:31:11+00:00",
-    "fetched_at": "2026-12-30T11:34:15.709501+00:00"
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/89c9862ebc67aef56eb409509d213266d2d37ded",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:45.666044+00:00"
   },
   {
-    "title": "Evaluating UAV Monocular Altitude Estimation Across Flights",
-    "summary": "Researchers evaluated a vision transformer for UAV altitude estimation from nadir images across multiple flight sessions using laser rangefinders.",
+    "title": "Synthesizing Transparent Models from Black-Box IBRs",
+    "summary": "A new framework combines structure-guided parameter tuning with behavior-based reverse engineering to synthesize transparent inverter-based resource models.",
+    "category": "Energy",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/898b21d05689b0fc30135ae05e75ee5b5a904dfd",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:45.666048+00:00"
+  },
+  {
+    "title": "Generalization Limits in Explainable Network Intrusion Detection",
+    "summary": "A hybrid MLP-LSTM intrusion detection model demonstrates high in-domain accuracy but significant performance degradation under cross-domain distribution shifts.",
     "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.47123v1",
-    "published_at": "2026-12-29T18:28:28+00:00",
-    "fetched_at": "2026-12-30T11:34:15.709506+00:00"
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/86662899c907ad292a3680d6fff9f33ba299c650",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:45.666051+00:00"
   },
   {
-    "title": "Cooperative Task Computing Framework for Edge-AI",
-    "summary": "A proposed cooperative resource allocation framework for edge computing integrates model training with task offloading to improve efficiency.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.47113v1",
-    "published_at": "2026-12-29T18:25:06+00:00",
-    "fetched_at": "2026-12-30T11:34:15.709511+00:00"
+    "title": "Recycling Copper Tailings into Structural Ceramsite",
+    "summary": "Optimized structural ceramsite produced from copper tailings enhances the compressive and flexural strength of concrete while reducing carbon emissions.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/83913043e7142fd78eb5258c7ac3fdb336d63a7a",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:45.666055+00:00"
   },
   {
-    "title": "Information Freshness with Multi-Channel Rateless Codes",
-    "summary": "Researchers studied a time-slotted status update system using parallel erasure channels and repetition-based rateless coding.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.47076v1",
-    "published_at": "2026-12-29T18:05:46+00:00",
-    "fetched_at": "2026-12-30T11:34:15.709516+00:00"
+    "title": "Outcomes of Canadian Photovoltaics Training Program",
+    "summary": "A Canadian interdisciplinary training initiative successfully prepared 169 students and postdoctoral fellows in high-efficiency photovoltaics between 2017 and 2024.",
+    "category": "Other Engineering",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/824128551a4a14f935fce4bdb16eda836d1faaac",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:45.666058+00:00"
   },
   {
-    "title": "VoI-Guaranteed Task Computing for Massive IoT Networks",
-    "summary": "A new online probabilistic model handles uncertainties in IoT networks to minimize active serving devices while maintaining data utility.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.47058v1",
-    "published_at": "2026-12-29T17:56:36+00:00",
-    "fetched_at": "2026-12-30T11:34:15.709521+00:00"
+    "title": "Controlled Islanding Strategy Using Riemannian Optimization",
+    "summary": "A Riemannian gradient descent method minimizes intra-island power imbalance to support controlled islanding and autonomous stability in power systems.",
+    "category": "Energy",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/81d722fad0299f44ef18f3d9f447a7c41dfe0db4",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:45.666061+00:00"
   },
   {
-    "title": "Obstacle-Aware Quadruped Dribbling and Navigation",
-    "summary": "A single learned transformer planner enables quadruped robots to navigate obstacle courses and dribble soccer balls among moving objects.",
-    "category": "Robotics",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.47032v1",
-    "published_at": "2026-12-29T17:47:13+00:00",
-    "fetched_at": "2026-12-30T11:34:15.709525+00:00"
-  },
-  {
-    "title": "Goal-Oriented Status Updating for Markov Source Tracking",
-    "summary": "Researchers modeled a pull-based real-time tracking and control system as a constrained partially observable Markov decision process.",
-    "category": "Computing",
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.47017v1",
-    "published_at": "2026-12-29T17:41:41+00:00",
-    "fetched_at": "2026-12-30T11:34:15.709529+00:00"
+    "title": "Dual-Engineering Strategy Enhances Carbon Nitride Photocatalysts",
+    "summary": "Researchers report a carbon nitride photocatalyst utilizing C-O-C bridge modulation and nitrogen vacancies to achieve high hydrogen evolution rates under visible light.",
+    "category": "Energy",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/7aaabd75a51659e3d9373148fa739319ab9b4532",
+    "published_at": "2027-01-01T00:00:00+00:00",
+    "fetched_at": "2026-12-31T19:28:51.557885+00:00"
   }
 ]
