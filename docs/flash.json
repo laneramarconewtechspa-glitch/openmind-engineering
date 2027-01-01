@@ -1,5 +1,14 @@
 [
   {
+    "title": "Opto Shortages Drive Up 1.6T Transceiver Prices",
+    "summary": "Shortages of indium phosphide substrates, lasers, DSP chips, and mSAP PCBs are driving up the cost of high-speed 1.6T optical transceivers.",
+    "category": "Electronics & Semiconductors",
+    "source_name": "Electronics Weekly",
+    "source_url": "https://www.electronicsweekly.com/news/business/opto-shortages-driving-1-6t-transceiver-prices-higher-2027-01/",
+    "published_at": "2027-01-01T06:05:57+00:00",
+    "fetched_at": "2027-01-01T12:03:57.709660+00:00"
+  },
+  {
     "title": "Derivative-Free Optimization for RF Design",
     "summary": "Derivative-free optimization enables systematic exploration of high-dimensional design spaces and robust transistor sizing in RF engineering.",
     "category": "Electronics & Semiconductors",
@@ -259,14 +268,5 @@
     "source_url": "https://www.semanticscholar.org/paper/81d722fad0299f44ef18f3d9f447a7c41dfe0db4",
     "published_at": "2027-01-01T00:00:00+00:00",
     "fetched_at": "2026-12-31T19:28:45.666061+00:00"
-  },
-  {
-    "title": "Dual-Engineering Strategy Enhances Carbon Nitride Photocatalysts",
-    "summary": "Researchers report a carbon nitride photocatalyst utilizing C-O-C bridge modulation and nitrogen vacancies to achieve high hydrogen evolution rates under visible light.",
-    "category": "Energy",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/7aaabd75a51659e3d9373148fa739319ab9b4532",
-    "published_at": "2027-01-01T00:00:00+00:00",
-    "fetched_at": "2026-12-31T19:28:51.557885+00:00"
   }
 ]
