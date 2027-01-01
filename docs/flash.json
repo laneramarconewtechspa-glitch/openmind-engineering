@@ -1,5 +1,50 @@
 [
   {
+    "title": "Evaluating Urban Road Pavement Condition Index",
+    "summary": "A study evaluated urban road pavement performance on a flexible section by integrating PCI assessments with analyses of distress frequency and severity.",
+    "category": "Civil & Infrastructure",
+    "source_name": "Semantic Scholar",
+    "source_url": "https://www.semanticscholar.org/paper/77800ae526823f98cdb0a37c793055b91179b9c3",
+    "published_at": "2027-01-02T00:00:00+00:00",
+    "fetched_at": "2027-01-01T19:27:50.163505+00:00"
+  },
+  {
+    "title": "Wood Satellites Aim to Reduce Space Junk Pollution",
+    "summary": "Researchers are developing wood-based satellites to help combat the growing problem of low-Earth orbit space debris and re-entry pollution.",
+    "category": "Aerospace",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/space-systems/wood-based-satellites-iss/",
+    "published_at": "2027-01-01T16:03:00+00:00",
+    "fetched_at": "2027-01-01T19:27:50.163517+00:00"
+  },
+  {
+    "title": "Recycling Discarded Tires for Steel Manufacturing",
+    "summary": "Swedish scientists developed a process to remove impurities from old tires, turning them into a carbon-rich material that can replace fossil resources in steelmaking.",
+    "category": "Materials",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/environment/old-tires-steelmaking/",
+    "published_at": "2027-01-01T14:03:00+00:00",
+    "fetched_at": "2027-01-01T19:27:50.163522+00:00"
+  },
+  {
+    "title": "CERN Probes Hidden Structure of Empty Space",
+    "summary": "Researchers analyzing proton collisions at the Large Hadron Collider found an unexpected particle scattering pattern that may indicate a complex structure in empty space.",
+    "category": "Other Engineering",
+    "source_name": "ScienceDaily",
+    "source_url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+    "published_at": "2027-01-01T13:46:05+00:00",
+    "fetched_at": "2027-01-01T19:27:50.163525+00:00"
+  },
+  {
+    "title": "Recycled Textile Fibers Strengthen Concrete Footpath",
+    "summary": "Researchers built a public footpath using concrete reinforced with fibers from discarded textiles to improve crack resistance in real-world conditions.",
+    "category": "Civil & Infrastructure",
+    "source_name": "New Atlas",
+    "source_url": "https://newatlas.com/materials/old-carpet-fibers-stronger-concrete/",
+    "published_at": "2027-01-01T12:03:00+00:00",
+    "fetched_at": "2027-01-01T19:27:50.163528+00:00"
+  },
+  {
     "title": "Opto Shortages Drive Up 1.6T Transceiver Prices",
     "summary": "Shortages of indium phosphide substrates, lasers, DSP chips, and mSAP PCBs are driving up the cost of high-speed 1.6T optical transceivers.",
     "category": "Electronics & Semiconductors",
@@ -223,50 +268,5 @@
     "source_url": "https://www.semanticscholar.org/paper/89c9862ebc67aef56eb409509d213266d2d37ded",
     "published_at": "2027-01-01T00:00:00+00:00",
     "fetched_at": "2026-12-31T19:28:45.666044+00:00"
-  },
-  {
-    "title": "Synthesizing Transparent Models from Black-Box IBRs",
-    "summary": "A new framework combines structure-guided parameter tuning with behavior-based reverse engineering to synthesize transparent inverter-based resource models.",
-    "category": "Energy",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/898b21d05689b0fc30135ae05e75ee5b5a904dfd",
-    "published_at": "2027-01-01T00:00:00+00:00",
-    "fetched_at": "2026-12-31T19:28:45.666048+00:00"
-  },
-  {
-    "title": "Generalization Limits in Explainable Network Intrusion Detection",
-    "summary": "A hybrid MLP-LSTM intrusion detection model demonstrates high in-domain accuracy but significant performance degradation under cross-domain distribution shifts.",
-    "category": "Computing",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/86662899c907ad292a3680d6fff9f33ba299c650",
-    "published_at": "2027-01-01T00:00:00+00:00",
-    "fetched_at": "2026-12-31T19:28:45.666051+00:00"
-  },
-  {
-    "title": "Recycling Copper Tailings into Structural Ceramsite",
-    "summary": "Optimized structural ceramsite produced from copper tailings enhances the compressive and flexural strength of concrete while reducing carbon emissions.",
-    "category": "Civil & Infrastructure",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/83913043e7142fd78eb5258c7ac3fdb336d63a7a",
-    "published_at": "2027-01-01T00:00:00+00:00",
-    "fetched_at": "2026-12-31T19:28:45.666055+00:00"
-  },
-  {
-    "title": "Outcomes of Canadian Photovoltaics Training Program",
-    "summary": "A Canadian interdisciplinary training initiative successfully prepared 169 students and postdoctoral fellows in high-efficiency photovoltaics between 2017 and 2024.",
-    "category": "Other Engineering",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/824128551a4a14f935fce4bdb16eda836d1faaac",
-    "published_at": "2027-01-01T00:00:00+00:00",
-    "fetched_at": "2026-12-31T19:28:45.666058+00:00"
-  },
-  {
-    "title": "Controlled Islanding Strategy Using Riemannian Optimization",
-    "summary": "A Riemannian gradient descent method minimizes intra-island power imbalance to support controlled islanding and autonomous stability in power systems.",
-    "category": "Energy",
-    "source_name": "Semantic Scholar",
-    "source_url": "https://www.semanticscholar.org/paper/81d722fad0299f44ef18f3d9f447a7c41dfe0db4",
-    "published_at": "2027-01-01T00:00:00+00:00",
-    "fetched_at": "2026-12-31T19:28:45.666061+00:00"
   }
 ]
